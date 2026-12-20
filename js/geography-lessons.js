@@ -748,6 +748,7 @@
     }
 
     openLessonsPanel() {
+      if (window.GlobeApp?.selectedCountryId) window.GlobeApp.closeCountryPanel?.();
       // Nếu bảng Đố Vui đang mở thì đóng lại để không đè nhau ở góc trái
       if (window.QuizMode && window.QuizMode.isActive) {
         window.QuizMode.closeQuizPanel();
@@ -838,7 +839,7 @@
             const cName = cObj ? cObj.name[this.lang] : st.countryId;
             return `
               <span class="geo-stop-mini-chip">
-                <img src="https://flagcdn.com/w40/${esc(st.iso2)}.png" alt="" loading="lazy" />
+                <img src="assets/ui/flags/${esc(st.iso2)}.png" alt="" loading="lazy" />
                 <span>${esc(cName)}</span>
               </span>
             `;
@@ -939,8 +940,9 @@
         const isCurrent = idx === this.activeStopIndex;
         const isVisited = this.visitedStopsInCurrent.has(idx);
         tab.className = `lesson-stop-tab${isCurrent ? ' active' : ''}${isVisited ? ' visited' : ''}`;
+        if (isCurrent) tab.setAttribute('aria-current', 'step');
         tab.innerHTML = `
-          <img src="https://flagcdn.com/w40/${esc(st.iso2)}.png" alt="" />
+          <img src="assets/ui/flags/${esc(st.iso2)}.png" alt="" />
           <span>${idx + 1}. ${esc(cLabel)}</span>
         `;
         tab.addEventListener('click', () => {
@@ -948,6 +950,15 @@
         });
         stepper.appendChild(tab);
       });
+      const progress = document.createElement('progress');
+      progress.className = 'stop-progress';
+      progress.value = this.visitedStopsInCurrent.size;
+      progress.max = totalStops;
+      const label = document.createElement('strong');
+      label.textContent = (isVi ? 'Đã ghé ' : 'Visited ') + progress.value + '/' + totalStops;
+      progress.setAttribute('aria-label', label.textContent);
+      stage.appendChild(label);
+      stage.appendChild(progress);
       stage.appendChild(stepper);
 
       // Thẻ nội dung chi tiết của Trạm dừng hiện tại
@@ -958,7 +969,7 @@
       stopCard.innerHTML = `
         <div class="stop-country-banner">
           <div class="stop-country-left">
-            <img src="https://flagcdn.com/w80/${esc(stop.iso2)}.png" alt="${esc(countryName)}" class="stop-flag-img" />
+            <img src="assets/ui/flags/${esc(stop.iso2)}.png" alt="${esc(countryName)}" class="stop-flag-img" />
             <div>
               <h4 class="stop-title-text">${esc(stop.title[this.lang])}</h4>
               <p class="stop-sub-text">🌍 ${esc(continentName)} • 🏛️ ${isVi ? 'Thủ đô:' : 'Capital:'} ${esc(capitalName)}</p>
@@ -1064,6 +1075,7 @@
       this.cancelPendingNarration();
       this.stopNarration();
       this.activeStopIndex = index;
+      if (!this.visitedStopsInCurrent.has(index)) window.EarthFX?.play('stop');
       this.visitedStopsInCurrent.add(index);
 
       // Nếu tất cả các trạm đã được ghé thăm, tự động đánh dấu hoàn thành bài học
@@ -1090,7 +1102,7 @@
       // Mở bảng thông tin quốc gia bên phải và bay camera tới đó
       window.GlobeApp.selectCountryById(stop.countryId, {
         fly: true,
-        openPanel: true,
+        openPanel: !(window.innerWidth <= 980),
         narrate: false
       });
 

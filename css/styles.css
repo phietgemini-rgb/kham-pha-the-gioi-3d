@@ -3424,3 +3424,253 @@ button:active {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Atlas 4.1 */
+:root {
+  --ink: #f6faff;
+  --text-soft: #d6e6fc;
+  --surface: #10264b;
+  --raised: #183763;
+  --line: #47688f;
+  --mint: #62ebc6;
+  --unit: 4px;
+  --gap: calc(2 * var(--unit));
+  --corner: 16px;
+  --lift: 0 10px 28px #020b2059;
+  --body-size: clamp(.875rem, .8rem + .16vw, 1rem);
+  --voice-height: 132px;
+  --dock: calc(var(--voice-height) + 26px);
+  --z-dock: 46;
+  --z-overlay: 110;
+}
+body {font-family: Nunito, system-ui, sans-serif; font-size:var(--body-size)}
+h1,h2,h3,.fact-value-primary {font-family:'Baloo 2',Nunito,sans-serif}
+:focus-visible {outline:3px solid #ffdf85;outline-offset:2px}
+button {touch-action:manipulation}
+button:disabled {cursor:default}
+.app-header,.discovery-bar {background:#0b1d3b;box-shadow:none;border-bottom:1px solid #314e79}
+.app-header {width:100%;flex-wrap:wrap;gap:var(--gap)}
+.header-actions,.globe-mode-switcher,.alphabet-buttons,.continent-filters,.narrator-content-box,.panel-title-group {min-width:0}
+.header-actions {display:flex;flex-wrap:wrap;justify-content:flex-end;max-width:100%;gap:6px}
+#btn-lang-toggle,.strip-toggle-btn,.alpha-btn,.continent-chip {flex:none;white-space:nowrap}
+#btn-sfx,#lb-prev,#lb-next {display:grid;place-items:center;width:44px;height:44px;background:var(--raised);border:1px solid var(--line);border-radius:14px;color:var(--ink);font-size:18px}
+#btn-sfx[aria-pressed=true] {border-color:var(--mint)}
+.action-pill,.mode-btn,.cam-ctrl-btn,.neighbor-chip {box-shadow:none}
+.discovery-top-row {flex-wrap:nowrap}
+.continent-filters,.alphabet-buttons {scroll-snap-type:x proximity;scrollbar-width:thin}
+.continent-chip,.alpha-btn {scroll-snap-align:start}
+.alphabet-bar-wrap {width:100%;min-width:0}
+.alphabet-bar-wrap .continent-border-legend {position:static;flex:none}
+.country-explorer-panel,.narrator-content-box,.ai-voice-picker-popover,.quiz-hud-panel,.lightbox-card,.nano-modal-card {
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--corner);box-shadow:var(--lift);color:var(--ink)
+}
+.fact-card {background:var(--raised);border:1px solid var(--line);box-shadow:none;border-radius:var(--corner)}
+.fact-value-primary {font-size:clamp(1.05rem,1vw + .32rem,1.4rem);line-height:1.2;color:var(--ink);overflow-wrap:anywhere}
+.fact-value-secondary,.nano-card-fact-secondary,.lightbox-caption-secondary {color:var(--text-soft);opacity:1}
+.neighbor-chip {min-height:44px;padding-inline:12px;color:var(--ink);background:#214574}
+.panel-badges-row,.panel-hero-bar,.panel-tabs,.quiz-header,.lightbox-title-row {flex-wrap:wrap}
+.panel-country-name,.panel-official-name,.quiz-question-text,.hero-story-btn,.hero-facts-btn {white-space:normal;overflow-wrap:anywhere}
+.globe-camera-controls {bottom:var(--dock);max-height:calc(100% - var(--dock) - 6px);overflow-y:auto}
+.cam-ctrl-btn {flex:none;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.narrator-widget {z-index:var(--z-dock);width:min(610px,calc(100vw - 36px))}
+.narrator-content-box {padding:8px 12px;transition:border-color .18s}
+.narrator-content-box.minimized .narrator-badge {display:none}
+.narrator-top-bar {gap:4px;margin:0}
+.story-subtitle-box {max-height:3.9em;margin-top:5px}
+.voice-state {font-size:.84rem;font-weight:800;color:var(--mint);font-variant-numeric:tabular-nums}
+.voice-state[data-loading=true]::before {content:"";display:inline-block;width:11px;height:11px;border:2px solid var(--mint);border-right-color:transparent;border-radius:50%;margin-right:6px;animation:orbit .8s linear infinite}
+@keyframes orbit {to {transform:rotate(360deg)}}
+.ai-voice-picker-popover {width:min(530px,100%);max-height:calc(100dvh - var(--dock) - 12px);overflow:auto}
+.ai-voice-picker-header {flex-wrap:wrap}
+#ai-voice-grid[inert] {display:none}
+#ai-voice-picker-subtitle {color:var(--text-soft);white-space:normal;line-height:1.4}
+.quiz-hud-panel {max-height:calc(100% - var(--dock) - 18px);overscroll-behavior:contain}
+#retry-note:not(:empty) {padding:10px 12px;color:#ffe2ab;background:#473424;border-radius:12px;margin-block:8px}
+#quiz-options-grid .wrong {opacity:1;color:#ffe0df;background:#672b42;border-color:#ffa7a4}
+#quiz-options-grid .correct {color:#082d30;background:var(--mint)}
+#quiz-options-grid :is(.wrong,.correct),.lightbox-card,.nano-modal-card {animation:arrive .18s ease-out}
+@keyframes arrive {from {opacity:.55;transform:translateY(5px)}}
+#gallery-lightbox {z-index:var(--z-overlay)}
+#nano-banana-modal {z-index:calc(var(--z-overlay) + 1)}
+#nano-raw-group-img,.lightbox-media-wrap img,.gallery-card-img,.fact-card-thumb {object-fit:contain}
+#art-status {position:absolute;inset:0;display:grid;place-items:center;color:var(--ink);background:linear-gradient(110deg,#132b54,#285584,#132b54);background-size:200%;animation:shine 1.6s infinite alternate;pointer-events:none}
+@keyframes shine {to {background-position:100%}}
+.lightbox-card {max-height:94dvh;overflow:auto}
+.lightbox-media-wrap {flex-shrink:0}
+@media(max-width:1480px) {
+  .app-header {display:grid;grid-template-columns:auto minmax(0,1fr);padding:5px 12px}
+  .globe-mode-switcher {grid-column:1/-1;grid-row:2}
+  .header-actions {justify-self:end;margin:0}
+  .alphabet-label {display:none}
+}
+@media(max-width:1240px) {
+  .header-actions :is(.score-badge,.lesson-progress-badge),.alphabet-bar-wrap .continent-border-legend {display:none}
+  .narrator-badge,.mascot-container {display:none}
+  .narrator-widget {max-width:min(510px,calc(100vw - 24px))}
+}
+@media(max-width:980px) {
+  .mode-label,.header-actions .pill-text,.lang-option span,.lang-swap-icon,.shortcut-key {display:none}
+  .app-header {grid-template-columns:minmax(0,1fr) auto}
+  .brand-text h1 {white-space:normal}
+  .header-actions {width:auto;gap:4px}
+  .header-actions .action-pill,.mode-btn {padding:4px;justify-content:center;font-size:18px}
+  .header-actions button,.globe-mode-switcher button,.discovery-bar button,.neighbor-chip,.cam-ctrl-btn,
+  .narrator-widget button,.panel-hero-bar button,.panel-tab,.nano-banana-modal button,.quiz-hud-panel button,.panel-close-btn,.lightbox-card button {
+    min-width:44px;min-height:44px
+  }
+  .discovery-top-row {flex-wrap:wrap;gap:3px}
+  .search-box-wrap,.continent-filters {flex:1 1 100%;max-width:100%}
+  .country-search-input {min-height:44px}
+  .narrator-widget {left:8px;bottom:6px;width:calc(100vw - 16px);max-width:540px}
+  .country-explorer-panel {bottom:var(--dock);top:6px;overflow:auto}
+  .country-explorer-panel > * {flex-shrink:0}
+  #panel-scroll-body {overflow:visible;flex:0 0 auto}
+  .panel-sticky-header {position:static}
+  .quiz-hud-panel {left:62px;width:calc(100% - 70px);max-width:430px}
+}
+@media(max-width:600px) {
+  .app-header {grid-template-columns:1fr;gap:3px;padding:4px 8px}
+  .brand-box {display:none}
+  .header-actions,.globe-mode-switcher {width:100%;justify-content:space-evenly}
+  .header-actions .pill-icon,.mode-icon {font-size:1.22rem}
+  .discovery-bar {padding:3px 8px;gap:3px}
+  .alphabet-bar-wrap .continent-border-legend,.alphabet-label,.nano-banana-tip-banner {display:none!important}
+  .strip-toggle-btn [data-i18n] {display:none}
+  .narrator-content-box {padding:4px 7px}
+  .narrator-name-wrap,.narrator-mini-controls {width:100%;justify-content:space-between;gap:2px;flex-wrap:wrap}
+  .narrator-mini-controls button {padding:2px;font-size:.8rem}
+  .narrator-top-bar {gap:1px}
+  .story-subtitle-box {max-height:42px}
+  .narrator-content-box.minimized .narrator-name-wrap {display:none}
+  .ai-voice-grid,.panel-facts-grid,.quiz-options-grid {grid-template-columns:1fr}
+  .country-explorer-panel {width:auto;left:6px;right:6px}
+  .panel-flag-title,.panel-hero-bar,.panel-tabs {gap:4px}
+  .panel-tab {flex:1;white-space:normal;padding:4px}
+  .panel-flag-wrap {max-width:55px}
+  .quiz-hud-panel {padding:10px}
+  .quiz-title-wrap {min-width:0}
+  .nano-modal-header,.nano-modal-top-actions {flex-wrap:wrap;gap:4px;padding:4px}
+  .nano-modal-brand {display:none}
+  .nano-modal-top-actions {width:100%;justify-content:space-between}
+  #btn-nano-toggle-art {font-size:0}
+  #btn-nano-toggle-art::before {content:"⛶";font-size:21px}
+  #nano-art-mode-label {display:none}
+  .nano-lang-btn {padding:3px;font-size:.76rem}
+  .nano-modal-card {height:96dvh}
+  .nano-modal-body {min-height:0}
+  .lightbox-card {display:block;width:96vw}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+#art-status {text-align:center;padding:12%;font-size:var(--body-size);z-index:1}
+.nano-nav-arrow {z-index:3}
+.nano-modal-body {min-height:0;grid-template-rows:minmax(0,1fr)}
+.nano-canvas-stage,.nano-description-panel {min-height:0;max-height:100%}
+.main-stage:has(.ai-voice-picker-popover:not(.hidden)) {overflow:visible;z-index:65}
+#ai-voice-picker-popover {overscroll-behavior:contain}
+@media (max-width:980px) {
+  .header-actions .pill-text,.mode-label {display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .narrator-widget {width:min(490px,calc(100vw - 16px))}
+}
+@media (max-width:600px) {
+  .narrator-widget {max-width:calc(100vw - 16px)}
+  .ai-voice-picker-header>* {min-width:0;max-width:100%;white-space:normal}
+  .nano-canvas-stage {max-height:100%}
+}
+
+/* Atlas 4.2 — Khắc phục chồng lấp HUD, cắt Poster Lightbox, độ tương phản & mobile */
+.quiz-hud-panel { z-index: 45; }
+#geo-lessons-panel { z-index: 44; }
+.country-explorer-panel { z-index: 38; }
+
+/* Tự ẩn bảng Ngày & Đêm khi mở Quiz hoặc Bài học Địa lý để không bao giờ che nút Đóng / câu hỏi */
+.main-stage:has(#quiz-hud-panel:not(.hidden)) #day-night-hud,
+.main-stage:has(#geo-lessons-panel:not(.hidden)) #day-night-hud {
+  display: none !important;
+}
+
+/* Sửa triệt để Poster SVG trong Lightbox bị cắt bên phải ở 1024x768 & 768x1024 */
+.lightbox-media-wrap {
+  width: 100%;
+  max-width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.lightbox-media-wrap > svg {
+  display: block;
+  width: 100% !important;
+  max-width: min(880px, 100%) !important;
+  height: auto !important;
+  max-height: 62dvh !important;
+}
+.lightbox-media-wrap > img {
+  display: block;
+  max-width: 100%;
+  max-height: 62dvh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.lightbox-close-btn,
+#btn-close-voice-picker,
+#btn-close-quiz {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* Cải thiện độ tương phản & gọn gàng cho Popover Chọn Giọng */
+.ai-voice-card {
+  background: #173560;
+  border-color: #4f73a0;
+}
+.ai-voice-card-desc {
+  color: #dbe9ff !important;
+  opacity: 1 !important;
+}
+.ai-voice-picker-subtitle {
+  font-size: 0.85rem;
+}
+
+/* Ở màn hình trung bình <= 1180px: bài học gọn hơn và panel phải không che */
+@media (max-width: 1180px) {
+  #geo-lessons-panel {
+    width: min(440px, calc(100vw - 80px));
+    max-width: min(440px, calc(100vw - 80px));
+  }
+  .main-stage:has(#country-explorer-panel:not(.hidden)) #day-night-hud {
+    display: none !important;
+  }
+}
+
+/* Tinh chỉnh Lightbox & nút đóng trên tablet/mobile */
+@media (max-width: 1080px) {
+  .lightbox-card {
+    width: min(94vw, 900px) !important;
+    max-width: 94vw !important;
+  }
+  .lightbox-info-wrap {
+    padding: 14px 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .country-explorer-panel {
+    bottom: calc(var(--dock) + 4px);
+    padding-bottom: 10px;
+  }
+  .ai-voice-picker-popover {
+    width: calc(100vw - 16px);
+    max-height: calc(100dvh - var(--dock) - 24px);
+  }
+  .quiz-hud-panel {
+    left: 58px;
+    width: calc(100vw - 66px);
+  }
+}

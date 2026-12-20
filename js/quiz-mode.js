@@ -480,6 +480,7 @@
     }
 
     openQuizPanel() {
+      if (window.GlobeApp?.selectedCountryId) window.GlobeApp.closeCountryPanel?.();
       window.GeographyLessons?.cancelPendingNarration();
       // Đóng bảng Bài học nếu đang mở để tránh chồng lấp góc trái
       if (window.GeographyLessons && window.GeographyLessons.isActive) {
@@ -775,6 +776,8 @@
       }
       if (this.questionTextEl) {
         this.questionTextEl.textContent = q.questionText[lang];
+        const retry = document.getElementById('retry-note');
+        if (retry) retry.textContent = q.retry?.[lang] || '';
       }
 
       if (this.optionsGridEl) {
@@ -784,6 +787,10 @@
           btn.type = 'button';
           btn.className = 'quiz-option-btn';
           btn.dataset.countryId = opt.id;
+          if (!this.answered && q.tried?.has(opt.id)) {
+            btn.disabled = true;
+            btn.classList.add('wrong');
+          }
           if (this.answered) {
             btn.disabled = true;
             if (opt.id === q.target.id) {
@@ -795,7 +802,7 @@
 
           // Ẩn cờ trên các nút đáp án khi đề bài đang hiển thị quốc kỳ (tránh ghép hình đoán đúng 100%)
           const hideOptionFlag = !this.answered && (q.qType === 'flag_capital' || q.qType === 'globe_find');
-          const flagUrl = `https://flagcdn.com/w80/${encodeURIComponent((opt.iso2 || 'un').toLowerCase())}.png`;
+          const flagUrl = `assets/ui/flags/${encodeURIComponent((opt.iso2 || 'un').toLowerCase())}.png`;
           btn.innerHTML = hideOptionFlag
             ? `<span>${escapeHtml(opt.name[lang])}</span>`
             : `<img src="${escapeHtml(flagUrl)}" alt="${escapeHtml(opt.name[lang])}" class="quiz-opt-flag" /><span>${escapeHtml(opt.name[lang])}</span>`;
@@ -867,12 +874,15 @@
     submitAnswer(chosenId) {
       if (!this.isActive || !this.currentQuestion || this.answered) return;
       const q = this.currentQuestion;
+      if (q.tried?.has(chosenId)) return;
       const isCorrect = chosenId === q.target.id;
 
       if (isCorrect) {
         this.answered = true;
         q.selectedId = chosenId;
         this.streak += 1;
+        q.retry = null;
+        window.EarthFX?.play(this.streak % 3 === 0 ? 'win' : 'right');
         const bonus = this.streak >= 3 ? 5 : 0;
         this.score += 10 + bonus;
         this.updateScoreAndRankUI();
@@ -883,7 +893,7 @@
         };
 
         this.renderQuestionUI();
-        this.launchConfetti();
+        if (!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) this.launchConfetti();
 
         if (window.GlobeApp) {
           window.GlobeApp.setQuizHighlightId(q.target.id);
@@ -910,6 +920,15 @@
           }
         }
 
+        q.tried ??= new Set();
+        q.tried.add(chosenId);
+        window.EarthFX?.play('retry');
+        q.retry = {
+          vi: wrongNameVi + ' chưa khớp với gợi ý. Thử loại đáp án này và xem lại bản đồ nhé!',
+          en: wrongNameEn + ' does not match the clue. Rule it out and check the map again!'
+        };
+        const retry = document.getElementById('retry-note');
+        if (retry) retry.textContent = q.retry[this.lang];
         const retrySpeech = {
           vi: `Ồ, ${wrongNameVi} chưa phải đáp án đúng rồi! Em hãy đọc kỹ gợi ý hoặc bấm nút Gợi ý trên bản đồ để tìm ra đáp án nhé!`,
           en: `Oops, ${wrongNameEn} is not the right answer yet! Read the clue carefully or press the Map Hint button to try again!`

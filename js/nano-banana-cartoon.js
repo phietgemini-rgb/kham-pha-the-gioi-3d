@@ -545,6 +545,7 @@
       this.showRawGroupArtOnly = true;
       this.isFullscreenArt = false;
 
+      window.EarthFX?.play('open');
       this.modalEl.classList.remove('hidden');
       this.renderActiveCardModal(true);
     }
@@ -632,17 +633,27 @@
       const fallbackQueue = [...new Set([primaryPath, pngPath, groupPath].filter(Boolean))];
       if (this.rawGroupImgEl && fallbackQueue.length > 0) {
         let attemptIdx = 0;
+        const status = document.getElementById('art-status');
+        if (status) {
+          status.textContent = this.lang === 'vi' ? 'Đang tải tranh…' : 'Loading picture…';
+          status.classList.remove('hidden');
+        }
+        this.rawGroupImgEl.onload = () => status?.classList.add('hidden');
         this.rawGroupImgEl.alt = priTitle || country.name[this.lang] || 'Cartoon Illustration';
         this.rawGroupImgEl.onerror = () => {
           attemptIdx++;
           if (attemptIdx < fallbackQueue.length) {
             this.rawGroupImgEl.src = fallbackQueue[attemptIdx];
           } else {
+            status?.classList.add('hidden');
             this.rawGroupImgEl.onerror = null;
             this.rawGroupImgEl.classList.add('hidden');
             if (this.canvasEl) {
-              this.canvasEl.classList.remove('hidden');
-              this.drawHighResCartoonCanvas(country, cardData);
+              this.canvasEl.classList.add('hidden');
+              if (status) {
+                status.textContent = this.lang === 'vi' ? 'Chưa tải được tranh. Em có thể đọc phần mô tả bên cạnh.' : 'Picture unavailable. You can still read the description.';
+                status.classList.remove('hidden');
+              }
             }
           }
         };

@@ -453,7 +453,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món Couscous truyền thống thơm xốp hấp cùng thịt hầm và rau củ",
+        "vi": "Couscous truyền thống thơm xốp hấp cùng thịt hầm và rau củ",
         "en": "Fluffy steamed Couscous semolina served with savory vegetable broth and tender meat"
       }
     },
@@ -707,7 +707,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món súp hầm Escudella thơm nức lòng với mì ống và thịt viên sưởi ấm mùa đông",
+        "vi": "súp hầm Escudella thơm nức lòng với mì ống và thịt viên sưởi ấm mùa đông",
         "en": "Comforting Escudella winter stew brimming with hearty meatballs and pasta shells"
       }
     },
@@ -834,7 +834,7 @@
       },
       "food": {
         "emoji": "🍗",
-        "vi": "Món gà sốt quả cọ Muamba de Galinha béo ngậy ăn cùng cháo sắn Funge dẻo thơm",
+        "vi": "gà sốt quả cọ Muamba de Galinha béo ngậy ăn cùng cháo sắn Funge dẻo thơm",
         "en": "Savory Muamba de Galinha chicken cooked in red palm oil served with warm cassava Funge"
       }
     },
@@ -3247,7 +3247,7 @@
       },
       "food": {
         "emoji": "🌶️",
-        "vi": "Món Ema Datshi (ớt cay om phô mai béo ngậy truyền thống ăn kèm gạo đỏ hữu cơ)",
+        "vi": "Ema Datshi (ớt cay om phô mai béo ngậy truyền thống ăn kèm gạo đỏ hữu cơ)",
         "en": "Ema Datshi (spicy chilies cooked with yak cheese) served with nutty red rice"
       }
     },
@@ -3584,7 +3584,7 @@
     },
     "area": {
       "km2": 581730,
-      "vi": "Khoảng 581.730 km²",
+      "vi": "581.730 km²",
       "en": "About 581,730 km²"
     },
     "population": {
@@ -3711,7 +3711,7 @@
     },
     "area": {
       "km2": 8515767,
-      "vi": "Khoảng 8.515.767 km² (quốc gia rộng lớn nhất Nam Mỹ)",
+      "vi": "8.515.767 km² (quốc gia rộng lớn nhất Nam Mỹ)",
       "en": "About 8,515,767 km² (largest country in South America)"
     },
     "population": {
@@ -3965,7 +3965,7 @@
     },
     "area": {
       "km2": 5765,
-      "vi": "Khoảng 5.765 km²",
+      "vi": "5.765 km²",
       "en": "About 5,765 km²"
     },
     "population": {
@@ -4092,7 +4092,7 @@
     },
     "area": {
       "km2": 110994,
-      "vi": "Khoảng 110.994 km²",
+      "vi": "110.994 km²",
       "en": "About 110,994 km²"
     },
     "population": {
@@ -4219,7 +4219,7 @@
     },
     "area": {
       "km2": 274200,
-      "vi": "Khoảng 274.200 km²",
+      "vi": "274.200 km²",
       "en": "About 274,200 km²"
     },
     "population": {
@@ -4346,7 +4346,7 @@
     },
     "area": {
       "km2": 27834,
-      "vi": "Khoảng 27.834 km²",
+      "vi": "27.834 km²",
       "en": "About 27,834 km²"
     },
     "population": {
@@ -4473,7 +4473,7 @@
     },
     "area": {
       "km2": 181035,
-      "vi": "Khoảng 181.035 km²",
+      "vi": "181.035 km²",
       "en": "About 181,035 km²"
     },
     "population": {
@@ -4600,7 +4600,7 @@
     },
     "area": {
       "km2": 475442,
-      "vi": "Khoảng 475.442 km²",
+      "vi": "475.442 km²",
       "en": "About 475,442 km²"
     },
     "population": {
@@ -4727,7 +4727,7 @@
     },
     "area": {
       "km2": 9984670,
-      "vi": "Khoảng 9.984.670 km² (quốc gia có diện tích lớn thứ 2 thế giới)",
+      "vi": "9.984.670 km² (quốc gia có diện tích lớn thứ 2 thế giới)",
       "en": "About 9,984,670 km² (2nd largest country in the world)"
     },
     "population": {
@@ -4854,7 +4854,7 @@
     },
     "area": {
       "km2": 4033,
-      "vi": "Khoảng 4.033 km² (quần đảo gồm 10 đảo núi lửa)",
+      "vi": "4.033 km² (quần đảo gồm 10 đảo núi lửa)",
       "en": "About 4,033 km² (archipelago of 10 volcanic islands)"
     },
     "population": {
@@ -5616,7 +5616,7 @@
     },
     "area": {
       "km2": 9596960,
-      "vi": "Khoảng 9.596.960 km² (quốc gia rộng lớn thứ tư thế giới với non sông hùng vĩ)",
+      "vi": "9.596.960 km² (quốc gia rộng lớn thứ tư thế giới với non sông hùng vĩ)",
       "en": "Approximately 9,596,960 km² (fourth largest country in the world, spanning vast geographic zones)"
     },
     "population": {
@@ -6422,7 +6422,7 @@
       },
       "food": {
         "emoji": "🥘",
-        "vi": "Món nướng chuông sắt Peka & Bánh rán ngọt ngào Fritule",
+        "vi": "nướng chuông sắt Peka & Bánh rán ngọt ngào Fritule",
         "en": "Slow-cooked Peka & Sweet Fritule mini doughnuts"
       }
     },
@@ -7013,7 +7013,7 @@
     },
     "area": {
       "km2": 2344858,
-      "vi": "Khoảng 2.344.858 km² (quốc gia có diện tích lớn thứ 2 ở châu Phi)",
+      "vi": "2.344.858 km² (quốc gia có diện tích lớn thứ 2 ở châu Phi)",
       "en": "About 2,344,858 km² (the 2nd largest country in Africa)"
     },
     "population": {
@@ -7139,7 +7139,7 @@
     },
     "area": {
       "km2": 43094,
-      "vi": "Khoảng 43.094 km² (chưa bao gồm đảo Greenland và Quần đảo Faroe)",
+      "vi": "43.094 km² (chưa bao gồm đảo Greenland và Quần đảo Faroe)",
       "en": "About 43,094 km² (excluding Greenland and the Faroe Islands)"
     },
     "population": {
@@ -7265,7 +7265,7 @@
     },
     "area": {
       "km2": 23200,
-      "vi": "Khoảng 23.200 km²",
+      "vi": "23.200 km²",
       "en": "About 23,200 km²"
     },
     "population": {
@@ -7391,7 +7391,7 @@
     },
     "area": {
       "km2": 751,
-      "vi": "Khoảng 751 km²",
+      "vi": "751 km²",
       "en": "About 751 km²"
     },
     "population": {
@@ -7517,7 +7517,7 @@
     },
     "area": {
       "km2": 48671,
-      "vi": "Khoảng 48.671 km²",
+      "vi": "48.671 km²",
       "en": "About 48,671 km²"
     },
     "population": {
@@ -7644,7 +7644,7 @@
     },
     "area": {
       "km2": 14874,
-      "vi": "Khoảng 14.874 km²",
+      "vi": "14.874 km²",
       "en": "About 14,874 km²"
     },
     "population": {
@@ -7770,7 +7770,7 @@
     },
     "area": {
       "km2": 256370,
-      "vi": "Khoảng 256.370 km²",
+      "vi": "256.370 km²",
       "en": "About 256,370 km²"
     },
     "population": {
@@ -7897,7 +7897,7 @@
     },
     "area": {
       "km2": 1002450,
-      "vi": "Khoảng 1.002.450 km²",
+      "vi": "1.002.450 km²",
       "en": "About 1,002,450 km²"
     },
     "population": {
@@ -8024,7 +8024,7 @@
     },
     "area": {
       "km2": 21041,
-      "vi": "Khoảng 21.041 km²",
+      "vi": "21.041 km²",
       "en": "About 21,041 km²"
     },
     "population": {
@@ -8151,7 +8151,7 @@
     },
     "area": {
       "km2": 28051,
-      "vi": "Khoảng 28.051 km²",
+      "vi": "28.051 km²",
       "en": "About 28,051 km²"
     },
     "population": {
@@ -8574,7 +8574,7 @@
       },
       "food": {
         "emoji": "🌽",
-        "vi": "Món cháo ngô Siphuphe đậu phộng thơm béo",
+        "vi": "cháo ngô Siphuphe đậu phộng thơm béo",
         "en": "Siphuphe peanut and corn mash"
       }
     },
@@ -9081,7 +9081,7 @@
       },
       "food": {
         "emoji": "🥥",
-        "vi": "Món gỏi cá ướp nước cốt dừa Kokoda và tiệc nướng hố đá Lovo",
+        "vi": "gỏi cá ướp nước cốt dừa Kokoda và tiệc nướng hố đá Lovo",
         "en": "Kokoda raw fish salad in coconut cream and Lovo feast"
       }
     },
@@ -9713,7 +9713,7 @@
       },
       "food": {
         "emoji": "🥘",
-        "vi": "Món gà Poulet Nyembwe sốt bơ cọ béo ngậy",
+        "vi": "gà Poulet Nyembwe sốt bơ cọ béo ngậy",
         "en": "Poulet Nyembwe (chicken in spiced palm butter sauce)"
       }
     },
@@ -10474,7 +10474,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món hầm Oil Down thơm lừng nước cốt dừa & Kẹo socola hạt nhục đậu khấu",
+        "vi": "hầm Oil Down thơm lừng nước cốt dừa & Kẹo socola hạt nhục đậu khấu",
         "en": "Oil Down (comforting one-pot national dish in coconut milk) & Spiced nutmeg chocolate"
       }
     },
@@ -10728,7 +10728,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món gà hầm cay Pepián, Bánh ngô Tortilla & Thức uống Socola nóng Maya",
+        "vi": "gà hầm cay Pepián, Bánh ngô Tortilla & Thức uống Socola nóng Maya",
         "en": "Pepián rich chicken stew, Fresh corn tortillas & Traditional Maya hot chocolate"
       }
     },
@@ -11236,7 +11236,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món thịt hầm mật sắn Pepperpot truyền thống & Bánh mì dẹt Roti cà ri",
+        "vi": "thịt hầm mật sắn Pepperpot truyền thống & Bánh mì dẹt Roti cà ri",
         "en": "Guyanese Pepperpot stew (slow-cooked with cassareep) & Roti with curry"
       }
     },
@@ -12629,7 +12629,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món hầm Ireland (Irish Stew) từ thịt cừu, khoai tây và bánh mì Soda",
+        "vi": "hầm Ireland (Irish Stew) từ thịt cừu, khoai tây và bánh mì Soda",
         "en": "Irish Stew with lamb and potatoes & Soda Bread"
       }
     },
@@ -13137,7 +13137,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món Garba (cá ngừ chiên ăn kèm bột củ sắn hấp attiéké) và Alloco (chuối mật chiên)",
+        "vi": "Garba (cá ngừ chiên ăn kèm bột củ sắn hấp attiéké) và Alloco (chuối mật chiên)",
         "en": "Garba (fried tuna served with fermented cassava couscous attiéké) and Alloco (fried sweet plantains)"
       }
     },
@@ -13645,7 +13645,7 @@
       },
       "food": {
         "emoji": "🥘",
-        "vi": "Món cơm thịt cừu sốt sữa chua khô Mansaf truyền thống",
+        "vi": "cơm thịt cừu sốt sữa chua khô Mansaf truyền thống",
         "en": "Mansaf (Lamb cooked in fermented dried yogurt sauce served with fragrant rice)"
       }
     },
@@ -13772,7 +13772,7 @@
       },
       "food": {
         "emoji": "🥟",
-        "vi": "Món thịt hầm mì Beshbarmak và bánh bột chiên phồng Baursak",
+        "vi": "thịt hầm mì Beshbarmak và bánh bột chiên phồng Baursak",
         "en": "Beshbarmak (Five fingers meat & pasta dish) and Baursak fried dough puffs"
       }
     },
@@ -14280,7 +14280,7 @@
       },
       "food": {
         "emoji": "🍛",
-        "vi": "Món cơm chiên thịt cừu gia vị Machboos và cá chim chiên Zubaidi",
+        "vi": "cơm chiên thịt cừu gia vị Machboos và cá chim chiên Zubaidi",
         "en": "Machboos (spiced basmati rice with tender lamb or chicken) and Pomfret fish"
       }
     },
@@ -17707,7 +17707,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món hầm truyền thống Goat Water nấu với thảo mộc núi rừng",
+        "vi": "hầm truyền thống Goat Water nấu với thảo mộc núi rừng",
         "en": "Traditional Goat Water spiced stew"
       }
     },
@@ -18720,7 +18720,7 @@
       },
       "food": {
         "emoji": "🍠",
-        "vi": "Món hầm Bougna truyền thống nấu từ khoai từ, chuối, gà và nước cốt dừa gói lá chuối",
+        "vi": "hầm Bougna truyền thống nấu từ khoai từ, chuối, gà và nước cốt dừa gói lá chuối",
         "en": "Traditional Kanak Bougna baked in banana leaves with coconut milk"
       }
     },
@@ -19101,7 +19101,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món ngũ cốc hấp Dambou",
+        "vi": "ngũ cốc hấp Dambou",
         "en": "Dambou (steamed cereal with moringa)"
       }
     },
@@ -19736,7 +19736,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món đậu hầm thố đất Tavče Gravče",
+        "vi": "đậu hầm thố đất Tavče Gravče",
         "en": "Tavče Gravče baked beans"
       }
     },
@@ -20244,7 +20244,7 @@
       },
       "food": {
         "emoji": "🍖",
-        "vi": "Món thịt nướng lò đất Shuwa và quả chà là ngọt",
+        "vi": "thịt nướng lò đất Shuwa và quả chà là ngọt",
         "en": "Shuwa slow-cooked meat and sweet dates"
       }
     },
@@ -23671,7 +23671,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món hầm Calulu truyền thống nấu cá, tôm và lá thơm",
+        "vi": "hầm Calulu truyền thống nấu cá, tôm và lá thơm",
         "en": "Traditional Calulu slow-cooked fish and herb stew"
       }
     },
@@ -24433,7 +24433,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món hầm lá sắn Cassava Leaf Stew ăn kèm cơm trắng",
+        "vi": "hầm lá sắn Cassava Leaf Stew ăn kèm cơm trắng",
         "en": "Rich cassava leaf stew served over fragrant steamed rice"
       }
     },
@@ -26337,7 +26337,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món nướng Pom củ khoai hầm thịt gà và cơm rang Moksi Alesi",
+        "vi": "nướng Pom củ khoai hầm thịt gà và cơm rang Moksi Alesi",
         "en": "Pom baked chicken casserole and Moksi Alesi mixed rice"
       }
     },
@@ -26971,7 +26971,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món ăn Qurutob & Cơm Plov",
+        "vi": "ăn Qurutob & Cơm Plov",
         "en": "Qurutob & Plov"
       }
     },
@@ -27477,7 +27477,7 @@
       },
       "food": {
         "emoji": "🍛",
-        "vi": "Món cơm súp bơ đậu phộng Domoda & Cơm Benachin",
+        "vi": "cơm súp bơ đậu phộng Domoda & Cơm Benachin",
         "en": "Domoda Peanut Stew & Benachin"
       }
     },
@@ -30389,7 +30389,7 @@
       },
       "food": {
         "emoji": "🍲",
-        "vi": "Món canh hầm nồi đá nóng Saltah và Cà phê Mocha nguyên bản",
+        "vi": "canh hầm nồi đá nóng Saltah và Cà phê Mocha nguyên bản",
         "en": "Saltah boiling stone-pot stew and Original Mocha coffee"
       }
     },

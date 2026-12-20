@@ -3,7 +3,7 @@ chcp 65001 >nul
 title Kham Pha Trai Dat 3D - Khoi Dong Ung Dung
 setlocal EnableExtensions
 set "APP_DIR=%~dp0"
-set "APP_URL=http://127.0.0.1:8765/index.html?v=20261220_webp"
+set "APP_URL=http://127.0.0.1:8765/index.html?v=20261220_v42"
 
 echo ============================================================================
 echo   KHAM PHA TRAI DAT 3D - PHONG THU 10 GIONG DOC AI CHUYEN NGHIEP

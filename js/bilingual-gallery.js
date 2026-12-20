@@ -55,6 +55,20 @@
       this.btnSpeakPoster = document.getElementById('btn-speak-poster');
       this.btnFullscreenPoster = document.getElementById('btn-fullscreen-poster');
 
+      const move = direction => {
+        if (!this.activeLightboxData || !this.slides?.length) return;
+        const index = this.activeLightboxData.slideIndex ?? (direction > 0 ? -1 : 0);
+        this.openLightbox(this.slides[(index + direction + this.slides.length) % this.slides.length]);
+      };
+      document.getElementById('lb-prev')?.addEventListener('click', () => move(-1));
+      document.getElementById('lb-next')?.addEventListener('click', () => move(1));
+      window.addEventListener('keydown', event => {
+        if (!this.activeLightboxData || window.NanoBananaCartoon?.isOpen() || event.altKey || event.ctrlKey || event.metaKey) return;
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+          event.preventDefault();
+          move(event.key === 'ArrowLeft' ? -1 : 1);
+        }
+      });
       if (this.lightboxCloseBtn) {
         this.lightboxCloseBtn.addEventListener('click', () => this.closeLightbox());
       }
@@ -750,6 +764,7 @@
       const secLang = isVi ? 'en' : 'vi';
       const items = this.buildGalleryItems(country);
 
+      this.slides = [];
       this.galleryGridEl.innerHTML = '';
 
       const mapTypeToCardKey = {
@@ -835,19 +850,15 @@
           });
         }
 
+        const slide = { isSvgMarkup: false, imgUrl: cardPaths.primaryPath,
+          fallbackImgUrl: fallbackImgPath, typeBadge: typeMeta, title: item.title,
+          caption: item.caption, speechPayload, slideIndex: this.slides.length };
+        this.slides.push(slide);
         cardEl.addEventListener('click', () => {
           if (window.NanoBananaCartoon && !isDuplicateCardType) {
             window.NanoBananaCartoon.openCardModal(country, baseCardKey);
           } else {
-            this.openLightbox({
-              isSvgMarkup: false,
-              imgUrl: cardPaths.primaryPath,
-              fallbackImgUrl: fallbackImgPath,
-              typeBadge: typeMeta,
-              title: item.title,
-              caption: item.caption,
-              speechPayload
-            });
+            this.openLightbox(slide);
           }
         });
 
@@ -871,6 +882,7 @@
       };
 
       this.updateLightboxLanguage(this.lang);
+      window.EarthFX?.play('open');
       this.lightboxEl.classList.remove('hidden');
 
       // Tự động thuyết minh bức ảnh khi phóng to

@@ -14,12 +14,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
 
   <!-- Stylesheet chính & Bài học Địa lý -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220_v3" />
-  <link rel="stylesheet" href="css/geography-lessons.css?v=20261220_v2" />
+  <link rel="stylesheet" href="css/styles.css?v=20261220_v42" />
+  <link rel="stylesheet" href="css/geography-lessons.css?v=20261220_v42" />
 
   <!-- Thư viện 3D Three.js & Globe.gl nạp trực tiếp từ bản nội bộ siêu tốc (kèm fallback CDN) -->
-  <script src="js/vendor/three.min.js?v=20261220_v1" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js'"></script>
-  <script src="js/vendor/globe.gl.min.js?v=20261220_v1" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/globe.gl@2.32.1/dist/globe.gl.min.js'"></script>
+  <script src="js/vendor/three.min.js?v=20261220_v42" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js'"></script>
+  <script src="js/vendor/globe.gl.min.js?v=20261220_v42" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/globe.gl@2.32.1/dist/globe.gl.min.js'"></script>
 </head>
 <body class="lang-vi">
   <!-- Nền sao vũ trụ lấp lánh & hiệu ứng pháo hoa -->
@@ -77,6 +77,7 @@
 
     <!-- Nhóm nút chức năng bên phải Header -->
     <div class="header-actions">
+      <button type="button" id="btn-sfx" aria-label="Âm thanh nút bấm" aria-pressed="true">🔊</button>
       <!-- Nút Mở Đố Vui Thám Hiểm Nhí -->
       <button type="button" id="btn-open-quiz" class="action-pill quiz-pill">
         <span class="pill-icon">🎯</span>
@@ -93,12 +94,12 @@
       <!-- Nút Chuyển Đổi Song Ngữ Anh / Việt Tức Thời -->
       <button type="button" id="btn-lang-toggle" class="lang-toggle-btn" title="Đổi ngôn ngữ Tiếng Việt ⇄ English (Phím tắt: L)" data-i18n-title="titleLangToggle">
         <span class="lang-option lang-vi-pill active" id="lang-pill-vi">
-          <img src="https://flagcdn.com/w40/vn.png" alt="VN" class="mini-flag" />
+          <img src="assets/ui/flags/vn.png" alt="VN" class="mini-flag" />
           <span>Tiếng Việt</span>
         </span>
         <span class="lang-swap-icon">⇄</span>
         <span class="lang-option lang-en-pill" id="lang-pill-en">
-          <img src="https://flagcdn.com/w40/gb.png" alt="EN" class="mini-flag" />
+          <img src="assets/ui/flags/gb.png" alt="EN" class="mini-flag" />
           <span>English</span>
         </span>
         <kbd class="shortcut-key">L</kbd>
@@ -343,6 +344,7 @@
           </div>
         </div>
 
+        <div class="voice-state" role="status" id="voice-state"></div>
         <div class="narrator-top-bar">
           <div class="narrator-name-wrap">
             <span class="narrator-badge" data-i18n="narratorName">🌟 Bé Sao Kể Chuyện</span>
@@ -427,6 +429,7 @@
         </p>
 
         <!-- 4 Đáp án lựa chọn -->
+        <div role="status" id="retry-note"></div>
         <div id="quiz-options-grid" class="quiz-options-grid"></div>
 
         <!-- Phản hồi kết quả & Nút Câu tiếp theo -->
@@ -648,6 +651,7 @@
       <!-- Nội dung chính: Khung Tranh Hoạt Hình + Hộp Mô Tả Chi Tiết Song Ngữ -->
       <div class="nano-modal-body">
         <div class="nano-canvas-stage">
+          <div id="art-status" class="hidden" role="status"></div>
           <canvas id="nano-cartoon-canvas" width="1280" height="740" class="hidden"></canvas>
           <img id="nano-raw-group-img" class="nano-raw-group-img" alt="Cartoon Illustration Artwork" />
           <!-- Nút chuyển thẻ Trước / Tiếp theo ngay trên khung tranh -->
@@ -697,6 +701,8 @@
       </div>
       <div class="lightbox-info-wrap">
         <div class="lightbox-title-row">
+          <button type="button" id="lb-prev" aria-label="←">❮</button>
+          <button type="button" id="lb-next" aria-label="→">❯</button>
           <span id="lightbox-type-badge" class="lightbox-type-badge">🏞️ Danh thắng</span>
           <button type="button" id="btn-lightbox-speak" class="hero-story-btn lightbox-speak-btn">
             🔊 <span data-i18n="lightboxSpeakBtn">Nghe thuyết minh bức ảnh này</span>
@@ -711,18 +717,19 @@
   </div>
 
   <!-- ================= DỮ LIỆU ĐỊA LÝ, QUỐC GIA & TRANH MINH HỌA HOẠT HÌNH ================= -->
-  <script src="data/world_geojson.js?v=20261220_v1"></script>
-  <script src="data/countries_database.js?v=20261220_v1" onerror="console.info('Đang chờ tổng hợp countries_database.js, sử dụng cơ sở dữ liệu dự phòng thông minh.')"></script>
-  <script src="data/cartoon_cards_database.js?v=20261220_webp" onerror="console.info('Đang sử dụng bộ tổng hợp mô tả tranh minh họa thông minh.')"></script>
+  <script src="data/world_geojson.js?v=20261220_v42"></script>
+  <script src="data/countries_database.js?v=20261220_v42" onerror="console.info('Đang chờ tổng hợp countries_database.js, sử dụng cơ sở dữ liệu dự phòng thông minh.')"></script>
+  <script src="data/cartoon_cards_database.js?v=20261220_v42" onerror="console.info('Đang sử dụng bộ tổng hợp mô tả tranh minh họa thông minh.')"></script>
 
   <!-- ================= MODULES LOGIC ỨNG DỤNG ================= -->
-  <script src="data/voice_text_overrides.js?v=20261220_v1"></script>
-  <script src="js/speech-text.js?v=20261220_v1"></script>
-  <script src="js/voice-narrator.js?v=20261220_audio2"></script>
-  <script src="js/bilingual-gallery.js?v=20261220_webp"></script>
-  <script src="js/nano-banana-cartoon.js?v=20261220_webp"></script>
-  <script src="js/quiz-mode.js?v=20261220_v2"></script>
-  <script src="js/globe-app.js?v=20261220_webp"></script>
-  <script src="js/geography-lessons.js?v=20261220_v1"></script>
+  <script src="data/voice_text_overrides.js?v=20261220_v42"></script>
+  <script src="js/speech-text.js?v=20261220_v42"></script>
+  <script src="js/ui-sfx.js?v=20261220_v42"></script>
+  <script src="js/voice-narrator.js?v=20261220_v42"></script>
+  <script src="js/bilingual-gallery.js?v=20261220_v42"></script>
+  <script src="js/nano-banana-cartoon.js?v=20261220_v42"></script>
+  <script src="js/quiz-mode.js?v=20261220_v42"></script>
+  <script src="js/globe-app.js?v=20261220_v42"></script>
+  <script src="js/geography-lessons.js?v=20261220_v42"></script>
 </body>
 </html>

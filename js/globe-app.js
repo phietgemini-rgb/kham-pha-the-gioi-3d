@@ -49,8 +49,8 @@
       quizGlobeInstruction: '💡 Em có thể bấm trực tiếp vào quốc gia đó trên Quả Địa Cầu 3D hoặc chọn 1 trong 4 đáp án dưới đây!',
       quizExploreCountry: 'Xem chi tiết nước này',
       quizNextBtn: 'Câu tiếp theo',
-      listenFullStory: 'Nghe Bé Sao Kể Chuyện Quốc Gia Này',
-      listenAllFacts: 'Đọc Hồ Sơ',
+      listenFullStory: 'Nghe câu chuyện',
+      listenAllFacts: 'Nghe hồ sơ',
       nanoBananaTip: 'Bấm vào <strong>bất kỳ thẻ thông tin nào</strong> bên dưới để mở <strong>Tranh Minh Họa Hoạt Hình</strong> mô tả chi tiết!',
       viewCartoonLabel: 'Xem tranh',
       nanoSpeakBtn: 'Nghe Thuyết Minh Tranh',
@@ -166,7 +166,7 @@
       quizGlobeInstruction: '💡 Click directly on the country on the 3D Globe or choose one of the 4 options below!',
       quizExploreCountry: 'Explore this country',
       quizNextBtn: 'Next Question',
-      listenFullStory: 'Listen to Full Country Story',
+      listenFullStory: 'Listen to story',
       listenAllFacts: 'Read Facts',
       nanoBananaTip: 'Click on <strong>ANY info card</strong> below to open its <strong>Cartoon Illustration</strong> &amp; detailed story!',
       viewCartoonLabel: 'Cartoon',
@@ -276,7 +276,7 @@
     const fallbackSvg = code === 'vn'
       ? "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23da251d'/%3E%3Cpolygon points='15,4 16.8,9.5 22.5,9.5 17.9,12.8 19.6,18 15,14.8 10.4,18 12.1,12.8 7.5,9.5 13.2,9.5' fill='%23ff0'/%3E%3C/svg%3E"
       : "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23012169'/%3E%3Cpath d='M0,0 L30,20 M30,0 L0,20' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M0,0 L30,20 M30,0 L0,20' stroke='%23c8102e' stroke-width='2'/%3E%3Cpath d='M15,0 V20 M0,10 H30' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M15,0 V20 M0,10 H30' stroke='%23c8102e' stroke-width='3'/%3E%3C/svg%3E";
-    return `<img src="https://flagcdn.com/w20/${code}.png" onerror="this.onerror=null;this.src='${fallbackSvg}'" alt="${label}" class="mini-flag" style="vertical-align:middle;margin-right:3px;" />`;
+    return `<img src="assets/ui/flags/${code}.png" onerror="this.onerror=null;this.src='${fallbackSvg}'" alt="${label}" class="mini-flag" style="vertical-align:middle;margin-right:3px;" />`;
   }
 
   // Bảng màu rực rỡ, tươi sáng dành cho chế độ Kids Atlas Mode
@@ -855,6 +855,11 @@
 
       if (this.btnNarrateStory) {
         this.btnNarrateStory.addEventListener('click', () => {
+          const voice = window.VoiceNarrator;
+          if (voice?.isSpeaking && voice.sourceButton === this.btnNarrateStory.id) {
+            voice.togglePlayPause();
+            return;
+          }
           const c = this.getSelectedCountry();
           if (c && window.VoiceNarrator) {
             this.narrate('speakCountryStory', c, true);
@@ -863,6 +868,11 @@
       }
       if (this.btnNarrateAllFacts) {
         this.btnNarrateAllFacts.addEventListener('click', () => {
+          const voice = window.VoiceNarrator;
+          if (voice?.isSpeaking && voice.sourceButton === this.btnNarrateAllFacts.id) {
+            voice.togglePlayPause();
+            return;
+          }
           const c = this.getSelectedCountry();
           if (c && window.VoiceNarrator) {
             this.narrate('speakCountryProfile', c);
@@ -1709,9 +1719,26 @@
       if (!this.globe) return;
 
       if (mode === 'satellite') {
-        this.globe
-          .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
-          .bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png');
+        const texture = (file, setter) => {
+          const localSrc = 'assets/ui/' + file;
+          const cdn = 'https://unpkg.com/three-globe/example/img/' + file;
+          const tryLoad = (src, fallbackSrc) => {
+            const image = new Image();
+            if (src.startsWith('http')) image.crossOrigin = 'anonymous';
+            image.onload = () => {
+              if (this.globeMode === 'satellite') this.globe[setter](src);
+            };
+            image.onerror = () => {
+              if (this.globeMode !== 'satellite') return;
+              if (fallbackSrc) tryLoad(fallbackSrc, null);
+              else this.globe[setter](setter === 'bumpImageUrl' ? null : this.kidsOceanDataUrl);
+            };
+            image.src = src;
+          };
+          tryLoad(localSrc, cdn);
+        };
+        texture('earth-blue-marble.jpg', 'globeImageUrl');
+        texture('earth-topology.png', 'bumpImageUrl');
       } else {
         this.globe
           .globeImageUrl(this.kidsOceanDataUrl)
@@ -1788,7 +1815,7 @@
           const c = d.country;
           const el = document.createElement('div');
           el.className = 'globe-animal-pin';
-          const flagUrl = `https://flagcdn.com/w40/${encodeURIComponent((c.iso2 || 'un').toLowerCase())}.png`;
+          const flagUrl = `assets/ui/flags/${encodeURIComponent((c.iso2 || 'un').toLowerCase())}.png`;
           const emoji = escapeHtml(c.symbols?.animal?.emoji || '🐾');
           el.innerHTML = `
             <span class="pin-emoji">${emoji}</span>
@@ -1998,7 +2025,7 @@
       if (!this.tooltipEl || !country) return;
       const isVi = this.lang === 'vi';
       const secLang = isVi ? 'en' : 'vi';
-      const flagUrl = `https://flagcdn.com/w80/${encodeURIComponent((country.iso2 || 'un').toLowerCase())}.png`;
+      const flagUrl = `assets/ui/flags/${encodeURIComponent((country.iso2 || 'un').toLowerCase())}.png`;
       const animal = country.symbols?.animal || { emoji: '🐾', vi: '', en: '' };
       const greeting = isVi
         ? (country.language?.greeting || 'Xin chào!')
@@ -2071,6 +2098,13 @@
       this.stopNarration();
       if (window.NanoBananaCartoon?.currentCountry?.id !== id) window.NanoBananaCartoon?.closeModal();
 
+      if (openPanel) {
+        if (window.innerWidth <= 980) {
+          if (window.GeographyLessons?.isActive) window.GeographyLessons.closeLessonsPanel();
+          if (window.QuizMode?.isActive) window.QuizMode.closeQuizPanel();
+        }
+        window.EarthFX?.play('country');
+      }
       this.selectedCountryId = id;
       if (keepAutoRotate || this.globeMode === 'realtime') {
         this.setAutoRotate(true);
@@ -2166,7 +2200,12 @@
       const geoFeature = this.featureById.get(country.id);
 
       if (this.panelFlagImg) {
-        this.panelFlagImg.src = `https://flagcdn.com/w320/${(country.iso2 || 'un').toLowerCase()}.png`;
+        const _fCode = (country.iso2 || 'un').toLowerCase();
+        this.panelFlagImg.onerror = () => {
+          this.panelFlagImg.onerror = null;
+          this.panelFlagImg.src = `assets/ui/flags/${_fCode}.png`;
+        };
+        this.panelFlagImg.src = `https://flagcdn.com/w320/${_fCode}.png`;
         this.panelFlagImg.alt = country.name[this.lang];
       }
       if (this.panelContinentBadge) {
@@ -2512,7 +2551,7 @@
         const chip = document.createElement('button');
         chip.type = 'button';
         chip.className = 'neighbor-chip';
-        const flagUrl = `https://flagcdn.com/w40/${encodeURIComponent((nb.iso2 || 'un').toLowerCase())}.png`;
+        const flagUrl = `assets/ui/flags/${encodeURIComponent((nb.iso2 || 'un').toLowerCase())}.png`;
         chip.innerHTML = `
           <img src="${flagUrl}" alt="" />
           <span>${escapeHtml(nb.symbols?.animal?.emoji || '🐾')} ${escapeHtml(nb.name[this.lang])}</span>
@@ -2704,7 +2743,7 @@
         const card = document.createElement('div');
         card.className = `mini-country-card${c.id === this.selectedCountryId ? ' active' : ''}`;
         card.dataset.countryId = c.id;
-        const flagUrl = `https://flagcdn.com/w40/${encodeURIComponent((c.iso2 || 'un').toLowerCase())}.png`;
+        const flagUrl = `assets/ui/flags/${encodeURIComponent((c.iso2 || 'un').toLowerCase())}.png`;
         card.innerHTML = `
           <img src="${flagUrl}" alt="" class="mini-card-flag" loading="lazy" />
           <div class="mini-card-info">
@@ -2801,7 +2840,7 @@
       matches.forEach(c => {
         const item = document.createElement('div');
         item.className = 'search-result-item';
-        const flagUrl = `https://flagcdn.com/w40/${encodeURIComponent((c.iso2 || 'un').toLowerCase())}.png`;
+        const flagUrl = `assets/ui/flags/${encodeURIComponent((c.iso2 || 'un').toLowerCase())}.png`;
         item.innerHTML = `
           <div class="search-item-left">
             <img src="${flagUrl}" alt="" class="search-item-flag" />

@@ -44,7 +44,7 @@
       const response = await fetch(url, { ...options, signal: controller.signal });
       // Keep the timeout active until the body has arrived as well.
       const blob = await response.blob();
-      return { ok: response.ok, status: response.status, blob, json: () => blob.text().then(JSON.parse) };
+      return { engine: response.headers?.get?.("X-TTS-Engine"), ok: response.ok, status: response.status, blob, json: () => blob.text().then(JSON.parse) };
     } finally {
       clearTimeout(timer);
       parentSignal?.removeEventListener('abort', abort);
@@ -232,6 +232,7 @@
         this.onlineAudioEl.setAttribute('referrerpolicy', 'no-referrer');
       }
       this.onlineAudioEl.referrerPolicy = 'no-referrer';
+      this.fallbackUrls = new Set();
       this.audioBlobCache = new Map();
       this.pendingRevokeUrls = new Set();
       this.inflightFetches = new Map();
@@ -458,6 +459,7 @@
       this.cacheGeneration++;
       for (const url of this.audioBlobCache.values()) URL.revokeObjectURL(url);
       this.audioBlobCache.clear();
+      this.fallbackUrls.clear();
       this.updateEngineStatusUI(Boolean(key));
 
       let originalText = '';
@@ -494,6 +496,16 @@
     }
 
     updateEngineStatusUI(geminiActive = Boolean(this.geminiApiKey) || this.serverGeminiConfigured) {
+      const grid = document.getElementById('ai-voice-grid');
+      if (!IS_LOCAL_TTS_HOST && grid) {
+        grid.inert = !geminiActive;
+        const cycle = document.getElementById('btn-cycle-ai-voice');
+        if (cycle) cycle.disabled = !geminiActive;
+        const note = document.getElementById('ai-voice-picker-subtitle');
+        if (note) note.textContent = this.lang === 'vi'
+          ? '10 giọng AI phòng thu dùng trên bản máy tính hoặc khi có Gemini API Key. Khi chưa có khóa, ứng dụng tự chọn giọng đọc trực tuyến.'
+          : 'The 10 studio voices require the desktop app or a Gemini API key. Otherwise a voice is selected automatically.';
+      }
       if (!this.engineStatusBadge) return;
       if (this.activeEngine === 'online-tts') {
         this.engineStatusBadge.className = 'ai-engine-status-badge';
@@ -734,7 +746,34 @@
     /**
      * Bật/tắt hiệu ứng miệng cử động và sóng âm của Bé Sao
      */
+    showPlaybackState(loading = false) {
+      this.preparing = loading;
+      const state = document.getElementById('voice-state');
+      const vi = this.lang === 'vi';
+      const total = this.sentences?.[this.lang]?.length || 0;
+      const progress = total ? (this.currentSentenceIdx + 1) + '/' + total : '';
+      const status = loading ? (vi ? 'Đang chuẩn bị giọng đọc...' : 'Preparing voice...')
+        : this.isPaused ? (vi ? 'Tạm dừng' : 'Paused')
+        : this.usingFallback ? (vi ? 'Đang dùng giọng dự phòng' : 'Backup voice')
+        : (vi ? 'Đang đọc' : 'Playing');
+      if (state) {
+        state.textContent = this.isSpeaking ? progress + '  ·  ' + status : '';
+        state.dataset.loading = String(loading);
+      }
+      for (const id of ['btn-voice-play-pause','btn-voice-replay','btn-narrate-country-story','btn-narrate-all-facts','btn-nano-speak-desc','btn-lightbox-speak']) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        const current = this.isSpeaking && id === this.sourceButton;
+        el.disabled = loading && (current || id.startsWith('btn-voice-'));
+        if (id.startsWith('btn-narrate-') && el.querySelector) {
+          const icon = el.querySelector('span');
+          if (icon) icon.textContent = current ? (loading ? '⏳' : this.isPaused ? '▶' : 'Ⅱ') : id.endsWith('story') ? '🎧' : '📢';
+        }
+      }
+    }
+
     setTalkingAnimation(active) {
+      this.showPlaybackState(false);
       if (!this.widgetEl) return;
       if (active) {
         this.widgetEl.classList.add('speaking');
@@ -886,6 +925,7 @@
             this.neuralServerAvailable = true;
             this.neuralRetryAt = 0;
             blobUrl = URL.createObjectURL(res.blob);
+            if (res.engine === 'edge-neural-fallback') this.fallbackUrls.add(blobUrl);
           } catch (err) {
             if (controller.signal.aborted) return null;
             this.neuralServerAvailable = false;
@@ -907,6 +947,7 @@
             const oldest = this.audioBlobCache.keys().next().value;
             const url = this.audioBlobCache.get(oldest);
             this.audioBlobCache.delete(oldest);
+            this.fallbackUrls.delete(url);
             if (url === this.audioEl.src) {
               this.pendingRevokeUrls.add(url);
             } else {
@@ -930,6 +971,7 @@
       const { startIndex = 0, forceSpeak = true } = options;
       const prevVi = this.currentPayload?.vi;
       const prevEn = this.currentPayload?.en;
+      this.sourceButton = options.sourceButton || (document.activeElement?.id ?? '');
       this.prepareSentences(payload);
 
       if (this.contentBoxEl && this.contentBoxEl.classList.contains('minimized')) {
@@ -970,6 +1012,7 @@
         this.pauseTimeout = null;
       }
       if (this.audioEl) {
+        this.audioEl.onplaying = null;
         this.audioEl.onended = null;
         this.audioEl.onerror = null;
         try {
@@ -979,6 +1022,7 @@
         } catch (e) {}
       }
       if (this.onlineAudioEl) {
+        this.onlineAudioEl.onplaying = null;
         this.onlineAudioEl.onended = null;
         this.onlineAudioEl.onerror = null;
         try {
@@ -1041,6 +1085,8 @@
 
       this.currentSentenceIdx = idx;
       this.renderSubtitles(idx);
+      this.usingFallback = false;
+      this.showPlaybackState(true);
 
       // Nạp trước 2 câu kế tiếp trong lúc câu hiện tại đang phát
       if (idx + 1 < activeList.length) {
@@ -1073,6 +1119,10 @@
     playNeuralAudioUrl(audioUrl, rawSentence, idx, token) {
       if (token !== this.sessionToken || this.isPaused || !this.isSpeaking) return;
       this.activeEngine = 'neural';
+      this.usingFallback = this.fallbackUrls.has(audioUrl);
+      this.audioEl.onplaying = () => {
+        if (token === this.sessionToken && !this.isPaused) this.showPlaybackState();
+      };
       this.updateVoiceBadgeUI();
       this.updateEngineStatusUI();
       let settled = false;
@@ -1092,6 +1142,8 @@
         if (typeof audioUrl === 'string' && audioUrl.startsWith('blob:')) {
           URL.revokeObjectURL(audioUrl);
         }
+        this.fallbackUrls.delete(audioUrl);
+        this.usingFallback = false;
         this.speakWithBrowserFallback(this.cleanTextForSpeech(rawSentence, this.lang), rawSentence, idx, token);
       };
       this.audioEl.onended = () => {
@@ -1234,6 +1286,7 @@
       utterance.voice = bestVoice;
       this.currentUtterance = utterance;
       this.activeEngine = 'browser';
+      this.showPlaybackState();
       this.updateVoiceBadgeUI();
       this.updateEngineStatusUI();
       utterance.lang = this.lang === 'vi' ? 'vi-VN' : 'en-US';
@@ -1283,7 +1336,13 @@
       const pushLong = piece => {
         const words = piece.split(/\s+/);
         let buf = '';
-        for (const w of words) {
+        for (let w of words) {
+          if (w.length > maxLen && buf) { chunks.push(buf); buf = ''; }
+          while (w.length > maxLen) {
+            const at = /[\uD800-\uDBFF]/.test(w[maxLen - 1]) ? maxLen - 1 : maxLen;
+            chunks.push(w.slice(0, at));
+            w = w.slice(at);
+          }
           if (!buf) {
             buf = w;
           } else if (buf.length + 1 + w.length <= maxLen) {
@@ -1366,6 +1425,9 @@
           chunkIdx++;
           playCurrentChunk();
         };
+        this.onlineAudioEl.onplaying = () => {
+          if (!settled && token === this.sessionToken && !this.isPaused) this.showPlaybackState();
+        };
         this.onlineAudioEl.onerror = onFail;
         this.onlineAudioEl.src = url;
         this.onlineAudioEl.playbackRate = SPEEDS[this.speedIndex];
@@ -1402,13 +1464,13 @@
         this.setTalkingAnimation(true);
         if (this.currentSentenceIdx >= (this.sentences[this.lang] || []).length) {
           this.speakSentenceAt(this.currentSentenceIdx, this.sessionToken);
-        } else if (this.onlineAudioEl?.src && this.onlineAudioEl.paused && !this.onlineAudioEl.ended && this.onlineAudioEl.currentTime > 0) {
+        } else if (this.onlineAudioEl?.src && this.onlineAudioEl.paused && !this.onlineAudioEl.ended && (this.activeEngine === 'online-tts' || (this.activeEngine !== 'neural' && this.onlineAudioEl.currentTime > 0))) {
           const token = this.sessionToken;
           this.onlineAudioEl.playbackRate = SPEEDS[this.speedIndex];
           this.onlineAudioEl.play().catch(() => {
             if (token === this.sessionToken && this.isSpeaking && !this.isPaused) this.startReadingFrom(this.currentSentenceIdx);
           });
-        } else if (this.audioEl.src && this.audioEl.paused && !this.audioEl.ended && this.audioEl.currentTime > 0) {
+        } else if (this.audioEl.src && this.audioEl.paused && !this.audioEl.ended && (this.activeEngine === 'neural' || (this.activeEngine !== 'online-tts' && this.audioEl.currentTime > 0))) {
           const token = this.sessionToken;
           this.audioEl.playbackRate = SPEEDS[this.speedIndex];
           this.audioEl.play().catch(() => {
@@ -1508,6 +1570,7 @@
           this.cancelCurrentAudio();
           this.currentSentenceIdx = Math.min(Math.floor(ratio * (this.sentences[newLang] || []).length), Math.max(0, (this.sentences[newLang] || []).length - 1));
           this.isPaused = wasPaused;
+          this.showPlaybackState();
           this.renderSubtitles(-1);
         }
       }
@@ -1530,7 +1593,7 @@
       const rawEnGreeting = rawGreetingEn
         ? rawGreetingEn.trim().replace(/[!.?\s]+$/, '')
         : cleanGreeting(rawGreeting, 'en');
-      const enGreeting = /[ăâđêôơưàáạảãèéẹẻẽìíịỉĩòóọỏõùúụủũỳýỵỷỹ]/i.test(rawEnGreeting)
+      const enGreeting = /[\u1ea0-\u1ef9]/i.test(rawEnGreeting.normalize("NFC")) || /[ăâđêôơưàáạảãèéẹẻẽìíịỉĩòóọỏõùúụủũỳýỵỷỹ]/i.test(rawEnGreeting)
         ? 'Hello'
         : rawEnGreeting;
 
@@ -1554,7 +1617,7 @@
         en: enIntro + (country.story?.en || '') + ' ' + (country.funFact?.en ? country.funFact.en : '')
       };
 
-      this.speakBilingual(payload, { startIndex: 0, forceSpeak });
+      this.speakBilingual(payload, { startIndex: 0, forceSpeak, sourceButton: 'btn-narrate-country-story' });
     }
 
     /**
@@ -1634,7 +1697,7 @@
         country.funFact?.en || ''
       ].filter(Boolean).join(' ');
 
-      this.speakBilingual({ vi, en }, { startIndex: 0, forceSpeak: true });
+      this.speakBilingual({ vi, en }, { startIndex: 0, forceSpeak: true, sourceButton: 'btn-narrate-all-facts' });
     }
   }
 
