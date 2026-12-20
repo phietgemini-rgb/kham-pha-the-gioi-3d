@@ -62,5 +62,5 @@
   resize.observe(widget);
 })();
 if (location.protocol === 'https:' && 'serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./ui-cache.js?v=20261220_v42').catch(() => {});
+  navigator.serviceWorker.register('./ui-cache.js?v=20261220_v43').catch(() => {});
 }

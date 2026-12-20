@@ -1,5 +1,5 @@
 // Only public artwork is eligible. Never retain speech, keys, HTML or card data.
-const cacheName = 'earth-public-art-v42';
+const cacheName = 'earth-public-art-v43';
 const limit = 10_000_000;
 let queued = Promise.resolve();
 self.addEventListener('activate', event => event.waitUntil((async () => {

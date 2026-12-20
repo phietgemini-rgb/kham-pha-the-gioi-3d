@@ -31,6 +31,7 @@
       this.currentGeoFeature = null;
       this.lang = 'vi';
       this.activeLightboxData = null;
+      this.lightboxExpanded = false;
 
       this.initDOM();
     }
@@ -51,6 +52,18 @@
       this.lightboxCaptionPrimary = document.getElementById('lightbox-caption-primary');
       this.lightboxCaptionSecondary = document.getElementById('lightbox-caption-secondary');
       this.lightboxSpeakBtn = document.getElementById('btn-lightbox-speak');
+      this.lightboxToggleDetailBtn = null;
+
+      if (this.lightboxSpeakBtn) {
+        this.lightboxSpeakBtn.classList?.add('btn-listen-full');
+      }
+      if (this.lightboxCaptionPrimary) {
+        this.lightboxCaptionPrimary.classList?.add('kptg-summary');
+      }
+      if (this.lightboxTitleSecondary) {
+        this.lightboxTitleSecondary.classList?.add('hidden');
+      }
+      this.ensureLightboxToggleButton();
 
       this.btnSpeakPoster = document.getElementById('btn-speak-poster');
       this.btnFullscreenPoster = document.getElementById('btn-fullscreen-poster');
@@ -116,6 +129,64 @@
             speechPayload: { vi: viCaption, en: enCaption }
           });
         });
+      }
+    }
+
+    ensureLightboxToggleButton() {
+      if (this.lightboxToggleDetailBtn) return this.lightboxToggleDetailBtn;
+      const existing = document.getElementById?.('btn-lightbox-toggle-detail');
+      if (existing && typeof existing.addEventListener === 'function') {
+        this.lightboxToggleDetailBtn = existing;
+      } else if (typeof document.createElement === 'function') {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.id = 'btn-lightbox-toggle-detail';
+        btn.className = 'kptg-toggle-detail';
+        btn.setAttribute?.('aria-expanded', 'false');
+        const host = this.lightboxCaptionPrimary?.parentElement || document.querySelector?.('.lightbox-info-wrap') || null;
+        if (host && typeof host.appendChild === 'function') {
+          host.appendChild(btn);
+        }
+        this.lightboxToggleDetailBtn = btn;
+      }
+      if (this.lightboxToggleDetailBtn && !this._lbDetailToggleBound && typeof this.lightboxToggleDetailBtn.addEventListener === 'function') {
+        this._lbDetailToggleBound = true;
+        this.lightboxToggleDetailBtn.addEventListener('click', () => {
+          this.lightboxExpanded = !this.lightboxExpanded;
+          this.applyLightboxDetailState();
+        });
+      }
+      return this.lightboxToggleDetailBtn;
+    }
+
+    applyLightboxDetailState(lang = this.lang) {
+      const expanded = Boolean(this.lightboxExpanded);
+      const isVi = lang === 'vi';
+      const secLang = isVi ? 'en' : 'vi';
+      const hasSecCaption = Boolean(this.activeLightboxData?.caption?.[secLang]);
+
+      if (this.lightboxCaptionPrimary?.classList) {
+        this.lightboxCaptionPrimary.classList.add('kptg-summary');
+        this.lightboxCaptionPrimary.classList.toggle('expanded', expanded);
+      }
+      // Bỏ phụ đề tiêu đề phụ thừa lặp trong Lightbox
+      if (this.lightboxTitleSecondary?.classList) {
+        this.lightboxTitleSecondary.classList.add('hidden');
+      }
+      if (this.lightboxCaptionSecondary?.classList) {
+        this.lightboxCaptionSecondary.classList.toggle('hidden', !(expanded && hasSecCaption));
+      }
+      const btn = this.ensureLightboxToggleButton();
+      if (btn) {
+        btn.setAttribute?.('aria-expanded', expanded ? 'true' : 'false');
+        btn.textContent = isVi
+          ? (expanded ? 'Thu gọn ▴' : 'Xem thêm ▾')
+          : (expanded ? 'Less ▴' : 'More ▾');
+      }
+      if (this.lightboxSpeakBtn) {
+        this.lightboxSpeakBtn.classList?.add('btn-listen-full');
+        this.lightboxSpeakBtn.textContent = isVi ? '🔊 Nghe Full' : '🔊 Listen Full';
+        this.lightboxSpeakBtn.setAttribute?.('title', isVi ? 'Nghe thuyết minh đầy đủ' : 'Listen to full narration');
       }
     }
 
@@ -813,14 +884,15 @@
             <div class="gallery-card-header">
               <div>
                 <h4 class="gallery-title-primary">${this.escapeXml(item.emoji)} ${this.escapeXml(item.title[lang])}</h4>
-                <p class="gallery-title-secondary">${secFlagHtml} ${this.escapeXml(item.title[secLang])}</p>
+                <p class="gallery-title-secondary gallery-detail-extra hidden">${secFlagHtml} ${this.escapeXml(item.title[secLang])}</p>
               </div>
-              <button type="button" class="card-speaker-btn btn-gallery-item-speak">
-                🔊 ${isVi ? 'Nghe' : 'Listen'}
+              <button type="button" class="card-speaker-btn btn-gallery-item-speak btn-listen-full">
+                🔊 ${isVi ? 'Nghe Full' : 'Listen Full'}
               </button>
             </div>
-            <p class="gallery-caption-primary">${this.escapeXml(item.caption[lang])}</p>
-            <p class="gallery-caption-secondary">${this.escapeXml(item.caption[secLang])}</p>
+            <p class="gallery-caption-primary kptg-summary">${this.escapeXml(item.caption[lang])}</p>
+            <p class="gallery-caption-secondary gallery-detail-extra hidden">${this.escapeXml(item.caption[secLang])}</p>
+            <button type="button" class="kptg-toggle-detail" aria-expanded="false">${isVi ? 'Xem thêm ▾' : 'More ▾'}</button>
           </div>
         `;
 
@@ -850,6 +922,25 @@
           });
         }
 
+        const toggleDetailBtn = cardEl.querySelector('.kptg-toggle-detail');
+        if (toggleDetailBtn && typeof toggleDetailBtn.addEventListener === 'function') {
+          let expanded = false;
+          toggleDetailBtn.addEventListener('click', e => {
+            e.stopPropagation();
+            expanded = !expanded;
+            const summaryEl = cardEl.querySelector('.gallery-caption-primary');
+            summaryEl?.classList?.toggle('expanded', expanded);
+            const titleSecEl = cardEl.querySelector('.gallery-title-secondary');
+            titleSecEl?.classList?.toggle('hidden', !expanded);
+            const captionSecEl = cardEl.querySelector('.gallery-caption-secondary');
+            captionSecEl?.classList?.toggle('hidden', !expanded);
+            toggleDetailBtn.setAttribute?.('aria-expanded', expanded ? 'true' : 'false');
+            toggleDetailBtn.textContent = isVi
+              ? (expanded ? 'Thu gọn ▴' : 'Xem thêm ▾')
+              : (expanded ? 'Less ▴' : 'More ▾');
+          });
+        }
+
         const slide = { isSvgMarkup: false, imgUrl: cardPaths.primaryPath,
           fallbackImgUrl: fallbackImgPath, typeBadge: typeMeta, title: item.title,
           caption: item.caption, speechPayload, slideIndex: this.slides.length };
@@ -873,6 +964,7 @@
       if (!this.lightboxEl) return;
       this.closeLightbox();
       window.GeographyLessons?.cancelPendingNarration();
+      this.lightboxExpanded = false;
       this.activeLightboxData = {
         ...data,
         speechPayload: data.speechPayload || {
@@ -961,9 +1053,8 @@
         this.lightboxTitlePrimary.textContent = d.title[lang] || '';
       }
       if (this.lightboxTitleSecondary) {
-        const secFlagHtml = isVi ? FLAG_SVG.gb : FLAG_SVG.vn;
-        const secLbl = isVi ? 'English:' : 'Tiếng Việt:';
-        this.lightboxTitleSecondary.innerHTML = `${secFlagHtml} <strong>${secLbl}</strong> ${this.escapeXml(d.title[secLang] || '')}`;
+        this.lightboxTitleSecondary.textContent = '';
+        this.lightboxTitleSecondary.classList?.add('hidden');
       }
       if (this.lightboxCaptionPrimary) {
         this.lightboxCaptionPrimary.textContent = d.caption[lang] || '';
@@ -971,6 +1062,7 @@
       if (this.lightboxCaptionSecondary) {
         this.lightboxCaptionSecondary.textContent = d.caption[secLang] || '';
       }
+      this.applyLightboxDetailState(lang);
     }
 
     closeLightbox() {
@@ -979,6 +1071,7 @@
       if (this.lightboxNarrationPayload && narrator?.currentPayload === this.lightboxNarrationPayload) narrator.stop();
       if (this.narrationPayload === this.lightboxNarrationPayload) this.narrationPayload = null;
       this.lightboxNarrationPayload = null;
+      this.lightboxExpanded = false;
       this.lightboxEl.classList.add('hidden');
       this.activeLightboxData = null;
     }

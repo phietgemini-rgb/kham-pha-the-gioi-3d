@@ -69,6 +69,7 @@
       this.currentCardKey = 'animal';
       this.showRawGroupArtOnly = true;
       this.isFullscreenArt = false;
+      this.isDetailExpanded = false;
       this.flagImgCache = new Map();
       this.groupImgCache = new Map();
       this.cardImgCache = new Map();
@@ -99,6 +100,20 @@
       this.sceneDescPriEl = document.getElementById('nano-scene-desc-primary');
       this.sceneDescSecEl = document.getElementById('nano-scene-desc-secondary');
       this.cardsStripEl = document.getElementById('nano-cards-strip');
+      this.factBoxEl = this.factPriEl?.parentElement || document.querySelector?.('.nano-card-fact-box') || null;
+      this.sceneDescBoxEl = this.sceneDescPriEl?.parentElement || document.querySelector?.('.nano-detailed-scene-box') || null;
+      this.btnToggleDetail = null;
+
+      if (this.btnSpeakDesc) {
+        this.btnSpeakDesc.classList?.add('btn-listen-full');
+      }
+      if (this.factPriEl) {
+        this.factPriEl.classList?.add('kptg-summary');
+      }
+      if (this.rawGroupImgEl && this.rawGroupImgEl.style) {
+        this.rawGroupImgEl.style.objectFit = 'contain';
+      }
+      this.ensureDetailToggleButton();
 
       if (this.btnClose) {
         this.btnClose.addEventListener('click', () => this.closeModal());
@@ -182,11 +197,76 @@
       }
     }
 
+    ensureDetailToggleButton() {
+      if (this.btnToggleDetail) return this.btnToggleDetail;
+      const existing = document.getElementById?.('btn-nano-toggle-detail');
+      if (existing && typeof existing.addEventListener === 'function') {
+        this.btnToggleDetail = existing;
+      } else if (typeof document.createElement === 'function') {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.id = 'btn-nano-toggle-detail';
+        btn.className = 'kptg-toggle-detail';
+        btn.setAttribute?.('aria-expanded', 'false');
+        const host = this.factBoxEl || this.factPriEl?.parentElement || null;
+        if (host && typeof host.appendChild === 'function') {
+          host.appendChild(btn);
+        }
+        this.btnToggleDetail = btn;
+      }
+      if (this.btnToggleDetail && !this._detailToggleBound && typeof this.btnToggleDetail.addEventListener === 'function') {
+        this._detailToggleBound = true;
+        this.btnToggleDetail.addEventListener('click', () => {
+          this.isDetailExpanded = !this.isDetailExpanded;
+          this.applyDetailState();
+        });
+      }
+      return this.btnToggleDetail;
+    }
+
+    applyDetailState() {
+      const expanded = Boolean(this.isDetailExpanded);
+      const isVi = this.lang === 'vi';
+      if (this.factPriEl?.classList) {
+        this.factPriEl.classList.add('kptg-summary');
+        this.factPriEl.classList.toggle('expanded', expanded);
+      }
+      if (this.titleSecEl?.classList) {
+        this.titleSecEl.classList.toggle('hidden', !expanded);
+      }
+      if (this.factSecEl?.classList) {
+        this.factSecEl.classList.toggle('hidden', !expanded);
+      }
+      if (this.factBoxEl?.querySelector) {
+        const lbl = this.factBoxEl.querySelector('.nano-box-label');
+        if (lbl?.classList) lbl.classList.toggle('hidden', !expanded);
+      }
+      if (this.sceneDescBoxEl?.classList) {
+        this.sceneDescBoxEl.classList.toggle('hidden', !expanded);
+      } else {
+        if (this.sceneDescPriEl?.classList) this.sceneDescPriEl.classList.toggle('hidden', !expanded);
+        if (this.sceneDescSecEl?.classList) this.sceneDescSecEl.classList.toggle('hidden', !expanded);
+      }
+      const btn = this.ensureDetailToggleButton();
+      if (btn) {
+        btn.setAttribute?.('aria-expanded', expanded ? 'true' : 'false');
+        btn.textContent = isVi
+          ? (expanded ? 'Thu gọn ▴' : 'Xem chi tiết ▾')
+          : (expanded ? 'Less ▴' : 'More ▾');
+      }
+      if (this.btnSpeakDesc) {
+        this.btnSpeakDesc.classList?.add('btn-listen-full');
+        this.btnSpeakDesc.textContent = isVi ? '🔊 Nghe Full' : '🔊 Listen Full';
+        this.btnSpeakDesc.setAttribute?.('title', isVi ? 'Nghe toàn bộ lời thoại & mô tả đầy đủ' : 'Listen to full narration and description');
+      }
+    }
+
     stepCard(delta) {
       if (!this.currentCountry) return;
       const idx = CARD_ORDER.indexOf(this.currentCardKey);
       const nextIdx = (idx + delta + CARD_ORDER.length) % CARD_ORDER.length;
       this.currentCardKey = CARD_ORDER[nextIdx];
+      this.isDetailExpanded = false;
       this.renderActiveCardModal(true);
     }
 
@@ -544,6 +624,7 @@
       this.lang = window.GlobeApp ? window.GlobeApp.lang : this.lang;
       this.showRawGroupArtOnly = true;
       this.isFullscreenArt = false;
+      this.isDetailExpanded = false;
 
       window.EarthFX?.play('open');
       this.modalEl.classList.remove('hidden');
@@ -616,7 +697,7 @@
         this.titleSecEl.innerHTML = `${flagHtml} <strong>${label}</strong> ${escapeHtml(secTitle)}`;
       }
       if (this.factPriEl) {
-        this.factPriEl.textContent = priFact;
+        this.factPriEl.textContent = priFact || priDesc;
       }
       if (this.factSecEl) {
         this.factSecEl.textContent = secFact;
@@ -627,11 +708,16 @@
       if (this.sceneDescSecEl) {
         this.sceneDescSecEl.textContent = secDesc;
       }
+      this.applyDetailState();
 
       // Hiển thị trực tiếp bức ảnh minh họa gốc của thẻ với fallback đa bậc an toàn
       const { primaryPath, pngPath, groupPath } = cardData.cardPaths || {};
       const fallbackQueue = [...new Set([primaryPath, pngPath, groupPath].filter(Boolean))];
       if (this.rawGroupImgEl && fallbackQueue.length > 0) {
+        if (this.rawGroupImgEl.style) {
+          this.rawGroupImgEl.style.objectFit = 'contain';
+        }
+        this.rawGroupImgEl.classList?.remove('hidden');
         let attemptIdx = 0;
         const status = document.getElementById('art-status');
         if (status) {
@@ -645,15 +731,14 @@
           if (attemptIdx < fallbackQueue.length) {
             this.rawGroupImgEl.src = fallbackQueue[attemptIdx];
           } else {
-            status?.classList.add('hidden');
             this.rawGroupImgEl.onerror = null;
             this.rawGroupImgEl.classList.add('hidden');
             if (this.canvasEl) {
               this.canvasEl.classList.add('hidden');
-              if (status) {
-                status.textContent = this.lang === 'vi' ? 'Chưa tải được tranh. Em có thể đọc phần mô tả bên cạnh.' : 'Picture unavailable. You can still read the description.';
-                status.classList.remove('hidden');
-              }
+            }
+            if (status) {
+              status.textContent = this.lang === 'vi' ? 'Chưa tải được tranh. Em có thể đọc phần mô tả bên cạnh.' : 'Picture unavailable. You can still read the description.';
+              status.classList.remove('hidden');
             }
           }
         };
@@ -681,6 +766,7 @@
         btn.innerHTML = `<span>${meta.icon}</span> <span>${meta[this.lang]}</span>`;
         btn.addEventListener('click', () => {
           this.currentCardKey = key;
+          this.isDetailExpanded = false;
           this.renderActiveCardModal(true);
         });
         this.cardsStripEl.appendChild(btn);

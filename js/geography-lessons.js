@@ -778,8 +778,8 @@
 
       const headerTitle = isVi ? 'Hộ Chiếu Bài Học Địa Lý 3D' : '3D Geography Lesson Passport';
       const headerSub = isVi
-        ? `Khám phá Thế giới từng bước cùng Bé Sao (${done}/${total} bài hoàn thành)`
-        : `Step-by-step World Discovery with Captain Star (${done}/${total} completed)`;
+        ? `${done}/${total} bài hoàn thành`
+        : `${done}/${total} completed`;
 
       this.panelEl.innerHTML = `
         <div class="geo-lessons-header">
@@ -820,9 +820,9 @@
       const isVi = this.lang === 'vi';
       const intro = document.createElement('p');
       intro.className = 'geo-lessons-intro';
-      intro.innerHTML = isVi
-        ? '🧭 Chọn một <strong>Bài Học Địa Lý</strong> dưới đây! Quả Địa Cầu 3D sẽ tự động bay tới từng quốc gia, chuyển chế độ Vệ tinh / Ngày & Đêm và thuyết minh trực quan cho em.'
-        : '🧭 Pick any <strong>Geography Lesson</strong> below! The 3D Globe will automatically fly to each stop, switch views, and narrate the discovery.';
+      intro.textContent = isVi
+        ? '🧭 Chọn bài học để xem tóm tắt nhanh và nghe đầy đủ.'
+        : '🧭 Pick a lesson for a quick summary and full audio.';
       container.appendChild(intro);
 
       const grid = document.createElement('div');
@@ -847,8 +847,11 @@
           .join('');
 
         const statusLabel = isDone
-          ? (isVi ? '✅ Đã hoàn thành' : '✅ Completed')
-          : (isVi ? `${lesson.stops.length} trạm dừng ➡️` : `${lesson.stops.length} stops ➡️`);
+          ? (isVi ? '✅ Xong' : '✅ Done')
+          : (isVi ? `${lesson.stops.length} trạm` : `${lesson.stops.length} stops`);
+        const fullTitle = lesson.title[this.lang];
+        const shortTitle = lesson.shortTitle ? lesson.shortTitle[this.lang] : fullTitle;
+        const showFullTitle = fullTitle && fullTitle !== shortTitle;
 
         card.innerHTML = `
           <div class="geo-lesson-emoji-box">${esc(lesson.emoji)}</div>
@@ -857,11 +860,45 @@
               <span class="geo-lesson-topic-tag">${esc(lesson.topicTag[this.lang])}</span>
               <span class="geo-lesson-status-pill">${esc(statusLabel)}</span>
             </div>
-            <h4 class="geo-lesson-title">${esc(lesson.title[this.lang])}</h4>
-            <p class="geo-lesson-desc">${esc(lesson.desc[this.lang])}</p>
-            <div class="geo-lesson-stops-preview">${stopsHtml}</div>
+            <h4 class="geo-lesson-title">${esc(shortTitle)}</h4>
+            <p class="geo-lesson-desc kptg-summary">${esc(lesson.desc[this.lang])}</p>
+            <div class="geo-lesson-card-actions">
+              <button type="button" class="btn-listen-full btn-lesson-card-listen">
+                🔊 ${isVi ? 'Nghe Full' : 'Listen Full'}
+              </button>
+              <button type="button" class="kptg-toggle-detail" aria-expanded="false">
+                ${isVi ? 'Xem thêm' : 'More'}
+              </button>
+            </div>
+            <div class="geo-lesson-extra hidden">
+              ${showFullTitle ? `<p class="geo-lesson-full-title">${esc(fullTitle)}</p>` : ''}
+              <div class="geo-lesson-stops-preview">${stopsHtml}</div>
+            </div>
           </div>
         `;
+
+        const listenBtn = card.querySelector('.btn-lesson-card-listen');
+        if (listenBtn) {
+          listenBtn.addEventListener('click', (e) => {
+            if (e && typeof e.stopPropagation === 'function') e.stopPropagation();
+            this.speakLessonOverview(lesson);
+          });
+        }
+
+        const toggleBtn = card.querySelector('.kptg-toggle-detail');
+        const descEl = card.querySelector('.geo-lesson-desc');
+        const extraEl = card.querySelector('.geo-lesson-extra');
+        if (toggleBtn) {
+          toggleBtn.addEventListener('click', (e) => {
+            if (e && typeof e.stopPropagation === 'function') e.stopPropagation();
+            const isOpen = descEl ? descEl.classList.toggle('expanded') : false;
+            if (extraEl) extraEl.classList.toggle('hidden', !isOpen);
+            toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            toggleBtn.textContent = isOpen
+              ? (isVi ? 'Thu gọn' : 'Less')
+              : (isVi ? 'Xem thêm' : 'More');
+          });
+        }
 
         card.addEventListener('click', () => {
           this.startLesson(lesson);
@@ -914,7 +951,7 @@
       backBar.className = 'lesson-back-bar';
       backBar.innerHTML = `
         <button type="button" class="btn-back-lessons" id="btn-back-lesson-list">
-          ⬅️ ${isVi ? 'Danh sách 8 bài học' : 'All 8 Lessons'}
+          ⬅️ ${isVi ? '8 bài học' : '8 Lessons'}
         </button>
         <span class="lesson-step-counter">
           ${lesson.emoji} ${isVi ? `Trạm ${this.activeStopIndex + 1} / ${totalStops}` : `Stop ${this.activeStopIndex + 1} of ${totalStops}`}
@@ -972,28 +1009,36 @@
             <img src="assets/ui/flags/${esc(stop.iso2)}.png" alt="${esc(countryName)}" class="stop-flag-img" />
             <div>
               <h4 class="stop-title-text">${esc(stop.title[this.lang])}</h4>
-              <p class="stop-sub-text">🌍 ${esc(continentName)} • 🏛️ ${isVi ? 'Thủ đô:' : 'Capital:'} ${esc(capitalName)}</p>
+              <p class="stop-sub-text">🌍 ${esc(continentName)} • 🏛️ ${esc(capitalName)}</p>
             </div>
           </div>
-          <button type="button" class="btn-stop-speak" id="btn-speak-current-stop">
-            🔊 ${isVi ? 'Nghe giảng' : 'Listen'}
+        </div>
+
+        <p class="stop-story-paragraph kptg-summary" id="stop-story-summary">${esc(stop.story[this.lang])}</p>
+
+        <div class="stop-summary-controls">
+          <button type="button" class="btn-stop-speak btn-listen-full" id="btn-speak-current-stop">
+            🔊 ${isVi ? 'Nghe Full' : 'Listen Full'}
+          </button>
+          <button type="button" class="kptg-toggle-detail" id="btn-toggle-stop-detail" aria-expanded="false">
+            ${isVi ? 'Xem thêm' : 'More'}
           </button>
         </div>
 
-        <p class="stop-story-paragraph">${esc(stop.story[this.lang])}</p>
+        <div class="stop-detail-collapsible hidden" id="stop-detail-collapsible">
+          <div class="stop-task-prompt">${esc(stop.task[this.lang])}</div>
 
-        <div class="stop-task-prompt">${esc(stop.task[this.lang])}</div>
-
-        <div class="stop-quick-actions">
-          <button type="button" class="stop-action-chip" id="btn-stop-fly-again">
-            ✈️ ${isVi ? `Bay tới ${esc(countryName)}` : `Fly to ${esc(countryName)}`}
-          </button>
-          <button type="button" class="stop-action-chip" id="btn-stop-open-cartoon">
-            🎨 ${isVi ? 'Xem Tranh Hoạt Hình' : 'View Cartoon Card'}
-          </button>
-          <button type="button" class="stop-action-chip" id="btn-stop-open-poster">
-            🗺️ ${isVi ? 'Xem Poster Bản Đồ' : 'View Map Poster'}
-          </button>
+          <div class="stop-quick-actions">
+            <button type="button" class="stop-action-chip" id="btn-stop-fly-again">
+              ✈️ ${isVi ? `Bay tới ${esc(countryName)}` : `Fly to ${esc(countryName)}`}
+            </button>
+            <button type="button" class="stop-action-chip" id="btn-stop-open-cartoon">
+              🎨 ${isVi ? 'Tranh Hoạt Hình' : 'Cartoon Card'}
+            </button>
+            <button type="button" class="stop-action-chip" id="btn-stop-open-poster">
+              🗺️ ${isVi ? 'Poster Bản Đồ' : 'Map Poster'}
+            </button>
+          </div>
         </div>
       `;
       stage.appendChild(stopCard);
@@ -1002,6 +1047,19 @@
       stopCard.querySelector('#btn-speak-current-stop').addEventListener('click', () => {
         this.speakCurrentStop();
       });
+      const toggleStopBtn = stopCard.querySelector('#btn-toggle-stop-detail');
+      const stopSummaryEl = stopCard.querySelector('#stop-story-summary');
+      const stopDetailEl = stopCard.querySelector('#stop-detail-collapsible');
+      if (toggleStopBtn) {
+        toggleStopBtn.addEventListener('click', () => {
+          const isOpen = stopSummaryEl ? stopSummaryEl.classList.toggle('expanded') : false;
+          if (stopDetailEl) stopDetailEl.classList.toggle('hidden', !isOpen);
+          toggleStopBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          toggleStopBtn.textContent = isOpen
+            ? (isVi ? 'Thu gọn' : 'Less')
+            : (isVi ? 'Xem thêm' : 'More');
+        });
+      }
       stopCard.querySelector('#btn-stop-fly-again').addEventListener('click', () => {
         this.activateCurrentStopOnGlobe(false);
       });
@@ -1057,7 +1115,7 @@
       quizBtn.className = 'btn-lesson-quiz-launch';
       quizBtn.innerHTML = `
         <span>🎯</span>
-        <span>${isVi ? `Thử Thách Đố Vui Bài Học Này (${esc(lesson.shortTitle.vi)})` : `Take Quiz for This Lesson (${esc(lesson.shortTitle.en)})`}</span>
+        <span>${isVi ? `Đố Vui Bài Này (${esc(lesson.shortTitle.vi)})` : `Quiz: ${esc(lesson.shortTitle.en)}`}</span>
       `;
       quizBtn.addEventListener('click', () => {
         if (window.QuizMode && typeof window.QuizMode.startLessonQuiz === 'function') {
@@ -1135,6 +1193,22 @@
       const narrator = window.VoiceNarrator;
       if (this.narrationPayload && narrator?.currentPayload === this.narrationPayload) narrator.stop();
       this.narrationPayload = null;
+    }
+
+    speakLessonOverview(lesson) {
+      if (!lesson || !window.VoiceNarrator) return;
+      this.cancelPendingNarration();
+      const stopTitlesVi = (lesson.stops || []).map(st => st.title.vi).join('. ');
+      const stopTitlesEn = (lesson.stops || []).map(st => st.title.en).join('. ');
+      const speechObj = {
+        vi: `${lesson.title.vi}. ${lesson.desc.vi}${stopTitlesVi ? ` Các trạm: ${stopTitlesVi}.` : ''}`,
+        en: `${lesson.title.en}. ${lesson.desc.en}${stopTitlesEn ? ` Stops: ${stopTitlesEn}.` : ''}`
+      };
+      window.VoiceNarrator.speakBilingual(speechObj, {
+        startIndex: 0,
+        forceSpeak: true
+      });
+      this.narrationPayload = window.VoiceNarrator.currentPayload;
     }
 
     speakCurrentStop(forceSpeak = true) {

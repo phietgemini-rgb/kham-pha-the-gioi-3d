@@ -383,7 +383,9 @@
       this.btnExploreCountry = document.getElementById('btn-quiz-explore-country');
       this.btnNextQuestion = document.getElementById('btn-quiz-next');
 
+      this.initCompactEnhancements();
       this.injectTopicFilterBar();
+      this.syncQuizCompactLabels();
 
       if (this.btnOpenQuiz) {
         this.btnOpenQuiz.addEventListener('click', () => this.toggleQuizPanel());
@@ -410,6 +412,105 @@
       }
       if (this.btnNextQuestion) {
         this.btnNextQuestion.addEventListener('click', () => this.nextQuestion());
+      }
+    }
+
+    /**
+     * Atlas v4.3: Tinh gọn chú thích phụ trong khung Quiz, ưu tiên rõ câu hỏi + 4 đáp án + nút Nghe Full
+     */
+    initCompactEnhancements() {
+      if (!this.panelEl) return;
+      this.tipExpanded = false;
+      this.feedbackExpanded = false;
+
+      this.globeInstructionEl = this.panelEl.querySelector('.quiz-globe-instruction');
+      if (this.globeInstructionEl) {
+        if (typeof this.globeInstructionEl.removeAttribute === 'function') {
+          this.globeInstructionEl.removeAttribute('data-i18n');
+        }
+        this.globeInstructionEl.classList.add('hidden');
+      }
+
+      const helperBtns = this.panelEl.querySelector('.quiz-helper-btns');
+      if (helperBtns && this.globeInstructionEl && !this.btnToggleTip) {
+        this.btnToggleTip = document.createElement('button');
+        this.btnToggleTip.type = 'button';
+        this.btnToggleTip.id = 'btn-quiz-toggle-tip';
+        this.btnToggleTip.className = 'kptg-toggle-detail quiz-tip-toggle';
+        this.btnToggleTip.setAttribute('aria-expanded', 'false');
+        this.btnToggleTip.addEventListener('click', () => {
+          this.tipExpanded = !this.tipExpanded;
+          this.syncQuizCompactLabels();
+        });
+        helperBtns.appendChild(this.btnToggleTip);
+      }
+
+      if (this.feedbackTextEl) {
+        this.feedbackTextEl.classList.add('kptg-summary');
+      }
+
+      if (this.feedbackBoxEl && this.feedbackTextEl && !this.btnToggleFeedback) {
+        this.btnToggleFeedback = document.createElement('button');
+        this.btnToggleFeedback.type = 'button';
+        this.btnToggleFeedback.id = 'btn-quiz-feedback-toggle';
+        this.btnToggleFeedback.className = 'kptg-toggle-detail quiz-feedback-toggle';
+        this.btnToggleFeedback.setAttribute('aria-expanded', 'false');
+        this.btnToggleFeedback.addEventListener('click', () => {
+          this.feedbackExpanded = !this.feedbackExpanded;
+          this.syncQuizCompactLabels();
+        });
+        const actions = this.feedbackBoxEl.querySelector('.quiz-feedback-actions');
+        if (actions && typeof this.feedbackBoxEl.insertBefore === 'function') {
+          this.feedbackBoxEl.insertBefore(this.btnToggleFeedback, actions);
+        } else {
+          this.feedbackBoxEl.appendChild(this.btnToggleFeedback);
+        }
+      }
+    }
+
+    syncQuizCompactLabels() {
+      const isVi = this.lang === 'vi';
+
+      if (this.btnSpeakQuestion) {
+        this.btnSpeakQuestion.classList.add('btn-listen-full');
+        if (typeof this.btnSpeakQuestion.removeAttribute === 'function') {
+          this.btnSpeakQuestion.removeAttribute('data-i18n-title');
+        }
+        this.btnSpeakQuestion.title = isVi ? 'Nghe đầy đủ câu hỏi' : 'Listen to full question';
+        this.btnSpeakQuestion.innerHTML = `🔊 <span>${isVi ? 'Nghe Full' : 'Listen Full'}</span>`;
+      }
+
+      if (this.btnHint) {
+        if (typeof this.btnHint.removeAttribute === 'function') {
+          this.btnHint.removeAttribute('data-i18n-title');
+        }
+        this.btnHint.title = isVi ? 'Xoay bản đồ & nghe gợi ý' : 'Spin globe & hear hint';
+        this.btnHint.innerHTML = `💡 <span>${isVi ? 'Gợi ý' : 'Hint'}</span>`;
+      }
+
+      if (this.globeInstructionEl) {
+        this.globeInstructionEl.textContent = isVi
+          ? 'Chọn 1 trong 4 đáp án hoặc bấm thẳng lên Quả Địa Cầu.'
+          : 'Pick 1 of 4 answers or click the 3D Globe.';
+        this.globeInstructionEl.classList.toggle('hidden', !this.tipExpanded);
+      }
+
+      if (this.btnToggleTip) {
+        this.btnToggleTip.setAttribute('aria-expanded', this.tipExpanded ? 'true' : 'false');
+        this.btnToggleTip.textContent = this.tipExpanded
+          ? (isVi ? 'Thu gọn' : 'Less')
+          : (isVi ? 'Mẹo' : 'Tips');
+      }
+
+      if (this.feedbackTextEl) {
+        this.feedbackTextEl.classList.toggle('expanded', !!this.feedbackExpanded);
+      }
+
+      if (this.btnToggleFeedback) {
+        this.btnToggleFeedback.setAttribute('aria-expanded', this.feedbackExpanded ? 'true' : 'false');
+        this.btnToggleFeedback.textContent = this.feedbackExpanded
+          ? (isVi ? 'Thu gọn' : 'Less')
+          : (isVi ? 'Xem thêm' : 'More');
       }
     }
 
@@ -490,6 +591,7 @@
       if (this.panelEl) this.panelEl.classList.remove('hidden');
       if (this.btnOpenQuiz) this.btnOpenQuiz.classList.add('active');
       this.renderTopicFilterChips();
+      this.syncQuizCompactLabels();
       if (!this.currentQuestion || this.answered) {
         this.nextQuestion();
       } else {
@@ -524,6 +626,7 @@
       this.lang = newLang;
       this.updateScoreAndRankUI();
       this.renderTopicFilterChips();
+      this.syncQuizCompactLabels();
       if (this.currentQuestion) {
         this.renderQuestionUI();
       }
@@ -607,6 +710,7 @@
       if (pool.length === 0 || !window.GlobeApp || !window.GlobeApp.countriesList) return;
 
       this.answered = false;
+      this.feedbackExpanded = false;
       if (window.GlobeApp) {
         window.GlobeApp.setQuizHighlightId(null);
       }
@@ -818,7 +922,9 @@
           if (this.feedbackTextEl) {
             this.feedbackTextEl.textContent = q.lastFeedback[lang];
           }
+          this.syncQuizCompactLabels();
         } else {
+          this.feedbackExpanded = false;
           this.feedbackBoxEl.classList.add('hidden');
         }
       }

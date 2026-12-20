@@ -14,12 +14,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
 
   <!-- Stylesheet chính & Bài học Địa lý -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220_v42" />
-  <link rel="stylesheet" href="css/geography-lessons.css?v=20261220_v42" />
+  <link rel="stylesheet" href="css/styles.css?v=20261220_v43" />
+  <link rel="stylesheet" href="css/geography-lessons.css?v=20261220_v43" />
 
   <!-- Thư viện 3D Three.js & Globe.gl nạp trực tiếp từ bản nội bộ siêu tốc (kèm fallback CDN) -->
-  <script src="js/vendor/three.min.js?v=20261220_v42" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js'"></script>
-  <script src="js/vendor/globe.gl.min.js?v=20261220_v42" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/globe.gl@2.32.1/dist/globe.gl.min.js'"></script>
+  <script src="js/vendor/three.min.js?v=20261220_v43" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js'"></script>
+  <script src="js/vendor/globe.gl.min.js?v=20261220_v43" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/globe.gl@2.32.1/dist/globe.gl.min.js'"></script>
 </head>
 <body class="lang-vi">
   <!-- Nền sao vũ trụ lấp lánh & hiệu ứng pháo hoa -->
@@ -320,7 +320,7 @@
             <button type="button" id="btn-close-voice-picker" class="ai-voice-picker-close" title="Đóng bảng chọn giọng" data-i18n-title="titleCloseVoicePicker">✕</button>
           </div>
           <p class="ai-voice-picker-subtitle" id="ai-voice-picker-subtitle" data-i18n="voicePickerSubtitle">
-            Chọn 1 trong <strong>10 giọng AI đa ngôn ngữ (5 Nam • 5 Nữ)</strong> đồng bộ từ ứng dụng Lồng Tiếng YouTube với ngữ điệu nhấn nhá tự nhiên (hỗ trợ cả Tiếng Việt &amp; Tiếng Anh):
+            Chọn 1 trong <strong>10 giọng AI (5 Nam • 5 Nữ)</strong> hỗ trợ Tiếng Việt &amp; Tiếng Anh.
           </p>
           <div id="ai-voice-grid" class="ai-voice-grid">
             <!-- JS (voice-narrator.js) sẽ render 10 thẻ giọng AI tại đây -->
@@ -474,13 +474,13 @@
 
       <!-- Thanh hành động nhanh: Nghe kể toàn bộ câu chuyện & Chuyển tab -->
       <div class="panel-hero-bar">
-        <button type="button" id="btn-narrate-country-story" class="hero-story-btn">
+        <button type="button" id="btn-narrate-country-story" class="hero-story-btn btn-listen-full">
           <span class="hero-btn-icon">🎧</span>
-          <span id="hero-story-btn-label" data-i18n="listenFullStory">Nghe Bé Sao Kể Chuyện Quốc Gia Này</span>
+          <span id="hero-story-btn-label" data-i18n="listenFullStory">Nghe Full Câu Chuyện</span>
         </button>
-        <button type="button" id="btn-narrate-all-facts" class="hero-facts-btn" title="Đọc toàn bộ hồ sơ thông tin" data-i18n-title="titleReadAllFacts">
+        <button type="button" id="btn-narrate-all-facts" class="hero-facts-btn btn-listen-full" title="Đọc toàn bộ hồ sơ thông tin" data-i18n-title="titleReadAllFacts">
           <span>📢</span>
-          <span data-i18n="listenAllFacts">Đọc Hồ Sơ</span>
+          <span data-i18n="listenAllFacts">Nghe Full Hồ Sơ</span>
         </button>
       </div>
 
@@ -516,15 +516,16 @@
               </h3>
               <div class="card-action-group">
                 <span class="nano-card-pill">🎨 <span data-i18n="viewCartoonLabel">Tranh hoạt hình</span></span>
-                <button type="button" class="card-speaker-btn" id="btn-speak-story" title="Nghe đọc câu chuyện" data-i18n-title="titleSpeakStory">
-                  🔊 <span data-i18n="speakBtn">Nghe đọc</span>
+                <button type="button" class="card-speaker-btn btn-listen-full" id="btn-speak-story" title="Nghe đọc câu chuyện" data-i18n-title="titleSpeakStory">
+                  🔊 <span data-i18n="speakBtn">Nghe Full</span>
                 </button>
               </div>
             </div>
             <div class="card-hero-illust-wrap">
               <img id="panel-story-img" src="" alt="Tranh câu chuyện khám phá" class="card-hero-illust-img" loading="lazy" />
             </div>
-            <p id="panel-story-text" class="panel-story-text"></p>
+            <p id="panel-story-text" class="panel-story-text kptg-summary"></p>
+            <button type="button" id="btn-toggle-story-detail" class="kptg-toggle-detail" aria-expanded="false" data-i18n="showMoreBtn">Xem thêm</button>
           </div>
 
           <!-- Hộp 4 Biểu Tượng Tự Hào Quốc Gia -->
@@ -534,8 +535,8 @@
                 <span>🌟</span>
                 <span data-i18n="symbolsSectionTitle">4 Biểu Tượng Đặc Trưng (Bấm xem tranh 🎨)</span>
               </h3>
-              <button type="button" class="card-speaker-btn" id="btn-speak-symbols" title="Nghe đọc các biểu tượng" data-i18n-title="titleSpeakSymbols">
-                🔊 <span data-i18n="speakBtn">Nghe đọc</span>
+              <button type="button" class="card-speaker-btn btn-listen-full" id="btn-speak-symbols" title="Nghe đọc các biểu tượng" data-i18n-title="titleSpeakSymbols">
+                🔊 <span data-i18n="speakBtn">Nghe Full</span>
               </button>
             </div>
             <div class="symbols-grid" id="panel-symbols-grid">
@@ -555,8 +556,8 @@
                 <span>📏</span>
                 <span data-i18n="comparisonTitle">So Sánh Trực Quan Dễ Hiểu</span>
               </h3>
-              <button type="button" class="card-speaker-btn" id="btn-speak-comparison" title="Nghe đọc so sánh" data-i18n-title="titleSpeakComparison">
-                🔊 <span data-i18n="speakBtn">Nghe đọc</span>
+              <button type="button" class="card-speaker-btn btn-listen-full" id="btn-speak-comparison" title="Nghe đọc so sánh" data-i18n-title="titleSpeakComparison">
+                🔊 <span data-i18n="speakBtn">Nghe Full</span>
               </button>
             </div>
             <div id="kid-comparison-body" class="kid-comparison-body"></div>
@@ -571,15 +572,16 @@
               </h3>
               <div class="card-action-group">
                 <span class="nano-card-pill">🎨 <span data-i18n="viewCartoonLabel">Tranh hoạt hình</span></span>
-                <button type="button" class="card-speaker-btn" id="btn-speak-funfact" title="Nghe đọc sự thật thú vị" data-i18n-title="titleSpeakFunfact">
-                  🔊 <span data-i18n="speakBtn">Nghe đọc</span>
+                <button type="button" class="card-speaker-btn btn-listen-full" id="btn-speak-funfact" title="Nghe đọc sự thật thú vị" data-i18n-title="titleSpeakFunfact">
+                  🔊 <span data-i18n="speakBtn">Nghe Full</span>
                 </button>
               </div>
             </div>
             <div class="card-hero-illust-wrap">
               <img id="panel-funfact-img" src="" alt="Tranh sự thật thú vị" class="card-hero-illust-img" loading="lazy" />
             </div>
-            <p id="panel-funfact-text" class="panel-funfact-text"></p>
+            <p id="panel-funfact-text" class="panel-funfact-text kptg-summary"></p>
+            <button type="button" id="btn-toggle-funfact-detail" class="kptg-toggle-detail" aria-expanded="false" data-i18n="showMoreBtn">Xem thêm</button>
           </div>
 
           <!-- Các Quốc Gia Láng Giềng / Cùng Khu Vực Để Khám Phá Tiếp -->
@@ -717,19 +719,19 @@
   </div>
 
   <!-- ================= DỮ LIỆU ĐỊA LÝ, QUỐC GIA & TRANH MINH HỌA HOẠT HÌNH ================= -->
-  <script src="data/world_geojson.js?v=20261220_v42"></script>
-  <script src="data/countries_database.js?v=20261220_v42" onerror="console.info('Đang chờ tổng hợp countries_database.js, sử dụng cơ sở dữ liệu dự phòng thông minh.')"></script>
-  <script src="data/cartoon_cards_database.js?v=20261220_v42" onerror="console.info('Đang sử dụng bộ tổng hợp mô tả tranh minh họa thông minh.')"></script>
+  <script src="data/world_geojson.js?v=20261220_v43"></script>
+  <script src="data/countries_database.js?v=20261220_v43" onerror="console.info('Đang chờ tổng hợp countries_database.js, sử dụng cơ sở dữ liệu dự phòng thông minh.')"></script>
+  <script src="data/cartoon_cards_database.js?v=20261220_v43" onerror="console.info('Đang sử dụng bộ tổng hợp mô tả tranh minh họa thông minh.')"></script>
 
   <!-- ================= MODULES LOGIC ỨNG DỤNG ================= -->
-  <script src="data/voice_text_overrides.js?v=20261220_v42"></script>
-  <script src="js/speech-text.js?v=20261220_v42"></script>
-  <script src="js/ui-sfx.js?v=20261220_v42"></script>
-  <script src="js/voice-narrator.js?v=20261220_v42"></script>
-  <script src="js/bilingual-gallery.js?v=20261220_v42"></script>
-  <script src="js/nano-banana-cartoon.js?v=20261220_v42"></script>
-  <script src="js/quiz-mode.js?v=20261220_v42"></script>
-  <script src="js/globe-app.js?v=20261220_v42"></script>
-  <script src="js/geography-lessons.js?v=20261220_v42"></script>
+  <script src="data/voice_text_overrides.js?v=20261220_v43"></script>
+  <script src="js/speech-text.js?v=20261220_v43"></script>
+  <script src="js/ui-sfx.js?v=20261220_v43"></script>
+  <script src="js/voice-narrator.js?v=20261220_v43"></script>
+  <script src="js/bilingual-gallery.js?v=20261220_v43"></script>
+  <script src="js/nano-banana-cartoon.js?v=20261220_v43"></script>
+  <script src="js/quiz-mode.js?v=20261220_v43"></script>
+  <script src="js/globe-app.js?v=20261220_v43"></script>
+  <script src="js/geography-lessons.js?v=20261220_v43"></script>
 </body>
 </html>

@@ -3674,3 +3674,153 @@ button:disabled {cursor:default}
     width: calc(100vw - 66px);
   }
 }
+
+/* Atlas 4.3 — Rút gọn mặc định (tóm tắt 2 dòng) + Nút Nghe Full nổi bật */
+.kptg-summary {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.45;
+  margin-bottom: 6px;
+}
+.kptg-summary.expanded {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+.kptg-detail-extra {
+  display: none;
+}
+.expanded .kptg-detail-extra,
+.kptg-detail-extra.expanded {
+  display: block;
+}
+.btn-listen-full {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid #ffd166;
+  background: linear-gradient(135deg, #ffd166, #ff9f1c);
+  color: #09213c;
+  font-weight: 800;
+  font-size: 0.84rem;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+.btn-listen-full:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 159, 28, 0.42);
+  filter: brightness(1.03);
+}
+.btn-listen-full:active {
+  transform: translateY(0);
+}
+.panel-hero-bar .btn-listen-full {
+  white-space: normal;
+  text-align: center;
+}
+.btn-listen-full.hero-facts-btn {
+  background: #1a4b7c;
+  border-color: #7ee3ff;
+  color: #f6fbff;
+}
+.btn-listen-full.hero-facts-btn:hover {
+  background: #22609d;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(76, 201, 240, 0.35);
+}
+.btn-listen-full.card-speaker-btn {
+  min-height: 36px;
+  padding: 5px 11px;
+  font-size: 0.8rem;
+}
+.kptg-toggle-detail {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(126, 227, 255, 0.45);
+  background: rgba(18, 48, 92, 0.78);
+  color: #d6f1ff;
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.35;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.kptg-toggle-detail:hover {
+  background: rgba(34, 82, 146, 0.92);
+  border-color: #7ee3ff;
+  color: #ffffff;
+}
+
+/* Thu gọn phụ đề Thanh Bé Sao Kể Chuyện còn 2 dòng thoáng (~2.9em) */
+#narrator-widget .story-subtitle-box {
+  max-height: 2.95em;
+  overflow-y: auto;
+  margin-top: 4px;
+}
+#narrator-widget .story-subtitle-text {
+  line-height: 1.45;
+}
+
+/* Rút gọn giải thích phụ trong Popover Chọn giọng còn 1 dòng */
+#ai-voice-picker-subtitle,
+.ai-voice-picker-subtitle {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  margin-bottom: 6px;
+}
+.ai-gemini-key-label {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.76rem;
+}
+
+/* Panel quốc gia: giữ chữ trong các thẻ gọn gàng */
+.fact-card-texts .kptg-summary,
+.symbol-info .kptg-summary {
+  margin-bottom: 4px;
+}
+.fact-card-texts .kptg-detail-extra,
+.symbol-info .kptg-detail-extra {
+  margin-top: 2px;
+}
+
+@media (max-width: 980px) {
+  .btn-listen-full,
+  .btn-listen-full.card-speaker-btn {
+    min-height: 44px;
+    padding: 8px 14px;
+  }
+  .kptg-toggle-detail {
+    min-height: 32px;
+    padding: 4px 10px;
+  }
+}
+@media (max-width: 600px) {
+  #narrator-widget .story-subtitle-box {
+    max-height: 2.9em;
+  }
+  .btn-listen-full,
+  .btn-listen-full.card-speaker-btn {
+    min-height: 44px;
+    font-size: 0.8rem;
+  }
+}

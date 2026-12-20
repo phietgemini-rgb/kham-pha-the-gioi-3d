@@ -49,8 +49,8 @@
       quizGlobeInstruction: '💡 Em có thể bấm trực tiếp vào quốc gia đó trên Quả Địa Cầu 3D hoặc chọn 1 trong 4 đáp án dưới đây!',
       quizExploreCountry: 'Xem chi tiết nước này',
       quizNextBtn: 'Câu tiếp theo',
-      listenFullStory: 'Nghe câu chuyện',
-      listenAllFacts: 'Nghe hồ sơ',
+      listenFullStory: 'Nghe Full Câu Chuyện',
+      listenAllFacts: 'Nghe Full Hồ Sơ',
       nanoBananaTip: 'Bấm vào <strong>bất kỳ thẻ thông tin nào</strong> bên dưới để mở <strong>Tranh Minh Họa Hoạt Hình</strong> mô tả chi tiết!',
       viewCartoonLabel: 'Xem tranh',
       nanoSpeakBtn: 'Nghe Thuyết Minh Tranh',
@@ -64,7 +64,9 @@
       comparisonTitle: 'So Sánh Trực Quan Dễ Hiểu',
       funFactTitle: 'Em Có Biết? (Sự Thật Thú Vị)',
       neighborsTitle: 'Bay Tới Các Nước Cùng Khu Vực',
-      speakBtn: 'Nghe đọc',
+      speakBtn: 'Nghe Full',
+      showMoreBtn: 'Xem thêm',
+      showLessBtn: 'Thu gọn',
       posterIntroText: '✨ Poster đồ họa dưới đây vẽ trực tiếp hình dáng bản đồ và các biểu tượng của quốc gia. Hãy thử bấm nút <strong>Đổi Ngôn Ngữ (VI ⇄ EN)</strong> để xem chữ trong hình tự động chuyển đổi tức thời!',
       speakPosterBtn: 'Thuyết minh Poster',
       zoomPosterBtn: 'Phóng to',
@@ -73,7 +75,7 @@
       drawerDefaultTitle: 'Danh sách các quốc gia',
       closeStripBtn: '✕ Đóng',
       voicePickerTitle: '🎙️ Phòng Thu 10 Giọng Đọc AI Chuyên Nghiệp',
-      voicePickerSubtitle: 'Chọn 1 trong <strong>10 giọng AI đa ngôn ngữ (5 Nam • 5 Nữ)</strong> đồng bộ từ ứng dụng Lồng Tiếng YouTube với ngữ điệu nhấn nhá tự nhiên (hỗ trợ cả Tiếng Việt &amp; Tiếng Anh):',
+      voicePickerSubtitle: 'Chọn 1 trong <strong>10 giọng AI (5 Nam • 5 Nữ)</strong> hỗ trợ Tiếng Việt &amp; Tiếng Anh.',
       geminiKeyLabel: 'Tùy chọn nâng cao: Nhập <strong>Gemini API Key</strong> để dùng trực tiếp <em>gemini-2.5-flash-preview-tts</em>:',
       geminiKeyPlaceholder: 'Dán Gemini API Key (AIza...) nếu có — Mặc định đã bật sẵn 10 giọng AI Neural HD miễn phí',
       saveGeminiKeyBtn: 'Lưu khóa',
@@ -166,8 +168,8 @@
       quizGlobeInstruction: '💡 Click directly on the country on the 3D Globe or choose one of the 4 options below!',
       quizExploreCountry: 'Explore this country',
       quizNextBtn: 'Next Question',
-      listenFullStory: 'Listen to story',
-      listenAllFacts: 'Read Facts',
+      listenFullStory: 'Listen Full Story',
+      listenAllFacts: 'Listen Full Profile',
       nanoBananaTip: 'Click on <strong>ANY info card</strong> below to open its <strong>Cartoon Illustration</strong> &amp; detailed story!',
       viewCartoonLabel: 'Cartoon',
       nanoSpeakBtn: 'Narrate Cartoon Scene',
@@ -181,7 +183,9 @@
       comparisonTitle: 'Kid-Friendly Visual Comparison',
       funFactTitle: 'Did You Know? (Fun Fact)',
       neighborsTitle: 'Fly to Nearby Countries',
-      speakBtn: 'Listen',
+      speakBtn: 'Listen Full',
+      showMoreBtn: 'See more',
+      showLessBtn: 'Collapse',
       posterIntroText: '✨ This interactive SVG infographic draws the real map silhouette and national symbols. Click the <strong>Language Switch (VI ⇄ EN)</strong> to see all graphic labels translate instantly!',
       speakPosterBtn: 'Narrate Poster',
       zoomPosterBtn: 'Enlarge',
@@ -190,7 +194,7 @@
       drawerDefaultTitle: 'List of Countries',
       closeStripBtn: '✕ Close',
       voicePickerTitle: '🎙️ 10 Expressive AI Neural Voices Studio',
-      voicePickerSubtitle: 'Choose 1 of <strong>10 multilingual AI voices (5 Male • 5 Female)</strong> with natural intonation (supporting both Vietnamese &amp; English):',
+      voicePickerSubtitle: 'Pick 1 of <strong>10 AI voices (5 Male • 5 Female)</strong> for Vietnamese &amp; English.',
       geminiKeyLabel: 'Optional: Enter a <strong>Gemini API Key</strong> to use <em>gemini-2.5-flash-preview-tts</em> directly:',
       geminiKeyPlaceholder: 'Paste Gemini API Key (AIza...) if available — 10 free AI Neural HD voices are ready by default',
       saveGeminiKeyBtn: 'Save Key',
@@ -683,6 +687,8 @@
       this.panelSymbolsGrid = document.getElementById('panel-symbols-grid');
       this.panelFactsGrid = document.getElementById('panel-facts-grid');
       this.panelFunfactText = document.getElementById('panel-funfact-text');
+      this.btnToggleStoryDetail = document.getElementById('btn-toggle-story-detail');
+      this.btnToggleFunfactDetail = document.getElementById('btn-toggle-funfact-detail');
       this.panelNeighborsList = document.getElementById('panel-neighbors-list');
 
       this.btnSpeakStory = document.getElementById('btn-speak-story');
@@ -904,7 +910,7 @@
       // Click vào hộp Câu chuyện hoặc hộp Sự thật thú vị -> Mở Tranh Minh Họa Hoạt Hình
       if (this.cardStoryBoxEl) {
         this.cardStoryBoxEl.addEventListener('click', e => {
-          if (e.target.closest('#btn-speak-story')) return;
+          if (e.target.closest('#btn-speak-story, .kptg-toggle-detail')) return;
           const c = this.getSelectedCountry();
           if (c && window.NanoBananaCartoon) {
             window.NanoBananaCartoon.openCardModal(c, 'story');
@@ -913,11 +919,27 @@
       }
       if (this.cardFunfactBoxEl) {
         this.cardFunfactBoxEl.addEventListener('click', e => {
-          if (e.target.closest('#btn-speak-funfact')) return;
+          if (e.target.closest('#btn-speak-funfact, .kptg-toggle-detail')) return;
           const c = this.getSelectedCountry();
           if (c && window.NanoBananaCartoon) {
             window.NanoBananaCartoon.openCardModal(c, 'funFact');
           }
+        });
+      }
+      if (this.btnToggleStoryDetail && this.panelStoryText) {
+        this.btnToggleStoryDetail.addEventListener('click', e => {
+          e.stopPropagation();
+          const expanded = this.panelStoryText.classList.toggle('expanded');
+          this.btnToggleStoryDetail.setAttribute('aria-expanded', String(expanded));
+          this.btnToggleStoryDetail.textContent = expanded ? UI_I18N[this.lang].showLessBtn : UI_I18N[this.lang].showMoreBtn;
+        });
+      }
+      if (this.btnToggleFunfactDetail && this.panelFunfactText) {
+        this.btnToggleFunfactDetail.addEventListener('click', e => {
+          e.stopPropagation();
+          const expanded = this.panelFunfactText.classList.toggle('expanded');
+          this.btnToggleFunfactDetail.setAttribute('aria-expanded', String(expanded));
+          this.btnToggleFunfactDetail.textContent = expanded ? UI_I18N[this.lang].showLessBtn : UI_I18N[this.lang].showMoreBtn;
         });
       }
 
@@ -2269,9 +2291,19 @@
 
       if (this.panelStoryText) {
         this.panelStoryText.textContent = country.story[this.lang];
+        this.panelStoryText.classList.remove('expanded');
+      }
+      if (this.btnToggleStoryDetail) {
+        this.btnToggleStoryDetail.setAttribute('aria-expanded', 'false');
+        this.btnToggleStoryDetail.textContent = UI_I18N[this.lang].showMoreBtn;
       }
       if (this.panelFunfactText) {
         this.panelFunfactText.textContent = country.funFact[this.lang];
+        this.panelFunfactText.classList.remove('expanded');
+      }
+      if (this.btnToggleFunfactDetail) {
+        this.btnToggleFunfactDetail.setAttribute('aria-expanded', 'false');
+        this.btnToggleFunfactDetail.textContent = UI_I18N[this.lang].showMoreBtn;
       }
 
       // Lưới 4 Biểu tượng tự hào quốc gia (Click vào thẻ -> Mở Tranh Minh Họa Hoạt Hình!)
@@ -2339,6 +2371,8 @@
               primaryPath: `assets/cards/${country.id}/${item.key}.webp`,
               svgPath: `assets/cards/${country.id}/story.webp`
             };
+        const showMoreLabel = UI_I18N[this.lang].showMoreBtn;
+        const showLessLabel = UI_I18N[this.lang].showLessBtn;
         card.innerHTML = `
           <div class="symbol-card-thumb-wrap">
             <img src="${escapeHtml(cardPaths.primaryPath)}" alt="" class="symbol-card-thumb" loading="lazy" />
@@ -2346,11 +2380,24 @@
           </div>
           <div class="symbol-info">
             <div class="symbol-type-label">${escapeHtml(item.label)} <span style="color:#FFD166;">🎨</span></div>
-            <div class="symbol-primary-val">${escapeHtml(item[this.lang])}</div>
-            <div class="symbol-secondary-val">${escapeHtml(item[secLang])}</div>
+            <div class="symbol-primary-val kptg-summary">${escapeHtml(item[this.lang])}</div>
+            <div class="symbol-secondary-val kptg-detail-extra">${escapeHtml(item[secLang])}</div>
+            <button type="button" class="kptg-toggle-detail" aria-expanded="false">${escapeHtml(showMoreLabel)}</button>
           </div>
-          <span class="symbol-mini-speaker" title="${isVi ? 'Nghe đọc nhanh' : 'Quick listen'}">🔊</span>
+          <span class="symbol-mini-speaker" title="${isVi ? 'Nghe Full mục này' : 'Listen Full'}">🔊</span>
         `;
+        const symbolToggleBtn = card.querySelector('.kptg-toggle-detail');
+        const symbolInfoEl = card.querySelector('.symbol-info');
+        const symbolPrimaryEl = card.querySelector('.symbol-primary-val');
+        if (symbolToggleBtn && symbolInfoEl && symbolPrimaryEl) {
+          symbolToggleBtn.addEventListener('click', e => {
+            e.stopPropagation();
+            const expanded = symbolInfoEl.classList.toggle('expanded');
+            symbolPrimaryEl.classList.toggle('expanded', expanded);
+            symbolToggleBtn.setAttribute('aria-expanded', String(expanded));
+            symbolToggleBtn.textContent = expanded ? showLessLabel : showMoreLabel;
+          });
+        }
         const thumbImg = card.querySelector('.symbol-card-thumb');
         if (thumbImg) {
           thumbImg.onerror = () => {
@@ -2475,12 +2522,14 @@
               primaryPath: `assets/cards/${country.id}/${item.key}.webp`,
               svgPath: `assets/cards/${country.id}/story.webp`
             };
+        const showMoreLabel = UI_I18N[this.lang].showMoreBtn;
+        const showLessLabel = UI_I18N[this.lang].showLessBtn;
         card.innerHTML = `
           <div class="fact-card-top">
             <span class="fact-label">${escapeHtml(item.icon)} ${escapeHtml(item.label[this.lang])}</span>
             <div class="card-action-group">
               <span class="nano-card-pill">🎨 ${escapeHtml(viewCartoonTxt)}</span>
-              <button type="button" class="card-speaker-btn" title="${isVi ? 'Nghe đọc mục này' : 'Listen to this card'}">
+              <button type="button" class="card-speaker-btn" title="${isVi ? 'Nghe Full mục này' : 'Listen Full'}">
                 🔊
               </button>
             </div>
@@ -2488,11 +2537,24 @@
           <div class="fact-card-body-row">
             <img src="${escapeHtml(cardPaths.primaryPath)}" alt="" class="fact-card-thumb" loading="lazy" />
             <div class="fact-card-texts">
-              <div class="fact-value-primary">${escapeHtml(item.primary)}</div>
-              <div class="fact-value-secondary">${escapeHtml(item.secondary)}</div>
+              <div class="fact-value-primary kptg-summary">${escapeHtml(item.primary)}</div>
+              <div class="fact-value-secondary kptg-detail-extra">${escapeHtml(item.secondary)}</div>
+              <button type="button" class="kptg-toggle-detail" aria-expanded="false">${escapeHtml(showMoreLabel)}</button>
             </div>
           </div>
         `;
+        const factToggleBtn = card.querySelector('.kptg-toggle-detail');
+        const factTextsEl = card.querySelector('.fact-card-texts');
+        const factPrimaryEl = card.querySelector('.fact-value-primary');
+        if (factToggleBtn && factTextsEl && factPrimaryEl) {
+          factToggleBtn.addEventListener('click', e => {
+            e.stopPropagation();
+            const expanded = factTextsEl.classList.toggle('expanded');
+            factPrimaryEl.classList.toggle('expanded', expanded);
+            factToggleBtn.setAttribute('aria-expanded', String(expanded));
+            factToggleBtn.textContent = expanded ? showLessLabel : showMoreLabel;
+          });
+        }
         const factThumb = card.querySelector('.fact-card-thumb');
         if (factThumb) {
           factThumb.onerror = () => {
