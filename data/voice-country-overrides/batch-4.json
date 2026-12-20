@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "batch": 4,
+  "countries": [
+    {
+      "id": "DZA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ATG",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "AUT",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "BEL",
+      "vi": [],
+      "en": [
+        {
+          "from": "Hallo! / Bonjour! / Guten Tag! (Xin chào!)",
+          "to": "Hallo! / Bonjour! / Guten Tag! (Hello!)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "BIH",
+      "vi": [
+        {
+          "from": "Kinh tế dựa vào luyện kim kim loại (nhôm, thép), thủy điện từ các dòng sông dồi dào, sản xuất đồ gỗ thủ công mỹ nghệ và du lịch khám phá lịch sử thiên nhiên.",
+          "to": "Kinh tế dựa vào luyện kim (nhôm, thép), thủy điện từ các dòng sông dồi dào, sản xuất đồ gỗ thủ công mỹ nghệ và du lịch khám phá lịch sử thiên nhiên.",
+          "reason": "Cụm 'luyện kim kim loại' bị lặp ở chỗ ghép nội dung; giữ thuật ngữ 'luyện kim'."
+        }
+      ],
+      "en": [
+        {
+          "from": "Dobar dan! / Zdravo! (Xin chào!)",
+          "to": "Dobar dan! / Zdravo! (Hello!)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "BFA",
+      "vi": [],
+      "en": [
+        {
+          "from": "Ne y waoongo! (Xin chào bằng tiếng Mooré)",
+          "to": "Ne y waoongo! (Hello in Mooré)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "CYM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "IOA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "CUB",
+      "vi": [],
+      "en": [
+        {
+          "from": "¡Hola! / ¿Qué bolá? (Xin chào! Có chuyện gì vui không?)",
+          "to": "¡Hola! / ¿Qué bolá? (Hello! What’s up?)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "DJI",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "SLV",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "FLK",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ATF",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GRL",
+      "vi": [],
+      "en": [
+        {
+          "from": "Aluu! / Kutaa! (Xin chào trong tiếng Greenland)",
+          "to": "Aluu! / Kutaa! (Hello in Greenlandic)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "GNB",
+      "vi": [
+        {
+          "from": "Guinea-Bissau là một trong những thủ phủ sản xuất hạt điều lớn nhất hành tinh. Bức tranh vẽ cây điều xum xuê với những quả điều giả hình quả chuông mọng nước màu vàng nghệ và đỏ thắm, bên dưới mỗi quả đính một hạt điều hình trăng khuyết cứng cáp chứa hạt nhân bùi béo. Cạnh bờ kênh nước lợ, khu rừng đước đỏ ngập mặn vươn bộ rễ chùm chằng chịt như những chiếc chân nhện khổng lồ cắm sâu vào lòng đất bùn, che chở cho hàng ngàn chú cá nhỏ và cua còng sinh sống.",
+          "to": "Guinea-Bissau là một trong những thủ phủ sản xuất hạt điều lớn nhất hành tinh. Bức tranh vẽ cây điều sum suê với những quả điều giả hình quả chuông mọng nước màu vàng nghệ và đỏ thắm, bên dưới mỗi quả đính một hạt điều hình trăng khuyết cứng cáp chứa hạt nhân bùi béo. Cạnh bờ kênh nước lợ, khu rừng đước đỏ ngập mặn vươn bộ rễ chùm chằng chịt như những chiếc chân nhện khổng lồ cắm sâu vào lòng đất bùn, che chở cho hàng ngàn chú cá nhỏ và cua còng sinh sống.",
+          "reason": "Sửa lỗi chính tả 'xum xuê' thành 'sum suê'."
+        }
+      ],
+      "en": [
+        {
+          "from": "Olá! (Tiếng Bồ Đào Nha) / Kuma di kurpu? (Bạn khỏe không trong tiếng Kriol)",
+          "to": "Olá! (Portuguese) / Kuma di kurpu? (Kriol for 'How are you?')",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "HUN",
+      "vi": [
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Hungary: từ thủ đô Budapest, danh thắng Tòa nhà Quốc hội Hungary bên sông Danube, loài Chim ưng thần thoại Turul & Chó Komondor lông bện, đóa Ớt cựa gà Paprika và hoa tulip thêu truyền thống đến món Súp Goulash (Gulyás) hầm thịt bò và ớt paprika thơm nồng. Chào đón các bạn nhỏ đến với Hungary – vùng đất cổ tích rực rỡ giữa lòng châu Âu! Thủ đô Budapest tuyệt đẹp được dòng sông Danube êm đềm chia đôi: một bên là đồi Buda cổ kính với lâu đài hoàng gia uy nghiêm, một bên là Pest sôi động với tòa nhà quốc hội nguy nga lộng lẫy tựa cung điện pha lê. Nối liền đôi bờ là cây cầu Xích Széchenyi kiêu hãnh với bốn bức tượng sư tử đá dũng mãnh. Hungary còn được mệnh danh là vương quốc suối khoáng nóng, nơi người dân ngâm mình thư giãn ngay giữa làn hơi nước ấm áp bốc lên giữa trời tuyết trắng. Thật tuyệt vời biết bao khi vừa nghe bản nhạc valse êm dịu vừa thưởng thức một bát súp Goulash ấm nóng ngọt lành!",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Hungary: từ thủ đô Budapest, danh thắng Tòa nhà Quốc hội Hungary bên sông Danube, loài Chim ưng thần thoại Turul & Chó Komondor lông bện, Ớt cựa gà Paprika và hoa tulip thêu truyền thống đến món Súp Goulash (Gulyás) hầm thịt bò và ớt paprika thơm nồng. Chào đón các bạn nhỏ đến với Hungary – vùng đất cổ tích rực rỡ giữa lòng châu Âu! Thủ đô Budapest tuyệt đẹp được dòng sông Danube êm đềm chia đôi: một bên là đồi Buda cổ kính với lâu đài hoàng gia uy nghiêm, một bên là Pest sôi động với tòa nhà quốc hội nguy nga lộng lẫy tựa cung điện pha lê. Nối liền đôi bờ là cây cầu Xích Széchenyi kiêu hãnh với bốn bức tượng sư tử đá dũng mãnh. Hungary còn được mệnh danh là vương quốc suối khoáng nóng, nơi người dân ngâm mình thư giãn ngay giữa làn hơi nước ấm áp bốc lên giữa trời tuyết trắng. Thật tuyệt vời biết bao khi vừa nghe bản nhạc valse êm dịu vừa thưởng thức một bát súp Goulash ấm nóng ngọt lành!",
+          "reason": "Bỏ cụm lượng từ đóa bị ghép sai trước tên cây, quả, cỏ hoặc lô hội; không thay tên thực vật."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "IRL",
+      "vi": [
+        {
+          "from": "Chú hươu đỏ với cặp gạc xòe rộng như nhánh cây mùa xuân đang mỉm cười, để chú chó sói Irish Wolfhound khổng lồ hiền lành liếm má",
+          "to": "Chú hươu đỏ với cặp gạc xòe rộng như nhánh cây mùa xuân đang mỉm cười, để chú chó săn sói Irish Wolfhound khổng lồ hiền lành liếm má",
+          "reason": "Thiếu từ 'săn' khiến tên giống chó săn sói bị đọc thành chó sói; giữ nguyên tên Irish Wolfhound."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "JPN",
+      "vi": [],
+      "en": [
+        {
+          "from": "Konnichiwa! (Xin chào / こんにちは)",
+          "to": "Konnichiwa! (Hello / こんにちは)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "KOS",
+      "vi": [
+        {
+          "from": "Dưới bóng cây táo xum xuê trong sân vườn vùng quê Kosovo, hương thơm ngậy béo của món bánh nướng truyền thống Flija lan tỏa ngào ngạt khiến ai nấy đều xao xuyến. Chiếc bánh khổng lồ được làm kỳ công bằng cách quét từng lớp bột bánh mỏng hình tia nắng, phủ kem sữa chua béo ngậy kaymak rồi đậy bằng nắp vòm sắt Saç đỏ rực than củi suốt hàng giờ liền để tạo thành hàng chục lớp bánh giòn rụm xen kẽ mềm tan. Cạnh đó là đĩa bánh cuộn Burek nhân phô mai béo ngậy và thịt băm vàng ruộm giòn tan cắt thành từng khoanh tròn. Món ăn truyền thống thể hiện sự kiên nhẫn, tình yêu thương và sự ấm áp của gia đình.",
+          "to": "Dưới bóng cây táo sum suê trong sân vườn vùng quê Kosovo, hương thơm ngậy béo của món bánh nướng truyền thống Flija lan tỏa ngào ngạt khiến ai nấy đều xao xuyến. Chiếc bánh khổng lồ được làm kỳ công bằng cách quét từng lớp bột bánh mỏng hình tia nắng, phủ kem sữa chua béo ngậy kaymak rồi đậy bằng nắp vòm sắt Saç đỏ rực than củi suốt hàng giờ liền để tạo thành hàng chục lớp bánh giòn rụm xen kẽ mềm tan. Cạnh đó là đĩa bánh cuộn Burek nhân phô mai béo ngậy và thịt băm vàng ruộm giòn tan cắt thành từng khoanh tròn. Món ăn truyền thống thể hiện sự kiên nhẫn, tình yêu thương và sự ấm áp của gia đình.",
+          "reason": "Sửa lỗi chính tả 'xum xuê' thành 'sum suê'."
+        }
+      ],
+      "en": [
+        {
+          "from": "Përshëndetje! (Xin chào bằng tiếng Albania) / Zdravo! (tiếng Serbia)",
+          "to": "Përshëndetje! (Hello in Albanian) / Zdravo! (Serbian)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "LSO",
+      "vi": [
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Lesotho: từ thủ đô Maseru, danh thắng Cao nguyên pháo đài Thaba Bosiu và Thác nước Maletsunyane hùng vĩ, loài Ngựa Basotho Pony - loài ngựa leo núi dẻo dai trung thành của người chăn cừu, đóa Lô hội xoắn ốc (Spiral Aloe / Kharetsa) - loài cây hình xoắn ốc kỳ diệu nở hoa đỏ trên đỉnh núi cao đến món Papa và Moroho - món cháo ngô trắng nấu dẻo thơm ăn cùng rau bắp cải và thảo mộc om. Hãy khoác chiếc chăn len thổ cẩm Basotho ấm áp và đội chiếc mũ rơm chóp nhọn Mokorotlo để phiêu lưu đến 'Vương quốc trên mây'! Tại Lesotho, những người chăn cừu kiên cường cưỡi ngựa thong dong trên các sườn dốc xanh biếc quanh năm lộng gió. Vào mùa đông giá rét, tuyết trắng phủ đầy các đỉnh núi đá basalt, tạo nên cảnh tượng thần tiên hiếm thấy giữa lòng lục địa châu Phi chan hòa ánh nắng.",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Lesotho: từ thủ đô Maseru, danh thắng Cao nguyên pháo đài Thaba Bosiu và Thác nước Maletsunyane hùng vĩ, loài Ngựa Basotho Pony - loài ngựa leo núi dẻo dai trung thành của người chăn cừu, Lô hội xoắn ốc (Spiral Aloe / Kharetsa) - loài cây hình xoắn ốc kỳ diệu nở hoa đỏ trên đỉnh núi cao đến món Papa và Moroho - món cháo ngô trắng nấu dẻo thơm ăn cùng rau bắp cải và thảo mộc om. Hãy khoác chiếc chăn len thổ cẩm Basotho ấm áp và đội chiếc mũ rơm chóp nhọn Mokorotlo để phiêu lưu đến 'Vương quốc trên mây'! Tại Lesotho, những người chăn cừu kiên cường cưỡi ngựa thong dong trên các sườn dốc xanh biếc quanh năm lộng gió. Vào mùa đông giá rét, tuyết trắng phủ đầy các đỉnh núi đá basalt, tạo nên cảnh tượng thần tiên hiếm thấy giữa lòng lục địa châu Phi chan hòa ánh nắng.",
+          "reason": "Bỏ cụm lượng từ đóa bị ghép sai trước tên cây, quả, cỏ hoặc lô hội; không thay tên thực vật."
+        }
+      ],
+      "en": [
+        {
+          "from": "Lumela! (Kính chào!)",
+          "to": "Lumela! (Greetings!)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        },
+        {
+          "from": "Lumela! (Kính chào!) Let's open the magical storybook of Lesotho together!",
+          "to": "Lumela! (Greetings!) Let's open the magical storybook of Lesotho together!",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "MAC",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "MLT",
+      "vi": [],
+      "en": [
+        {
+          "from": "Bonġu! / Kif int? (Chào buổi sáng / Bạn thế nào trong tiếng Malta)",
+          "to": "Bonġu! / Kif int? (Maltese: Good morning / How are you?)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "MDA",
+      "vi": [
+        {
+          "from": "Bună ziua có nghĩa là 'Chào buổi ngày tốt lành!', chúc các bạn luôn vui tươi nhé!",
+          "to": "Bună ziua có nghĩa là 'Chúc một ngày tốt lành!', chúc các bạn luôn vui tươi nhé!",
+          "reason": "Cụm 'Chào buổi ngày' bị ghép hỏng trong phần giải nghĩa lời chào; sửa thành lời chúc tương ứng với Good day."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "MOZ",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "NCL",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "NFK",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "OMN",
+      "vi": [],
+      "en": [
+        {
+          "from": "As-salamu alaykum! (Chào bạn an lành!)",
+          "to": "As-salamu alaykum! (Peace be upon you!)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "PRY",
+      "vi": [],
+      "en": [
+        {
+          "from": "Mba'éichapa! (Xin chào bạn có khỏe không bằng tiếng Guaraní)",
+          "to": "Mba'éichapa! (Guaraní for 'Hello, how are you?')",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "PRI",
+      "vi": [],
+      "en": [
+        {
+          "from": "¡Hola! (Xin chào / Hello!)",
+          "to": "¡Hola! (Hello!)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "BLM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "VCT",
+      "vi": [],
+      "en": [
+        {
+          "from": "Good day! / How you dey? (Xin chào!)",
+          "to": "Good day! / How you dey? (Hello!)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "SRB",
+      "vi": [],
+      "en": [
+        {
+          "from": "Zdravo! (Xin chào!)",
+          "to": "Zdravo! (Hello!)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "SVK",
+      "vi": [
+        {
+          "from": "Chú rồng nhỏ màu xanh hiền lành cuộn tròn trên tháp canh của đại pháo đài Spiš cổ kính, vẫy đuôi chào đón các kỵ sĩ tí hon cưỡi ngựa gỗ đến thăm quan.",
+          "to": "Chú rồng nhỏ màu xanh hiền lành cuộn tròn trên tháp canh của đại pháo đài Spiš cổ kính, vẫy đuôi chào đón các kỵ sĩ tí hon cưỡi ngựa gỗ đến tham quan.",
+          "reason": "Sửa lỗi chính tả 'thăm quan' thành 'tham quan'."
+        },
+        {
+          "from": "Bức tranh làm nức lòng các bạn nhỏ với món ăn quốc túy Bryndzové Halušky số một của Slovakia. Những viên bánh bột khoai tây nhỏ nhắn mềm dẻo được luộc chín tới, sau đó trộn đều với phô mai cừu lên men truyền thống Bryndza béo ngậy, chua thanh đậm đà. Trên cùng được rắc đầy những miếng thịt ba chỉ xông khói chiên vàng giòn tan rộm và một thìa mỡ thơm lừng, ăn kèm một cốc sữa chua cừu Žinčica mát lành.",
+          "to": "Bức tranh làm nức lòng các bạn nhỏ với món ăn quốc túy Bryndzové Halušky số một của Slovakia. Những viên bánh bột khoai tây nhỏ nhắn mềm dẻo được luộc chín tới, sau đó trộn đều với phô mai cừu lên men truyền thống Bryndza béo ngậy, chua thanh đậm đà. Trên cùng được rắc đầy những miếng thịt ba chỉ xông khói chiên vàng giòn tan và một thìa mỡ thơm lừng, ăn kèm một cốc sữa chua cừu Žinčica mát lành.",
+          "reason": "Cụm từ hỏng 'giòn tan rộm'; bỏ tiếng 'rộm' bị thừa/sai."
+        }
+      ],
+      "en": [
+        {
+          "from": "Ahoj! (Xin chào!)",
+          "to": "Ahoj! (Hello!)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        }
+      ]
+    },
+    {
+      "id": "SGS",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "SUR",
+      "vi": [
+        {
+          "from": "Chú báo đốm con mắt to tròn ngộ nghĩnh nằm trên thân gỗ phủ rêu xanh bên bờ suối, vẫy chiếc đuôi đốm hoa mai nước chảy róc rách.",
+          "to": "Chú báo đốm con mắt to tròn ngộ nghĩnh nằm trên thân gỗ phủ rêu xanh bên bờ suối, vẫy chiếc đuôi đốm hoa mai bên dòng nước chảy róc rách.",
+          "reason": "Thiếu cụm nối khiến đuôi báo và dòng nước bị ghép thành một cụm hỏng; bổ sung 'bên dòng'."
+        },
+        {
+          "from": "Dân số Suriname chỉ khoảng 620.000 người, tạo nên một cộng đồng nhỏ nhắn, bình yên và sống hòa mình mật thiết với thiên nhiên trù phú. Phần lớn người dân sinh sống ở vùng đồng bằng ven biển và dọc theo các lưu vực sông lớn bằng thuyền xuồng truyền thống Korjaal. Trẻ em nơi đây lớn lên giữa tiếng chim hót líu lo, bơi lội dưới làn nước trong vắt và được dạy cách trân trọng từng nhành cây ngọn cỏ. Bức tranh hoạt hình ngập tràn sự thanh bình và bài học quý giá về lối sống xanh bền vững.",
+          "to": "Dân số Suriname chỉ khoảng 620.000 người, tạo nên một cộng đồng nhỏ nhắn, bình yên và sống hòa mình mật thiết với thiên nhiên trù phú. Phần lớn người dân sinh sống ở vùng đồng bằng ven biển và dọc theo các lưu vực sông lớn, di chuyển bằng thuyền xuồng truyền thống Korjaal. Trẻ em nơi đây lớn lên giữa tiếng chim hót líu lo, bơi lội dưới làn nước trong vắt và được dạy cách trân trọng từng nhành cây ngọn cỏ. Bức tranh hoạt hình ngập tràn sự thanh bình và bài học quý giá về lối sống xanh bền vững.",
+          "reason": "Thiếu động từ 'di chuyển' khiến câu đọc thành người dân sinh sống bằng thuyền; khôi phục phần vị ngữ bị thiếu."
+        }
+      ],
+      "en": [
+        {
+          "from": "Fa waka! / Hallo! (Chào bạn, bạn khỏe không!)",
+          "to": "Fa waka! / Hallo! (Hello, how are you?)",
+          "reason": "Dịch chú thích giải nghĩa tiếng Việt sang tiếng Anh; giữ nguyên lời chào bản ngữ và tên riêng."
+        },
+        {
+          "from": "A cluster of scarlet Faya Lobi blossoms flares like a radiant fireball, visited by an iridescent humming bird sipping sweet nectar.",
+          "to": "A cluster of scarlet Faya Lobi blossoms flares like a radiant fireball, visited by an iridescent hummingbird sipping sweet nectar.",
+          "reason": "Sửa từ tiếng Anh bị tách sai 'humming bird' thành 'hummingbird'."
+        }
+      ]
+    },
+    {
+      "id": "TZA",
+      "vi": [
+        {
+          "from": "Bức tranh đưa các bạn nhỏ khám phá kho báu kỳ diệu của nền kinh tế Tanzania. Dưới chân ngọn đồi Mererani là nơi duy nhất trên toàn Trái Đất khai thác được đá quý Tanzanite - viên đá có sắc xanh lam ánh tím huyền ảo gấp nghìn lần kim cương quý hiếm. Cạnh mỏ đá quý là những bao tải đinh hương thơm ngào ngạt của đảo Zanzibar và cà phê Arabica thượng hạng trồng trên sườn núi lửa Kilimanjaro màu mỡ, sẵn sàng chất lên tàu viễn dương đưa đi khắp thế giới.",
+          "to": "Bức tranh đưa các bạn nhỏ khám phá kho báu kỳ diệu của nền kinh tế Tanzania. Dưới chân ngọn đồi Mererani là nơi duy nhất trên toàn Trái Đất khai thác được đá quý Tanzanite - viên đá có sắc xanh lam ánh tím huyền ảo, quý hiếm gấp nghìn lần kim cương. Cạnh mỏ đá quý là những bao tải đinh hương thơm ngào ngạt của đảo Zanzibar và cà phê Arabica thượng hạng trồng trên sườn núi lửa Kilimanjaro màu mỡ, sẵn sàng chất lên tàu viễn dương đưa đi khắp thế giới.",
+          "reason": "Cụm so sánh bị đảo thứ tự khiến 'gấp nghìn lần' bổ nghĩa sai; đặt lại từ 'quý hiếm', giữ nguyên thông tin và con số của bản gốc."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "TTO",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "VIR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "URY",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "WLF",
+      "vi": [],
+      "en": []
+    }
+  ]
+}

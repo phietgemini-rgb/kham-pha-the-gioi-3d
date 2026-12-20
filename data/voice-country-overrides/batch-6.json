@@ -1,0 +1,535 @@
+{
+  "version": 1,
+  "batch": 6,
+  "countries": [
+    {
+      "id": "AND",
+      "vi": [
+        {
+          "from": "Khi băng tuyết vừa tan, loài hoa thủy tiên Grandalla trắng muốt với nhụy viền đỏ vàng bừng nở khắp các thung lũng Andorra. Sáu cánh hoa tinh khôi rung rinh trong làn gió mát lành của dãy núi Pyrenees, tỏa hương thơm ngát mời gọi những chú ong vàng mật hoa. Bức vẽ truyền tải thông điệp về sự hồi sinh tươi đẹp và thanh khiết của thiên nhiên.",
+          "to": "Khi băng tuyết vừa tan, loài hoa thủy tiên Grandalla trắng muốt với nhụy viền đỏ vàng bừng nở khắp các thung lũng Andorra. Sáu cánh hoa tinh khôi rung rinh trong làn gió mát lành của dãy núi Pyrenees, tỏa hương thơm ngát mời gọi những chú ong vàng hút mật hoa. Bức vẽ truyền tải thông điệp về sự hồi sinh tươi đẹp và thanh khiết của thiên nhiên.",
+          "reason": "Thiếu động từ hút khiến cụm từ đọc bị hỏng."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "ARM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "BHR",
+      "vi": [],
+      "en": [
+        {
+          "from": "Marhaban! (Xin chào!)",
+          "to": "Marhaban! (Hello!)",
+          "reason": "Chú giải tiếng Việt lọt vào lời đọc tiếng Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "BEN",
+      "vi": [],
+      "en": [
+        {
+          "from": "Bonjour! / Ku abô! (Xin chào!)",
+          "to": "Bonjour! / Ku abô! (Hello!)",
+          "reason": "Chú giải tiếng Việt lọt vào lời đọc tiếng Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "BRA",
+      "vi": [
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Brazil: từ thủ đô Brasília, danh thắng Tượng Chúa Cứu Thế (Cristo Redentor) tại Rio de Janeiro, loài Báo đốm Mỹ (Jaguar) và Vẹt đuôi dài Macaw, đóa Gỗ Brazil (Pau-Brasil) và Hoa lan Cattleya tím đến món Feijoada (Món hầm đậu đen với thịt bò, thịt heo ăn cùng cơm trắng và những lát cam tươi). Chào các bạn nhỏ! Hãy sẵn sàng bước vào thế giới ngập tràn sắc màu và tiếng cười của xứ sở Samba Brazil nhé! Đất nước này nổi tiếng thế giới với tình yêu bóng đá cuồng nhiệt - nơi những cô cậu bé say mê tâng bóng trên bãi cát vàng Copacabana. Khi lễ hội Carnival rộn ràng mở màn, cả thành phố lại bừng sáng với những vũ điệu Samba lộng lẫy. Đi sâu vào đại ngàn Amazon, bạn sẽ được ngắm những chú vẹt Macaw xanh biếc liệng cánh trên vòm cây và chú cá heo màu hồng lấp lánh tung tăng bơi lội!",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Brazil: từ thủ đô Brasília, danh thắng Tượng Chúa Cứu Thế (Cristo Redentor) tại Rio de Janeiro, loài Báo đốm Mỹ (Jaguar) và Vẹt đuôi dài Macaw, Gỗ Brazil (Pau-Brasil) và Hoa lan Cattleya tím đến món Feijoada (Món hầm đậu đen với thịt bò, thịt heo ăn cùng cơm trắng và những lát cam tươi). Chào các bạn nhỏ! Hãy sẵn sàng bước vào thế giới ngập tràn sắc màu và tiếng cười của xứ sở Samba Brazil nhé! Đất nước này nổi tiếng thế giới với tình yêu bóng đá cuồng nhiệt - nơi những cô cậu bé say mê tâng bóng trên bãi cát vàng Copacabana. Khi lễ hội Carnival rộn ràng mở màn, cả thành phố lại bừng sáng với những vũ điệu Samba lộng lẫy. Đi sâu vào đại ngàn Amazon, bạn sẽ được ngắm những chú vẹt Macaw xanh biếc liệng cánh trên vòm cây và chú cá heo màu hồng lấp lánh tung tăng bơi lội!",
+          "reason": "Từ đóa của mẫu ghép hoa bị gắn nhầm trước gỗ."
+        }
+      ],
+      "en": [
+        {
+          "from": "Olá! (Xin chào bằng tiếng Bồ Đào Nha)",
+          "to": "Olá! (Hello in Portuguese)",
+          "reason": "Chú giải tiếng Việt lọt vào lời đọc tiếng Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "KHM",
+      "vi": [
+        {
+          "from": "Biển Hồ Tonle Sap vào mùa mưa có thể nở rộng gấp 5 lần, nuôi sống hàng triệu muôn loài!",
+          "to": "Biển Hồ Tonle Sap vào mùa mưa có thể nở rộng gấp 5 lần, nuôi sống hàng triệu con cá!",
+          "reason": "Cụm số lượng bị ghép hỏng; bản Anh cùng trường ghi millions of fish."
+        }
+      ],
+      "en": [
+        {
+          "from": "The 3D cartoon depicts the legendary Kouprey wild ox roaming a sunny Cambodian savanna forest. Its sleek ash-grey coat shines in the morning sun, complemented by majesticly curved horns with unique frayed tips. It strides gracefully across emerald grasses, with towering sugar palms silhouetted against golden ripening rice fields in the distance.",
+          "to": "The 3D cartoon depicts the legendary Kouprey wild ox roaming a sunny Cambodian savanna forest. Its sleek ash-grey coat shines in the morning sun, complemented by majestically curved horns with unique frayed tips. It strides gracefully across emerald grasses, with towering sugar palms silhouetted against golden ripening rice fields in the distance.",
+          "reason": "Sai chính tả trạng từ tiếng Anh."
+        },
+        {
+          "from": "Choum Reap Sour! (Lời chào chắp tay kính cẩn Sampeah bằng tiếng Khmer)",
+          "to": "Choum Reap Sour! (Respectful Khmer Sampeah greeting with palms pressed together)",
+          "reason": "Chú giải tiếng Việt lọt vào lời đọc tiếng Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "TCD",
+      "vi": [
+        {
+          "from": "Các kỵ sĩ hoạt hình Toubou quấn khăn Turban xanh biếc đang cưỡi những chú lạc đà kiêu hãnh diễu hành cùng các nghệ nhân dân tộc Sara đánh đàn Kakaki dài.",
+          "to": "Các kỵ sĩ hoạt hình Toubou quấn khăn Turban xanh biếc đang cưỡi những chú lạc đà kiêu hãnh diễu hành cùng các nghệ nhân dân tộc Sara thổi kèn Kakaki dài.",
+          "reason": "Nhầm động từ và loại nhạc cụ; cùng thẻ mô tả kèn Kakaki."
+        },
+        {
+          "from": "Cây chà là thân thiện khẽ cúi tán lá xum xuê để thả xuống những chùm quả chín vàng óng như mật ong cho các bạn nhỏ thưởng thức.",
+          "to": "Cây chà là thân thiện khẽ cúi tán lá sum suê để thả xuống những chùm quả chín vàng óng như mật ong cho các bạn nhỏ thưởng thức.",
+          "reason": "Chuẩn chính tả cụm sum suê."
+        }
+      ],
+      "en": [
+        {
+          "from": "Salam Alaykum (tiếng Ả Rập) / Bonjour (tiếng Pháp)",
+          "to": "Salam Alaykum (Arabic) / Bonjour (French)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh."
+        }
+      ]
+    },
+    {
+      "id": "COM",
+      "vi": [
+        {
+          "from": "Đứng từ trên cao, bức tranh bao quát ngọn núi lửa Karthala sừng sững cao hơn 2.360 mét trên đảo Grande Comore. Miệng núi lửa khổng lồ (Caldera) rộng hơn 3 km như một lòng chảo thần thoại của người khổng lồ, với những vệt dung nham đen bóng đã nguội uốn lượn thành những hoa văn kỳ bí. Từ các khe đá, những làn khói trắng mỏng bay lên hòa cùng mây trắng trôi lững lờ dưới chân người thám hiểm. Phía dưới chân núi, rừng cây rậm rạp và bờ biển biển lam ngọc bao bọc lấy hòn đảo tạo nên sự tương phản ngoạn mục giữa dung nham và đại dương.",
+          "to": "Đứng từ trên cao, bức tranh bao quát ngọn núi lửa Karthala sừng sững cao hơn 2.360 mét trên đảo Grande Comore. Miệng núi lửa khổng lồ (Caldera) rộng hơn 3 km như một lòng chảo thần thoại của người khổng lồ, với những vệt dung nham đen bóng đã nguội uốn lượn thành những hoa văn kỳ bí. Từ các khe đá, những làn khói trắng mỏng bay lên hòa cùng mây trắng trôi lững lờ dưới chân người thám hiểm. Phía dưới chân núi, rừng cây rậm rạp và bờ biển lam ngọc bao bọc lấy hòn đảo tạo nên sự tương phản ngoạn mục giữa dung nham và đại dương.",
+          "reason": "Lặp từ biển."
+        }
+      ],
+      "en": [
+        {
+          "from": "Bariza hantsi (tiếng Shikomor) / Bonjour / Salam Alaykum",
+          "to": "Bariza hantsi (Shikomor) / Bonjour / Salam Alaykum",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh."
+        }
+      ]
+    },
+    {
+      "id": "CYP",
+      "vi": [
+        {
+          "from": "Bức tranh đưa các em lên đỉnh núi Troodos hùng vĩ của đảo quốc Síp, nơi loài cừu rừng Mouflon đặc hữu sinh sống tự do. Chú cừu trống có bộ lông màu nâu hung đỏ mượt mà, ngực điểm mảng lông đen quý phái và cặp sừng cong xoắn ốc vĩ đại uốn lượn như hai vòng trăng khuyết kiêu hãnh. Đôi mắt cừu tinh anh, bước chân thoăn thoắt nhảy từ mỏm đá này sang mỏm đá khác một cách nhẹ nhàng. Hình ảnh chú cừu rừng Mouflon được người dân Síp vô cùng yêu mến và được in trên đồng tiền xu và biểu tượng của hãng hàng không quốc gia.",
+          "to": "Bức tranh đưa các em lên đỉnh núi Troodos hùng vĩ của đảo quốc Síp, nơi loài cừu rừng Mouflon đặc hữu sinh sống tự do. Chú cừu đực có bộ lông màu nâu hung đỏ mượt mà, ngực điểm mảng lông đen quý phái và cặp sừng cong xoắn ốc vĩ đại uốn lượn như hai vòng trăng khuyết kiêu hãnh. Đôi mắt cừu tinh anh, bước chân thoăn thoắt nhảy từ mỏm đá này sang mỏm đá khác một cách nhẹ nhàng. Hình ảnh chú cừu rừng Mouflon được người dân Síp vô cùng yêu mến và được in trên đồng tiền xu và biểu tượng của hãng hàng không quốc gia.",
+          "reason": "Dùng sai từ chỉ giới tính của cừu."
+        }
+      ],
+      "en": [
+        {
+          "from": "Γειά σου (Yia sou - tiếng Hy Lạp) / Merhaba (tiếng Thổ Nhĩ Kỳ)",
+          "to": "Γειά σου (Yia sou - Greek) / Merhaba (Turkish)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh."
+        }
+      ]
+    },
+    {
+      "id": "DOM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ERI",
+      "vi": [
+        {
+          "from": "Chú cá heo xanh tung tăng nhảy múa dọc theo dải bờ biển 117.600 km² của Eritrea",
+          "to": "Chú cá heo xanh tung tăng nhảy múa dọc theo dải bờ biển của Eritrea, đất nước rộng 117.600 km²",
+          "reason": "Diện tích quốc gia bị ghép sai thành số đo bờ biển."
+        }
+      ],
+      "en": [
+        {
+          "from": "A cheerful blue dolphin leaps joyfully along the 117,600 km² coast of Eritrea",
+          "to": "A cheerful blue dolphin leaps joyfully along the coast of Eritrea, a country covering 117,600 km²",
+          "reason": "Diện tích quốc gia bị ghép sai thành số đo bờ biển."
+        }
+      ]
+    },
+    {
+      "id": "FJI",
+      "vi": [
+        {
+          "from": "Chào mừng các em đến với Fiji - thiên đường biển nhiệt đới của những nụ cười tỏa nắng! Với hơn 300 hòn đảo rực rỡ nắng ấm, trẻ em ở Fiji tha hồ ngâm mình dưới làn nước biển xanh biếc như ngọc bích, cùng nhau chơi bóng bầu dục trên bãi cát trắng và hòa theo giai điệu đàn ukulele rộn ràng. Vào những dịp hội hè, mọi người sẽ cùng quây quần bên bữa tiệc than đá Lovo thơm phức dưới lòng đất!",
+          "to": "Chào mừng các em đến với Fiji - thiên đường biển nhiệt đới của những nụ cười tỏa nắng! Với hơn 300 hòn đảo rực rỡ nắng ấm, trẻ em ở Fiji tha hồ ngâm mình dưới làn nước biển xanh biếc như ngọc bích, cùng nhau chơi bóng bầu dục trên bãi cát trắng và hòa theo giai điệu đàn ukulele rộn ràng. Vào những dịp hội hè, mọi người sẽ cùng quây quần bên bữa tiệc nướng hố đá Lovo thơm phức dưới lòng đất!",
+          "reason": "Cụm từ than đá bị ghép nhầm; cùng dữ liệu mô tả nướng hố đá Lovo."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "GEO",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GUM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "HTI",
+      "vi": [],
+      "en": [
+        {
+          "from": "Bonjou! (Chào buổi sáng trong tiếng Creole) / Sak pase? (Có chuyện gì vui không?)",
+          "to": "Bonjou! (Good morning in Creole) / Sak pase? (What's up?)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh."
+        }
+      ]
+    },
+    {
+      "id": "IND",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ISR",
+      "vi": [
+        {
+          "from": "Chúng tớ phát minh công nghệ tưới nhỏ giọt biến sa mạc khô cằn thành vườn cây trái xum xuê!",
+          "to": "Chúng tớ phát minh công nghệ tưới nhỏ giọt biến sa mạc khô cằn thành vườn cây trái sum suê!",
+          "reason": "Chuẩn chính tả cụm sum suê."
+        },
+        {
+          "from": "Israel được toàn thế giới mệnh danh là 'Quốc gia Khởi nghiệp' (Start-up Nation) với mật độ công ty khởi nghiệp công nghệ cao trên đầu người lớn nhất hành tinh tại Silicon Wadi. Kỳ diệu hơn thế, dù hơn 60% diện tích là sa mạc khô hạn thiếu nước, Israel đã phát minh ra hệ thống tưới nhỏ giọt (Drip Irrigation) của kỹ sư Simcha Blass và giống cà chua bi ngọt lịm, biến sa mạc cằn cỗi thành những vườn rau quả xum xuê xuất khẩu đi khắp châu Âu. Đất nước còn là bậc thầy về khử mặn nước biển, biến nước mặn đại dương thành nước ngọt uống được cho mọi nhà.",
+          "to": "Israel được toàn thế giới mệnh danh là 'Quốc gia Khởi nghiệp' (Start-up Nation) với mật độ công ty khởi nghiệp công nghệ cao trên đầu người lớn nhất hành tinh tại Silicon Wadi. Kỳ diệu hơn thế, dù hơn 60% diện tích là sa mạc khô hạn thiếu nước, Israel đã phát minh ra hệ thống tưới nhỏ giọt (Drip Irrigation) của kỹ sư Simcha Blass và giống cà chua bi ngọt lịm, biến sa mạc cằn cỗi thành những vườn rau quả sum suê xuất khẩu đi khắp châu Âu. Đất nước còn là bậc thầy về khử mặn nước biển, biến nước mặn đại dương thành nước ngọt uống được cho mọi nhà.",
+          "reason": "Chuẩn chính tả cụm sum suê."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "JOR",
+      "vi": [],
+      "en": [
+        {
+          "from": "Marhaban! (Xin chào / مرحبا) / Salam Alaykum!",
+          "to": "Marhaban! (Hello / مرحبا) / Salam Alaykum!",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh."
+        },
+        {
+          "from": "Here is one of the most astonishing and delightful natural wonders on Earth that leaves every child amazed! Jordan's Dead Sea is the lowest dry point on the planet—plunging over 430 meters below sea level! Because the water is packed with concentrated mineral salts almost ten times denser than ocean water, human bodies float effortlessly without swimming! A playful cartoon bear in cool sunglasses lies back comfortably like on a waterbed, turning pages of a comic book without sinking a single inch. It is nature's most fun swimming pool!",
+          "to": "Here is one of the most astonishing and delightful natural wonders on Earth that leaves every child amazed! Jordan's Dead Sea is the lowest dry point on the planet—plunging over 430 meters below sea level! Because the water is packed with concentrated mineral salts at almost ten times the concentration found in ocean water, human bodies float effortlessly without swimming! A playful cartoon bear in cool sunglasses lies back comfortably like on a waterbed, turning pages of a comic book without sinking a single inch. It is nature's most fun swimming pool!",
+          "reason": "Diễn đạt nhầm nồng độ muối thành khối lượng riêng nước; bản Việt cùng trường nói nồng độ muối."
+        }
+      ]
+    },
+    {
+      "id": "KGZ",
+      "vi": [
+        {
+          "from": "Một chiếc đĩa gốm khổng lồ bốc khói nghi ngút chứa đầy những sợi mì dẹt vàng óng, phủ ngập thịt cừu hầm mềm ngọt cùng nước dùng béo ngậy thơm lừng hành hoa. Tên gọi 'Beshbarmak' có nghĩa là 'năm ngón tay' vì theo truyền thống du mục, món ăn này ngon nhất là khi cả gia đình quây khuẩn bốc ăn bằng tay. Nụ cười rạng rỡ của bạn nhỏ bên bàn tiệc lều Yurt khiến bất kỳ ai nhìn thấy cũng muốn nếm thử ngay một miếng!",
+          "to": "Một chiếc đĩa gốm khổng lồ bốc khói nghi ngút chứa đầy những sợi mì dẹt vàng óng, phủ ngập thịt cừu hầm mềm ngọt cùng nước dùng béo ngậy thơm lừng hành hoa. Tên gọi 'Beshbarmak' có nghĩa là 'năm ngón tay' vì theo truyền thống du mục, món ăn này ngon nhất là khi cả gia đình quây quần bốc ăn bằng tay. Nụ cười rạng rỡ của bạn nhỏ bên bàn tiệc lều Yurt khiến bất kỳ ai nhìn thấy cũng muốn nếm thử ngay một miếng!",
+          "reason": "Sai chính tả từ quây quần."
+        },
+        {
+          "from": "Tượng hiệp sĩ Manas dũng mãnh trên lưng ngựa như đang mỉm cười chào đón các bạn học sinh tung tăng cặp sách trên quảng trường Ala-Too.",
+          "to": "Tượng hiệp sĩ Manas dũng mãnh trên lưng ngựa như đang mỉm cười chào đón các bạn học sinh đeo cặp sách tung tăng trên quảng trường Ala-Too.",
+          "reason": "Thiếu động từ đeo làm hỏng cụm miêu tả học sinh mang cặp sách."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "LBY",
+      "vi": [
+        {
+          "from": "Tọa lạc ngay bên bờ biển Địa Trung Hải trong xanh, Leptis Magna là một trong những thành phố La Mã cổ đại lộng lẫy và nguyên vẹn nhất còn sót lại trên Trái Đất. Nơi đây là quê hương của hoàng đế La Mã Septimius Severus, sở hữu nhà hát đá bán nguyệt khổng lồ, quảng trường đá cẩm thạch hoa cương và các phòng tắm nhiệt điện nguy nga. Từng bức tường thành và cột đá chạm khắc như kể lại những câu chuyện hào hùng của hai ngàn năm trước.",
+          "to": "Tọa lạc ngay bên bờ biển Địa Trung Hải trong xanh, Leptis Magna là một trong những thành phố La Mã cổ đại lộng lẫy và nguyên vẹn nhất còn sót lại trên Trái Đất. Nơi đây là quê hương của hoàng đế La Mã Septimius Severus, sở hữu nhà hát đá bán nguyệt khổng lồ, quảng trường đá cẩm thạch hoa cương và các phòng tắm nước nóng nguy nga. Từng bức tường thành và cột đá chạm khắc như kể lại những câu chuyện hào hùng của hai ngàn năm trước.",
+          "reason": "Dịch hỏng cụm thermal bath thành nhiệt điện."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "MWI",
+      "vi": [],
+      "en": [
+        {
+          "from": "Muli bwanji! (Bạn khỏe không trong tiếng Chichewa)",
+          "to": "Muli bwanji! (How are you in Chichewa)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "MRT",
+      "vi": [
+        {
+          "from": "Bạn có biết một bí mật thú vị về phi hành gia không? Khi bay trên quỹ đạo quanh Trái Đất ở độ cao 400 km, hầu hết các kỳ quan trên mặt đất đều quá nhỏ để nhìn thấy bằng mắt thường. Thế nhưng, 'Mắt của Sahara' ở Mauritania với đường kính khổng lồ 40 km lại nổi bật rõ mồn một như một con mắt màu xanh lam khổng lồ của Trái Đất, trở thành chiếc đồng hồ định vị thân quen nhất của các nhà du hành vũ trụ!",
+          "to": "Bạn có biết một bí mật thú vị về phi hành gia không? Khi bay trên quỹ đạo quanh Trái Đất ở độ cao 400 km, hầu hết các kỳ quan trên mặt đất đều quá nhỏ để nhìn thấy bằng mắt thường. Thế nhưng, 'Mắt của Sahara' ở Mauritania với đường kính khổng lồ 40 km lại nổi bật rõ mồn một như một con mắt màu xanh lam khổng lồ của Trái Đất, trở thành mốc định vị thân quen nhất của các nhà du hành vũ trụ!",
+          "reason": "Dùng nhầm từ đồng hồ cho mốc địa hình định vị; đối chiếu các trường cùng chủ đề."
+        }
+      ],
+      "en": [
+        {
+          "from": "As-salamu alaykum! (Bình an đến với bạn trong tiếng Ả Rập)",
+          "to": "As-salamu alaykum! (Peace be upon you in Arabic)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "MNG",
+      "vi": [
+        {
+          "from": "Bức tranh khắc họa nét độc đáo về dân số của Mông Cổ - đất nước có mật độ dân cư thưa thớt nhất thế giới, trung bình chỉ hơn 2 người trên một cây số vuông. Giữa màn đêm êm đềm, dải Ngân Hà sáng rực như một dòng sông kim cương vắt ngang bầu trời thăm thẳm. Bên cạnh lều Ger trắng, gia đình du mục quây quần bên bếp lửa bập bùng, tiếng đàn Đáy Mã Đầu morin khuur ngân lên khúc ca trầm hùng. Sự tĩnh lặng của đất trời mang lại cảm giác bình yên sâu thẳm trong tâm hồn.",
+          "to": "Bức tranh khắc họa nét độc đáo về dân số của Mông Cổ - đất nước có mật độ dân cư thưa thớt nhất thế giới, trung bình chỉ hơn 2 người trên một cây số vuông. Giữa màn đêm êm đềm, dải Ngân Hà sáng rực như một dòng sông kim cương vắt ngang bầu trời thăm thẳm. Bên cạnh lều Ger trắng, gia đình du mục quây quần bên bếp lửa bập bùng, tiếng đàn Mã Đầu morin khuur ngân lên khúc ca trầm hùng. Sự tĩnh lặng của đất trời mang lại cảm giác bình yên sâu thẳm trong tâm hồn.",
+          "reason": "Ghép thừa tên nhạc cụ đàn đáy vào đàn mã đầu; các trường khác cùng nước ghi đàn đầu ngựa."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "NAM",
+      "vi": [
+        {
+          "from": "Kapana nướng lửa hoa ăn ngay tại chợ chấm muối ớt thơm lừng là món khoái khẩu số một của người Namibia!",
+          "to": "Kapana nướng than hoa ăn ngay tại chợ chấm muối ớt thơm lừng là món khoái khẩu số một của người Namibia!",
+          "reason": "Ghép sai từ trong cụm nướng than hoa; cùng thẻ có bếp than hoa."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "NIC",
+      "vi": [
+        {
+          "from": "Bức tranh kinh tế nông nghiệp trù phú của Nicaragua với những nông trang cà phê trên vùng cao nguyên Matagalpa mát mẻ. Những cây cà phê trĩu chịt những chùm hạt chín đỏ mọng như quả anh đào được trồng dưới tán rừng râm mát tự nhiên. Cạnh đó, những quả ca cao to bự màu vàng cam đang được thu hoạch để làm ra những thanh sô-cô-la thơm lừng xuất khẩu đi khắp các châu lục.",
+          "to": "Bức tranh kinh tế nông nghiệp trù phú của Nicaragua với những nông trang cà phê trên vùng cao nguyên Matagalpa mát mẻ. Những cây cà phê trĩu trịt những chùm hạt chín đỏ mọng như quả anh đào được trồng dưới tán rừng râm mát tự nhiên. Cạnh đó, những quả ca cao to bự màu vàng cam đang được thu hoạch để làm ra những thanh sô-cô-la thơm lừng xuất khẩu đi khắp các châu lục.",
+          "reason": "Sai chính tả từ trĩu trịt."
+        },
+        {
+          "from": "Bức tranh ngôn ngữ ngập tràn năng lượng của tiếng Tây Ban Nha - ngôn ngữ chính thức của Nicaragua. Trên con đường lát đá cuội của thành phố cổ Granada, các bạn nhỏ địa phương mặc trang phục áo thêu hoa văn sặc sỡ đang cùng vẫy tay và đồng thanh hô to '¡Hola!'. Những chữ cái bóng bẩy nhiều màu nhảy múa theo tiếng đàn ghita gỗ rộn rã dưới bóng cây bóng mát.",
+          "to": "Bức tranh ngôn ngữ ngập tràn năng lượng của tiếng Tây Ban Nha - ngôn ngữ chính thức của Nicaragua. Trên con đường lát đá cuội của thành phố cổ Granada, các bạn nhỏ địa phương mặc trang phục áo thêu hoa văn sặc sỡ đang cùng vẫy tay và đồng thanh hô to '¡Hola!'. Những chữ cái bóng bẩy nhiều màu nhảy múa theo tiếng đàn ghita gỗ rộn rã dưới bóng cây.",
+          "reason": "Lặp cụm bóng mát khi ghép câu."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "MKD",
+      "vi": [],
+      "en": [
+        {
+          "from": "Zdravo! / Përshëndetje! (Xin chào!)",
+          "to": "Zdravo! / Përshëndetje! (Hello!)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "PLW",
+      "vi": [],
+      "en": [
+        {
+          "from": "Alii! (Xin chào bằng tiếng Palau)",
+          "to": "Alii! (Hello in Palauan)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "PHL",
+      "vi": [],
+      "en": [
+        {
+          "from": "Kamusta! (Xin chào bạn bằng tiếng Filipino)",
+          "to": "Kamusta! (Hello, friend, in Filipino)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "COG",
+      "vi": [],
+      "en": [
+        {
+          "from": "Mbote! (Tiếng Lingala - Xin chào / Hello!)",
+          "to": "Mbote! (Lingala - Hello!)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "KNA",
+      "vi": [
+        {
+          "from": "Bà cụ hiền hậu ngồi dưới bóng cây me cổ thụ kể chuyện thỏ tinh khôn Anansi cho các bạn nhỏ đang quây quần chăm chú lắng nghe.",
+          "to": "Bà cụ hiền hậu ngồi dưới bóng cây me cổ thụ kể chuyện chú nhện tinh khôn Anansi cho các bạn nhỏ đang quây quần chăm chú lắng nghe.",
+          "reason": "Nhầm từ chỉ con vật; mô tả chi tiết cùng thẻ xác định chú nhện Anansi."
+        }
+      ],
+      "en": [
+        {
+          "from": "Good morning! / How you doin'? (Xin chào!)",
+          "to": "Good morning! / How you doin'? (Hello!)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        }
+      ]
+    },
+    {
+      "id": "SMR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "KAS",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "SLB",
+      "vi": [
+        {
+          "from": "Hoa lan phong lan nhiệt đới",
+          "to": "Hoa phong lan nhiệt đới",
+          "reason": "Lặp từ hoa lan/phong lan trong tên thực vật."
+        },
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Quần đảo Solomon: từ thủ đô Honiara, danh thắng Đầm phá Marovo (Đầm nước mặn đôi lớn nhất thế giới), loài Đại bàng biển Sanford, đóa Hoa lan phong lan nhiệt đới đến món Cá nướng bọc lá chuối ăn kèm củ khoai Poi. Chào mừng các nhà thám hiểm nhí đến với Quần đảo Solomon - viên ngọc xanh biếc giữa lòng Thái Bình Dương bao la! Hãy tưởng tượng em đang ngồi trên chiếc thuyền độc mộc lướt êm qua đầm phá Marovo trong vắt, nơi có thể nhìn thấy những rạn san hô lộng lẫy như thủy cung và các chú rùa biển bơi lội tung tăng dưới bóng dừa. Nơi đây, người dân lưu giữ truyền thống kết những chuỗi vỏ sò lấp lánh làm báu vật quý giá, và các bạn nhỏ luôn tươi cười ca hát chào đón bạn bè bốn phương!",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Quần đảo Solomon: từ thủ đô Honiara, danh thắng Đầm phá Marovo (Đầm nước mặn đôi lớn nhất thế giới), loài Đại bàng biển Sanford, đóa Hoa phong lan nhiệt đới đến món Cá nướng bọc lá chuối ăn kèm củ khoai Poi. Chào mừng các nhà thám hiểm nhí đến với Quần đảo Solomon - viên ngọc xanh biếc giữa lòng Thái Bình Dương bao la! Hãy tưởng tượng em đang ngồi trên chiếc thuyền độc mộc lướt êm qua đầm phá Marovo trong vắt, nơi có thể nhìn thấy những rạn san hô lộng lẫy như thủy cung và các chú rùa biển bơi lội tung tăng dưới bóng dừa. Nơi đây, người dân lưu giữ truyền thống kết những chuỗi vỏ sò lấp lánh làm báu vật quý giá, và các bạn nhỏ luôn tươi cười ca hát chào đón bạn bè bốn phương!",
+          "reason": "Lặp từ hoa lan/phong lan trong tên thực vật."
+        }
+      ],
+      "en": [
+        {
+          "from": "Halo olketa! (Xin chào tất cả các bạn!)",
+          "to": "Halo olketa! (Hello everyone!)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        },
+        {
+          "from": "The painting unfolds a dazzling turquoise Pacific Ocean glittering beneath the gentle morning sun. A brave Sanford's sea eagle glides playfully on tropical sea breezes with outstretched chestnut feathers. Down below, vibrant coral reefs shimmer beneath crystal-clear water fringed by powder-white sandy beaches. Soft -style 3D textures and big expressive eyes make this coastal protector look joyful and charming.",
+          "to": "The painting unfolds a dazzling turquoise Pacific Ocean glittering beneath the gentle morning sun. A brave Sanford's sea eagle glides playfully on tropical sea breezes with outstretched chestnut feathers. Down below, vibrant coral reefs shimmer beneath crystal-clear water fringed by powder-white sandy beaches. Soft 3D textures and big expressive eyes make this coastal protector look joyful and charming.",
+          "reason": "Mảnh nhãn phong cách còn sót -style làm hỏng lời đọc."
+        }
+      ]
+    },
+    {
+      "id": "SDS",
+      "vi": [
+        {
+          "from": "Bên bờ dòng sông Nin Trắng cuồn cuộn phù sa, chú đại bàng cá châu Phi khoác lên mình chiếc áo lông trắng muốt ở đầu và ngực, tương phản với đôi cánh màu hạt dẻ óng ả. Đôi mắt vàng tinh anh dõi theo từng gợn sóng lăn tăn, sẵn sàng cho những cú bổ nhào chớp nhoáng bắt cá đầy điêu luyện. Tiếng hót trong trẻo của chú ngân vang khắp đầm lầy mênh mông như bản anh ca của thiên nhiên hoang dã. Bức tranh mang phong cách hoạt hình 3D tràn ngập sức mạnh và vẻ đẹp kiêu hùng.",
+          "to": "Bên bờ dòng sông Nin Trắng cuồn cuộn phù sa, chú đại bàng cá châu Phi khoác lên mình chiếc áo lông trắng muốt ở đầu và ngực, tương phản với đôi cánh màu hạt dẻ óng ả. Đôi mắt vàng tinh anh dõi theo từng gợn sóng lăn tăn, sẵn sàng cho những cú bổ nhào chớp nhoáng bắt cá đầy điêu luyện. Tiếng hót trong trẻo của chú ngân vang khắp đầm lầy mênh mông như bản hùng ca của thiên nhiên hoang dã. Bức tranh mang phong cách hoạt hình 3D tràn ngập sức mạnh và vẻ đẹp kiêu hùng.",
+          "reason": "Cụm từ hùng ca bị viết hỏng thành anh ca."
+        },
+        {
+          "from": "Bạn nhỏ đứng trên cây cầu Juba bắt qua sông Nin, hào hứng vẫy cờ Nam Phi đón đoàn xe đạp rộn rã qua cầu.",
+          "to": "Bạn nhỏ đứng trên cây cầu Juba bắc qua sông Nin, hào hứng vẫy cờ Nam Sudan đón đoàn xe đạp rộn rã qua cầu.",
+          "reason": "Sai chính tả động từ bắc cầu. Tên quốc gia bị ghi nhầm trong hành động ở Juba; bản Anh cùng trường ghi South Sudanese flag."
+        },
+        {
+          "from": "Cháo ngô kê Asida ăn kèm xúp rau đay Kisra",
+          "to": "Cháo ngô kê Asida ăn kèm xúp rau đay Molokhia",
+          "reason": "Gắn nhầm tên bánh Kisra vào xúp rau đay; bản Anh ghi Molokhia và mô tả chi tiết xác định Kisra là bánh."
+        }
+      ],
+      "en": [
+        {
+          "from": "Kudual! / Hello! (Xin chào bạn!)",
+          "to": "Kudual! / Hello! (Hello, friend!)",
+          "reason": "Chú giải tiếng Việt lọt vào bản Anh; giữ nguyên lời chào bản địa."
+        },
+        {
+          "from": "The Sudd unfolds like an endless emerald tapestry nourished by the mighty life-giving currents of the White Nile. Floating vegetation mats drifted with pink water lilies meander slowly along winding sunlit river channels. Across brilliant azure skies, vast flocks of pink flamingos and white pelicans paint majestic soaring patterns. A young boy in a traditional dugout canoe smiles up at the sky, immersed in an untouched aquatic wonderland.",
+          "to": "The Sudd unfolds like an endless emerald tapestry nourished by the mighty life-giving currents of the White Nile. Floating vegetation mats dotted with pink water lilies meander slowly along winding sunlit river channels. Across brilliant azure skies, vast flocks of pink flamingos and white pelicans paint majestic soaring patterns. A young boy in a traditional dugout canoe smiles up at the sky, immersed in an untouched aquatic wonderland.",
+          "reason": "Nhầm từ drifted với dotted khiến cụm mô tả bị hỏng."
+        }
+      ]
+    },
+    {
+      "id": "CHE",
+      "vi": [],
+      "en": [
+        {
+          "from": "A vibrant 3D -style cartoon scene transports young learners to the glistening alpine peaks of Switzerland. In the center stands an adorable St. Bernard rescue dog with plush golden-white fur, a wet button nose, and warm, gentle eyes. Around his neck hangs a miniature wooden rescue barrel painted with the bright red Swiss cross. In the background, snow-draped pine trees stand tall beneath turquoise skies, while smoke drifts softly from a cozy wooden chalet.",
+          "to": "A vibrant 3D cartoon scene transports young learners to the glistening alpine peaks of Switzerland. In the center stands an adorable St. Bernard rescue dog with plush golden-white fur, a wet button nose, and warm, gentle eyes. Around his neck hangs a miniature wooden rescue barrel painted with the bright red Swiss cross. In the background, snow-draped pine trees stand tall beneath turquoise skies, while smoke drifts softly from a cozy wooden chalet.",
+          "reason": "Mảnh nhãn phong cách còn sót -style làm hỏng lời đọc."
+        }
+      ]
+    },
+    {
+      "id": "BHS",
+      "vi": [
+        {
+          "from": "Bức tranh ngập tràn niềm vui với điệu ngữ điệu ấm áp của tiếng Anh và tiếng bồi Creole Bahamas. Dưới bóng mát rặng dừa xanh đung đưa, chú vẹt bản địa thông minh với bộ lông xanh biếc đội chiếc mũ cói tí hon đang líu lo trò chuyện cùng các bạn nhỏ bên chiếc trống thép. Những từ ngữ địa phương ngộ nghĩnh như 'What's happening' và 'Dats good' vang lên hòa cùng tiếng cười sảng khoái, thể hiện tính cách phóng khoáng, vô tư và yêu đời của người dân vùng biển Caribe.",
+          "to": "Bức tranh ngập tràn niềm vui với ngữ điệu ấm áp của tiếng Anh và tiếng bồi Creole Bahamas. Dưới bóng mát rặng dừa xanh đung đưa, chú vẹt bản địa thông minh với bộ lông xanh biếc đội chiếc mũ cói tí hon đang líu lo trò chuyện cùng các bạn nhỏ bên chiếc trống thép. Những từ ngữ địa phương ngộ nghĩnh như 'What's happening' và 'Dats good' vang lên hòa cùng tiếng cười sảng khoái, thể hiện tính cách phóng khoáng, vô tư và yêu đời của người dân vùng biển Caribe.",
+          "reason": "Lặp từ điệu trong cụm ngữ điệu."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "TUR",
+      "vi": [
+        {
+          "from": "Bức tranh hoạt hình mở ra khung cảnh hồ nước hồ Van trong vắt như gương soi bóng rặng núi xanh biếc. Chú mèo Van Thổ Nhĩ Kỳ với bộ lông trắng tinh mịn màng như bông tuyết đang thỏa thích bơi lội với đôi chân khua nước nhịp nhàng. Điểm nhấn mê hoặc nhất là đôi mắt to tròn long lanh: một bên xanh biếc như ngọc bích Địa Trung Hải, một bên lấp lánh sắc hổ phách vàng ấm áp, toát lên vẻ thông minh và lém lỉnh.",
+          "to": "Bức tranh hoạt hình mở ra khung cảnh hồ Van trong vắt như gương soi bóng rặng núi xanh biếc. Chú mèo Van Thổ Nhĩ Kỳ với bộ lông trắng tinh mịn màng như bông tuyết đang thỏa thích bơi lội với đôi chân khua nước nhịp nhàng. Điểm nhấn mê hoặc nhất là đôi mắt to tròn long lanh: một bên xanh biếc như ngọc bích Địa Trung Hải, một bên lấp lánh sắc hổ phách vàng ấm áp, toát lên vẻ thông minh và lém lỉnh.",
+          "reason": "Lặp từ hồ khi ghép lời kể."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "UKR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "VUT",
+      "vi": [
+        {
+          "from": "Kinh tế dựa vào nông nghiệp đảo nhiệt đới (dừa khô cùi, cacao, cây kava quý), đánh bắt thủy hải sản và ngành du lịch sinh thái biển đảo nguyên sơ.",
+          "to": "Kinh tế dựa vào nông nghiệp đảo nhiệt đới (cùi dừa khô, cacao, cây kava quý), đánh bắt thủy hải sản và ngành du lịch sinh thái biển đảo nguyên sơ.",
+          "reason": "Đảo nhầm thứ tự từ của cùi dừa khô; bản Anh ghi copra."
+        },
+        {
+          "from": "Tiền tệ: Vatu Vanuatu (VUV) • Kinh tế dựa vào nông nghiệp đảo nhiệt đới (dừa khô cùi, cacao, cây kava quý), đánh bắt thủy hải sản và ngành du lịch sinh thái biển đảo nguyên sơ.",
+          "to": "Tiền tệ: Vatu Vanuatu (VUV) • Kinh tế dựa vào nông nghiệp đảo nhiệt đới (cùi dừa khô, cacao, cây kava quý), đánh bắt thủy hải sản và ngành du lịch sinh thái biển đảo nguyên sơ.",
+          "reason": "Đảo nhầm thứ tự từ của cùi dừa khô; bản Anh ghi copra."
+        },
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Vanuatu: từ thủ đô Port Vila, danh thắng Núi lửa Yasur rực lửa trên đảo Tanna, loài Lợn rừng có răng nanh xoắn ốc (biểu tượng quyền uy và thịnh vượng), đóa Lá vạn tuế Namele và Cây Kava đến món Bánh củ nướng Laplap bọc lá chuối. Chào mừng các nhà thám hiểm nhí đến với Vanuatu – chuỗi hơn 80 hòn đảo ngọc nhiệt đới lung linh giữa làn nước xanh thẳm của Nam Thái Bình Dương! Tại đảo Tanna, bạn có thể leo lên miệng núi lửa Yasur để tận mắt ngắm nhìn màn pháo hoa nham thạch đỏ rực phun trào suốt ngày đêm hệt như một buổi lễ hội ánh sáng của mẹ thiên nhiên. Dưới làn nước trong vắt ở đảo Hideaway, các bạn nhỏ có thể đeo kính lặn bơi xuống gửi bưu thiếp tại bưu điện dưới đáy biển duy nhất trên Trái Đất. Người dân Vanuatu luôn nở nụ cười rạng rỡ và đất nước này từng nhiều lần được bình chọn là một trong những nơi hạnh phúc nhất hành tinh!",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Vanuatu: từ thủ đô Port Vila, danh thắng Núi lửa Yasur rực lửa trên đảo Tanna, loài Lợn rừng có răng nanh xoắn ốc (biểu tượng quyền uy và thịnh vượng), Lá vạn tuế Namele và Cây Kava đến món Bánh củ nướng Laplap bọc lá chuối. Chào mừng các nhà thám hiểm nhí đến với Vanuatu – chuỗi hơn 80 hòn đảo ngọc nhiệt đới lung linh giữa làn nước xanh thẳm của Nam Thái Bình Dương! Tại đảo Tanna, bạn có thể leo lên miệng núi lửa Yasur để tận mắt ngắm nhìn màn pháo hoa nham thạch đỏ rực phun trào suốt ngày đêm hệt như một buổi lễ hội ánh sáng của mẹ thiên nhiên. Dưới làn nước trong vắt ở đảo Hideaway, các bạn nhỏ có thể đeo kính lặn bơi xuống gửi bưu thiếp tại bưu điện dưới đáy biển duy nhất trên Trái Đất. Người dân Vanuatu luôn nở nụ cười rạng rỡ và đất nước này từng nhiều lần được bình chọn là một trong những nơi hạnh phúc nhất hành tinh!",
+          "reason": "Mẫu ghép hoa bị gắn nhầm trước lá."
+        }
+      ],
+      "en": [
+        {
+          "from": "Halo! (Ha-lô! trong tiếng Bislama)",
+          "to": "Halo! (Hello in Bislama)",
+          "reason": "Chú giải và phiên âm tiếng Việt lọt vào lời đọc tiếng Anh."
+        }
+      ]
+    },
+    {
+      "id": "YEM",
+      "vi": [
+        {
+          "from": "Đa số người dân Yemen thuộc các bộ tộc Ả Rập lâu đời với hệ thống gia tộc gắn kết keo sơn. Điệu múa bộ tộc Baraa là di sản văn hóa phi vật thể của UNESCO, nơi các vũ công cầm chiếc dao găm Jambiya cong cong múa theo nhịp trống trống giục giã, tượng trưng cho sự dũng cảm và tinh thần đoàn kết. Những quy ước danh dự bộ tộc giúp bảo vệ kẻ yếu và giữ gìn trật tự làng xã.",
+          "to": "Đa số người dân Yemen thuộc các bộ tộc Ả Rập lâu đời với hệ thống gia tộc gắn kết keo sơn. Điệu múa bộ tộc Baraa là di sản văn hóa phi vật thể của UNESCO, nơi các vũ công cầm chiếc dao găm Jambiya cong cong múa theo nhịp trống giục giã, tượng trưng cho sự dũng cảm và tinh thần đoàn kết. Những quy ước danh dự bộ tộc giúp bảo vệ kẻ yếu và giữ gìn trật tự làng xã.",
+          "reason": "Lặp từ trống."
+        }
+      ],
+      "en": [
+        {
+          "from": "Marhaban! (Mác-ha-ban! / Chào bạn!)",
+          "to": "Marhaban! (Hello!)",
+          "reason": "Chú giải và phiên âm tiếng Việt lọt vào lời đọc tiếng Anh; giữ nguyên Marhaban."
+        }
+      ]
+    }
+  ]
+}

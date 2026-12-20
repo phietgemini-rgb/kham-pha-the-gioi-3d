@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230e74bc' stroke='%23ffd166' stroke-width='3'/%3E%3Cpath d='M18 22c6-6 18-8 24-2 3 3 2 9-3 11-5 2-4 7-1 10 3 3 1 9-5 10-7 1-13-5-16-12-3-6-3-13 1-17z' fill='%2306d6a0'/%3E%3Ccircle cx='44' cy='40' r='5' fill='%23ffd166'/%3E%3C/svg%3E" />
+  <title>Khám Phá Trái Đất 3D - Bản Đồ Thế Giới & Động Vật Cho Học Sinh Tiểu Học</title>
+  <meta name="description" content="Ứng dụng mô phỏng Quả Địa Cầu 3D tương tác song ngữ Anh - Việt với giọng kể chuyện AI truyền cảm, động vật biểu tượng, tranh minh họa hoạt hình và chế độ Ngày & Đêm thực tế dành cho học sinh tiểu học." />
+
+  <!-- Google Fonts hỗ trợ đầy đủ Tiếng Việt & tròn trịa thân thiện cho trẻ em -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet chính & Bài học Địa lý -->
+  <link rel="stylesheet" href="css/styles.css?v=20261220_v3" />
+  <link rel="stylesheet" href="css/geography-lessons.css?v=20261220_v2" />
+
+  <!-- Thư viện 3D Three.js & Globe.gl nạp trực tiếp từ bản nội bộ siêu tốc (kèm fallback CDN) -->
+  <script src="js/vendor/three.min.js?v=20261220_v1" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js'"></script>
+  <script src="js/vendor/globe.gl.min.js?v=20261220_v1" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/globe.gl@2.32.1/dist/globe.gl.min.js'"></script>
+</head>
+<body class="lang-vi">
+  <!-- Nền sao vũ trụ lấp lánh & hiệu ứng pháo hoa -->
+  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Màn hình chờ khởi tạo Vũ trụ 3D -->
+  <div id="loading-overlay" class="loading-overlay">
+    <div class="loader-card">
+      <div class="loader-planet-wrap">
+        <div class="loader-planet">🌍</div>
+        <div class="loader-orbit">🚀</div>
+      </div>
+      <h2 id="loader-title" class="loader-title">Đang khởi tạo Quả Địa Cầu 3D...</h2>
+      <p id="loader-subtitle" class="loader-subtitle">Chuẩn bị 242 quốc gia, ranh giới châu lục, tranh minh họa hoạt hình &amp; giọng thuyết minh AI truyền cảm!</p>
+      <div class="loader-progress-bar">
+        <div id="loader-progress-fill" class="loader-progress-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER NAVIGATION ================= -->
+  <header class="app-header">
+    <!-- Thương hiệu & Tên ứng dụng -->
+    <div class="brand-box" id="btn-brand-reset" title="Bấm để về góc nhìn toàn cầu" data-i18n-title="titleBrandReset">
+      <div class="brand-globe-icon">
+        <span class="globe-emoji">🌍</span>
+        <span class="sparkle-badge">✨</span>
+      </div>
+      <div class="brand-text">
+        <h1 data-i18n="appTitle">Khám Phá Trái Đất 3D</h1>
+        <p data-i18n="appSubtitle">Bản đồ Thế giới &amp; Tranh Minh Họa Hoạt Hình cho Học sinh Tiểu học</p>
+      </div>
+    </div>
+
+    <!-- Bộ chuyển đổi 4 chế độ hiển thị Quả Địa Cầu -->
+    <div class="globe-mode-switcher" role="group" aria-label="Chế độ Quả Địa Cầu" data-i18n-aria-label="ariaGlobeModes">
+      <button type="button" class="mode-btn active" data-mode="kids" id="mode-btn-kids" title="Bản đồ các nước phẳng mượt với mặt biển, nổi khối 3D khi rê chuột vào" data-i18n-title="titleModeKids">
+        <span class="mode-icon">🎨</span>
+        <span class="mode-label" data-i18n="modeKids">Bản đồ Rực rỡ</span>
+      </button>
+      <button type="button" class="mode-btn" data-mode="realtime" id="mode-btn-realtime" title="Quả Địa Cầu tự xoay theo thực tế kèm ánh sáng Ngày & Đêm ở 2 bán cầu" data-i18n-title="titleModeRealtime">
+        <span class="mode-icon">🌓</span>
+        <span class="mode-label" data-i18n="modeRealtime">Xoay theo thực tế</span>
+      </button>
+      <button type="button" class="mode-btn" data-mode="satellite" id="mode-btn-satellite" title="Bề mặt Trái Đất vệ tinh thực tế" data-i18n-title="titleModeSatellite">
+        <span class="mode-icon">🌍</span>
+        <span class="mode-label" data-i18n="modeSatellite">Vệ tinh Thực tế</span>
+      </button>
+      <button type="button" class="mode-btn" data-mode="symbols" id="mode-btn-symbols" title="Hiển thị nhãn Động vật biểu tượng và Quốc kỳ trên mặt cầu" data-i18n-title="titleModeSymbols">
+        <span class="mode-icon">🐾</span>
+        <span class="mode-label" data-i18n="modeSymbols">Động vật &amp; Cờ</span>
+      </button>
+    </div>
+
+    <!-- Nhóm nút chức năng bên phải Header -->
+    <div class="header-actions">
+      <!-- Nút Mở Đố Vui Thám Hiểm Nhí -->
+      <button type="button" id="btn-open-quiz" class="action-pill quiz-pill">
+        <span class="pill-icon">🎯</span>
+        <span class="pill-text" data-i18n="quizBtn">Đố Vui Thám Hiểm</span>
+        <span id="header-quiz-score" class="score-badge">🏆 0</span>
+      </button>
+
+      <!-- Nút Khám phá ngẫu nhiên -->
+      <button type="button" id="btn-random-country" class="action-pill random-pill" title="Bay tới một quốc gia bất kỳ!" data-i18n-title="titleRandomCountry">
+        <span class="pill-icon">🎲</span>
+        <span class="pill-text" data-i18n="randomBtn">Ngẫu nhiên</span>
+      </button>
+
+      <!-- Nút Chuyển Đổi Song Ngữ Anh / Việt Tức Thời -->
+      <button type="button" id="btn-lang-toggle" class="lang-toggle-btn" title="Đổi ngôn ngữ Tiếng Việt ⇄ English (Phím tắt: L)" data-i18n-title="titleLangToggle">
+        <span class="lang-option lang-vi-pill active" id="lang-pill-vi">
+          <img src="https://flagcdn.com/w40/vn.png" alt="VN" class="mini-flag" />
+          <span>Tiếng Việt</span>
+        </span>
+        <span class="lang-swap-icon">⇄</span>
+        <span class="lang-option lang-en-pill" id="lang-pill-en">
+          <img src="https://flagcdn.com/w40/gb.png" alt="EN" class="mini-flag" />
+          <span>English</span>
+        </span>
+        <kbd class="shortcut-key">L</kbd>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= THANH TÌM KIẾM, CHÂU LỤC & BẢNG CHỮ CÁI A-Z ================= -->
+  <section class="discovery-bar" aria-label="Bộ lọc quốc gia">
+    <div class="discovery-top-row">
+      <!-- Ô tìm kiếm thông minh -->
+      <div class="search-box-wrap">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="country-search-input"
+          class="country-search-input"
+          placeholder="Tìm tên nước, thủ đô, động vật (VD: Việt Nam, Kangaroo, Tokyo)..."
+          autocomplete="off"
+        />
+        <button type="button" id="btn-clear-search" class="clear-search-btn hidden" title="Xóa tìm kiếm" data-i18n-title="titleClearSearch">✕</button>
+        <!-- Dropdown gợi ý tìm kiếm nhanh -->
+        <div id="search-results-dropdown" class="search-results-dropdown hidden"></div>
+      </div>
+
+      <!-- Bộ lọc Châu lục kèm nút bật/tắt đường ranh giới nét đứt -->
+      <div class="continent-filters" id="continent-filters">
+        <button type="button" class="continent-chip active" data-continent="ALL">
+          <span>🌐</span> <span data-i18n="contAll">Tất cả (242)</span>
+        </button>
+        <button type="button" class="continent-chip" data-continent="Asia">
+          <span>🏮</span> <span data-i18n="contAsia">Châu Á</span>
+        </button>
+        <button type="button" class="continent-chip" data-continent="Europe">
+          <span>🏰</span> <span data-i18n="contEurope">Châu Âu</span>
+        </button>
+        <button type="button" class="continent-chip" data-continent="Africa">
+          <span>🦁</span> <span data-i18n="contAfrica">Châu Phi</span>
+        </button>
+        <button type="button" class="continent-chip" data-continent="North America">
+          <span>🦅</span> <span data-i18n="contNA">Bắc Mỹ</span>
+        </button>
+        <button type="button" class="continent-chip" data-continent="South America">
+          <span>🦜</span> <span data-i18n="contSA">Nam Mỹ</span>
+        </button>
+        <button type="button" class="continent-chip" data-continent="Oceania">
+          <span>🦘</span> <span data-i18n="contOceania">Châu Đại Dương</span>
+        </button>
+        <button type="button" class="continent-chip" data-continent="Antarctica">
+          <span>🐧</span> <span data-i18n="contAntarctica">Nam Cực</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Thanh bảng chữ cái A - Z & Chú giải Ranh giới Châu lục nét đứt -->
+    <div class="alphabet-bar-wrap">
+      <div class="alphabet-label">
+        <span>🔤</span>
+        <span data-i18n="alphabetLabel">A-Z:</span>
+      </div>
+      <div class="alphabet-buttons" id="alphabet-buttons">
+        <!-- JS sẽ render nút ALL và A -> Z -->
+      </div>
+      <button type="button" id="btn-toggle-continent-borders" class="continent-border-legend active" title="Bật/Tắt đường ranh giới nét đứt phân biệt 7 Châu lục" data-i18n-title="titleToggleBorders">
+        <span class="dashed-line-sample"></span>
+        <span data-i18n="continentBordersLegend">Ranh giới Châu lục</span>
+      </button>
+      <button type="button" id="btn-toggle-country-strip" class="strip-toggle-btn" title="Ẩn/Hiện danh sách quốc gia" data-i18n-title="titleToggleStrip">
+        <span id="strip-count-badge">242</span>
+        <span data-i18n="countriesCountLabel">quốc gia</span>
+        <span class="chevron-icon" id="strip-chevron">▼</span>
+      </button>
+    </div>
+
+    <!-- Khay danh sách quốc gia thu gọn / mở rộng khi lọc A-Z hoặc Châu lục -->
+    <div id="country-drawer-strip" class="country-drawer-strip hidden">
+      <div class="drawer-strip-header">
+        <span id="drawer-filter-title" class="drawer-filter-title" data-i18n="drawerDefaultTitle">Danh sách các quốc gia</span>
+        <button type="button" id="btn-close-strip" class="drawer-close-btn" data-i18n="closeStripBtn">✕ Đóng</button>
+      </div>
+      <div id="country-cards-scroll" class="country-cards-scroll">
+        <!-- JS render thẻ quốc gia có Cờ + Động vật + Tên song ngữ -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KHÔNG GIAN QUẢ ĐỊA CẦU 3D CHÍNH ================= -->
+  <main class="main-stage">
+    <div id="globe-viewport" class="globe-viewport"></div>
+
+    <!-- BẢNG TRẠNG THÁI NGÀY & ĐÊM 2 BÁN CẦU (Khi bật chế độ Xoay theo thực tế) -->
+    <div id="day-night-hud" class="day-night-hud hidden" aria-label="Trạng thái Ngày và Đêm ở 2 bán cầu">
+      <div class="dn-hud-header">
+        <div class="dn-hud-title-group">
+          <span class="dn-live-dot"></span>
+          <strong id="dn-hud-title" data-i18n="dnHudTitle">🌓 Chế Độ Xoay Theo Thực Tế (Ngày &amp; Đêm 2 Bán Cầu)</strong>
+        </div>
+        <div class="dn-hud-actions">
+          <button type="button" id="btn-dn-speed-toggle" class="dn-speed-btn" title="Chuyển giữa Giờ Mặt Trời Thực Tế và Tua Nhanh 24 Giờ" data-i18n-title="titleDnSpeed">
+            ⚡ <span id="dn-speed-label" data-i18n="dnFastBtn">Tua nhanh 24h</span>
+          </button>
+          <button type="button" id="btn-dn-speak" class="dn-speed-btn" title="Nghe Bé Sao giải thích hiện tượng Ngày và Đêm trên Trái Đất" data-i18n-title="titleDnSpeak">
+            🔊 <span data-i18n="dnExplainBtn">Giải thích</span>
+          </button>
+        </div>
+      </div>
+      <div class="dn-hemispheres-grid">
+        <div class="dn-hemi-card day-hemi">
+          <span class="dn-hemi-emoji">☀️</span>
+          <div class="dn-hemi-info">
+            <span class="dn-hemi-title" data-i18n="dnDayHemiTitle">Bán cầu Ban ngày (Hướng về Mặt Trời)</span>
+            <strong id="dn-day-continents" class="dn-hemi-continents">Châu Á, Châu Đại Dương, Châu Âu</strong>
+          </div>
+        </div>
+        <div class="dn-hemi-card night-hemi">
+          <span class="dn-hemi-emoji">🌙</span>
+          <div class="dn-hemi-info">
+            <span class="dn-hemi-title" data-i18n="dnNightHemiTitle">Bán cầu Ban đêm (Khuất bóng Mặt Trời)</span>
+            <strong id="dn-night-continents" class="dn-hemi-continents">Bắc Mỹ, Nam Mỹ</strong>
+          </div>
+        </div>
+      </div>
+      <div class="dn-solar-footer">
+        <span id="dn-solar-clock">🕒 Giờ Mặt Trời Việt Nam (GMT+7): 12:00 • Trái Đất tự quay từ Tây sang Đông</span>
+      </div>
+    </div>
+
+    <!-- Tooltip nổi khi di chuột lên các quốc gia trên Quả Địa Cầu -->
+    <div id="globe-tooltip" class="globe-tooltip hidden" role="tooltip"></div>
+
+    <!-- Nút điều khiển Camera Quả Địa Cầu ở góc trái dưới -->
+    <div class="globe-camera-controls">
+      <button type="button" id="btn-zoom-in" class="cam-ctrl-btn" title="Phóng to (+)" data-i18n-title="titleZoomIn">➕</button>
+      <button type="button" id="btn-zoom-out" class="cam-ctrl-btn" title="Thu nhỏ (-)" data-i18n-title="titleZoomOut">➖</button>
+      <button type="button" id="btn-auto-rotate" class="cam-ctrl-btn active" title="Bật/Tắt tự động xoay" data-i18n-title="titleAutoRotate">🔄</button>
+      <button type="button" id="btn-reset-view" class="cam-ctrl-btn" title="Đặt lại góc nhìn toàn cầu" data-i18n-title="titleResetView">🏠</button>
+      <button type="button" id="btn-fly-vietnam" class="cam-ctrl-btn vn-btn" title="Bay về Việt Nam thân yêu!" data-i18n-title="titleFlyVietnam">🇻🇳</button>
+    </div>
+
+    <!-- ================= NHÂN VẬT KỂ CHUYỆN & HỘP PHỤ ĐỀ (VOICE NARRATOR) ================= -->
+    <aside id="narrator-widget" class="narrator-widget" aria-label="Trợ lý kể chuyện Bé Sao" data-i18n-aria-label="ariaNarrator">
+      <!-- Avatar Hoạt hình Bé Sao Khám Phá -->
+      <div class="mascot-container" id="mascot-trigger" title="Bấm vào Bé Sao để nghe lời chào!" data-i18n-title="titleMascot">
+        <div class="mascot-glow-ring"></div>
+        <!-- SVG Nhân vật Hoạt hình dễ thương có mắt chớp & miệng mấp máy khi đọc -->
+        <svg class="mascot-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="starGrad" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#FFF3B0" />
+              <stop offset="55%" stop-color="#FFD166" />
+              <stop offset="100%" stop-color="#F77F00" />
+            </radialGradient>
+            <linearGradient id="helmetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#4CC9F0" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#4361EE" stop-opacity="0.2" />
+            </linearGradient>
+          </defs>
+          <!-- Vòng mũ phi hành gia / nhà thám hiểm -->
+          <circle cx="60" cy="64" r="46" fill="url(#helmetGrad)" stroke="#4CC9F0" stroke-width="3" />
+          <!-- Thân Ngôi Sao Năm Cánh Bầu Bĩnh -->
+          <path
+            d="M60 18 L72 42 L98 46 L79 65 L84 91 L60 79 L36 91 L41 65 L22 46 L48 42 Z"
+            fill="url(#starGrad)"
+            stroke="#FF9F1C"
+            stroke-width="3"
+            stroke-linejoin="round"
+          />
+          <!-- Mũ thám hiểm nhí trên đỉnh đầu -->
+          <ellipse cx="60" cy="24" rx="22" ry="7" fill="#06D6A0" stroke="#073B4C" stroke-width="2.5" />
+          <path d="M45 24 C45 11, 75 11, 75 24 Z" fill="#118AB2" stroke="#073B4C" stroke-width="2.5" />
+          <circle cx="60" cy="18" r="4" fill="#FFD166" />
+          <!-- Hai má hồng -->
+          <ellipse cx="42" cy="63" rx="6" ry="3.5" fill="#FF6B6B" opacity="0.65" />
+          <ellipse cx="78" cy="63" rx="6" ry="3.5" fill="#FF6B6B" opacity="0.65" />
+          <!-- Đôi mắt long lanh -->
+          <g class="mascot-eyes">
+            <circle cx="48" cy="54" r="5.5" fill="#073B4C" />
+            <circle cx="46.5" cy="52" r="2" fill="#FFFFFF" />
+            <circle cx="72" cy="54" r="5.5" fill="#073B4C" />
+            <circle cx="70.5" cy="52" r="2" fill="#FFFFFF" />
+          </g>
+          <!-- Miệng hoạt hình (thay đổi khi đang đọc) -->
+          <path
+            id="mascot-mouth-idle"
+            d="M52 66 Q60 74 68 66"
+            fill="none"
+            stroke="#073B4C"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+          <ellipse
+            id="mascot-mouth-talking"
+            cx="60"
+            cy="68"
+            rx="7"
+            ry="5.5"
+            fill="#EF476F"
+            stroke="#073B4C"
+            stroke-width="2.5"
+            class="hidden"
+          />
+        </svg>
+        <!-- Sóng âm thanh khi đang đọc -->
+        <div id="voice-wave-indicator" class="voice-wave-indicator hidden">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <!-- Hộp lời kể chuyện & điều khiển giọng đọc -->
+      <div class="narrator-content-box" id="narrator-content-box">
+        <!-- Bảng Chọn 10 Giọng Đọc AI Chuyên Nghiệp (Mở khi bấm vào nút Giọng AI) -->
+        <div id="ai-voice-picker-popover" class="ai-voice-picker-popover hidden" role="dialog" aria-label="Chọn giọng thuyết minh AI chuyên nghiệp" data-i18n-aria-label="ariaVoicePicker">
+          <div class="ai-voice-picker-header">
+            <div class="ai-voice-picker-title-wrap">
+              <span class="ai-voice-picker-title" id="ai-voice-picker-title" data-i18n="voicePickerTitle">🎙️ Phòng Thu 10 Giọng Đọc AI Chuyên Nghiệp</span>
+              <span id="ai-engine-status-badge" class="ai-engine-status-badge online">🟢 AI Neural HD + Gemini TTS</span>
+            </div>
+            <button type="button" id="btn-close-voice-picker" class="ai-voice-picker-close" title="Đóng bảng chọn giọng" data-i18n-title="titleCloseVoicePicker">✕</button>
+          </div>
+          <p class="ai-voice-picker-subtitle" id="ai-voice-picker-subtitle" data-i18n="voicePickerSubtitle">
+            Chọn 1 trong <strong>10 giọng AI đa ngôn ngữ (5 Nam • 5 Nữ)</strong> đồng bộ từ ứng dụng Lồng Tiếng YouTube với ngữ điệu nhấn nhá tự nhiên (hỗ trợ cả Tiếng Việt &amp; Tiếng Anh):
+          </p>
+          <div id="ai-voice-grid" class="ai-voice-grid">
+            <!-- JS (voice-narrator.js) sẽ render 10 thẻ giọng AI tại đây -->
+          </div>
+          <div class="ai-gemini-key-bar">
+            <div class="ai-gemini-key-label">
+              <span>✨</span>
+              <span id="ai-gemini-key-label-text" data-i18n="geminiKeyLabel">Tùy chọn nâng cao: Nhập <strong>Gemini API Key</strong> để dùng trực tiếp <em>gemini-2.5-flash-preview-tts</em>:</span>
+            </div>
+            <div class="ai-gemini-key-controls">
+              <input
+                type="password"
+                id="gemini-api-key-input"
+                class="gemini-api-key-input"
+                placeholder="Dán Gemini API Key (AIza...) nếu có — Mặc định đã bật sẵn 10 giọng AI Neural HD miễn phí"
+                data-i18n-placeholder="geminiKeyPlaceholder"
+                autocomplete="off"
+              />
+              <button type="button" id="btn-save-gemini-key" class="btn-save-gemini-key" data-i18n="saveGeminiKeyBtn">Lưu khóa</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="narrator-top-bar">
+          <div class="narrator-name-wrap">
+            <span class="narrator-badge" data-i18n="narratorName">🌟 Bé Sao Kể Chuyện</span>
+            <div class="narrator-voice-selector-group">
+              <button type="button" id="narrator-lang-badge" class="narrator-lang-badge" title="Bấm để mở danh sách 10 Giọng Đọc AI Chuyên Nghiệp (Remy, Andrew, Brian, William, Florian, Ava, Emma, Vivienne, Seraphina, Thalita)" data-i18n-title="titleOpenVoicePicker">
+                🎙️ Nam 1 • Remy (Nam • 1/10) ▾
+              </button>
+              <button type="button" id="btn-cycle-ai-voice" class="voice-cycle-mini-btn" title="Đổi nhanh sang giọng AI tiếp theo (10 giọng AI)" data-i18n-title="titleCycleVoice">
+                ⇄
+              </button>
+            </div>
+          </div>
+          <div class="narrator-mini-controls">
+            <button type="button" id="btn-voice-play-pause" class="voice-ctrl-btn" title="Phát / Tạm dừng giọng kể" data-i18n-title="titleVoicePlayPause">
+              ▶️
+            </button>
+            <button type="button" id="btn-voice-replay" class="voice-ctrl-btn" title="Đọc lại từ đầu" data-i18n-title="titleVoiceReplay">
+              🔁
+            </button>
+            <button type="button" id="btn-voice-stop" class="voice-ctrl-btn" title="Dừng đọc" data-i18n-title="titleVoiceStop">
+              ⏹️
+            </button>
+            <button type="button" id="btn-voice-speed" class="voice-speed-btn" title="Tốc độ đọc" data-i18n-title="titleVoiceSpeed">
+              1.0x
+            </button>
+            <button type="button" id="btn-voice-auto" class="voice-auto-btn active" title="Tự động thuyết minh khi chọn quốc gia" data-i18n-title="titleVoiceAuto">
+              🔊 <span data-i18n="autoVoiceLabel">Tự động</span>
+            </button>
+            <button type="button" id="btn-minimize-narrator" class="voice-ctrl-btn" title="Thu gọn / Mở rộng hộp lời kể" data-i18n-title="titleMinimizeNarrator">
+              −
+            </button>
+          </div>
+        </div>
+
+        <!-- Phụ đề câu chuyện đang đọc (Story Box) -->
+        <div id="story-subtitle-box" class="story-subtitle-box">
+          <p id="story-subtitle-text" class="story-subtitle-text">
+            Xin chào các nhà thám hiểm nhí! Hãy xoay Quả Địa Cầu 3D và bấm vào bất kỳ quốc gia nào để cùng Bé Sao khám phá thiên nhiên, muông thú và những câu chuyện kỳ thú nhé!
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ================= HỘP ĐỐ VUI THÁM HIỂM NHÍ (QUIZ HUD) ================= -->
+    <section id="quiz-hud-panel" class="quiz-hud-panel hidden" aria-label="Trò chơi Đố vui Thám hiểm Nhí">
+      <div class="quiz-header">
+        <div class="quiz-title-wrap">
+          <span class="quiz-icon">🧭</span>
+          <div>
+            <h3 data-i18n="quizModalTitle">Đố Vui Thám Hiểm Nhí</h3>
+            <p id="quiz-rank-label" class="quiz-rank-label">🏅 Cấp bậc: Tân Binh Địa Lý</p>
+          </div>
+        </div>
+        <div class="quiz-stats">
+          <span class="quiz-stat-pill" title="Điểm số" data-i18n-title="titleQuizScore">🏆 <strong id="quiz-score-val">0</strong></span>
+          <span class="quiz-stat-pill" title="Chuỗi trả lời đúng liên tiếp" data-i18n-title="titleQuizStreak">🔥 <strong id="quiz-streak-val">0</strong></span>
+          <button type="button" id="btn-close-quiz" class="quiz-close-btn" title="Đóng trò chơi" data-i18n-title="titleCloseQuiz">✕</button>
+        </div>
+      </div>
+
+      <div class="quiz-body">
+        <!-- Loại câu hỏi & Nút đọc câu hỏi -->
+        <div class="quiz-category-row">
+          <span id="quiz-category-badge" class="quiz-category-badge">🐾 Thám tử Động vật</span>
+          <div class="quiz-helper-btns">
+            <button type="button" id="btn-quiz-speak" class="quiz-mini-btn" title="Nghe đọc câu hỏi" data-i18n-title="titleQuizSpeak">
+              🔊 <span data-i18n="quizListenBtn">Nghe câu hỏi</span>
+            </button>
+            <button type="button" id="btn-quiz-hint" class="quiz-mini-btn hint-btn" title="Gợi ý vị trí trên Quả Địa Cầu" data-i18n-title="titleQuizHint">
+              💡 <span data-i18n="quizHintBtn">Gợi ý trên bản đồ</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Minh họa trực quan cho câu hỏi (Cờ hoặc Emoji khổng lồ) -->
+        <div id="quiz-visual-clue" class="quiz-visual-clue"></div>
+
+        <!-- Nội dung câu hỏi -->
+        <p id="quiz-question-text" class="quiz-question-text">Đang tải câu hỏi thú vị...</p>
+        <p class="quiz-globe-instruction" data-i18n="quizGlobeInstruction">
+          💡 Em có thể bấm trực tiếp vào quốc gia đó trên Quả Địa Cầu 3D hoặc chọn 1 trong 4 đáp án dưới đây!
+        </p>
+
+        <!-- 4 Đáp án lựa chọn -->
+        <div id="quiz-options-grid" class="quiz-options-grid"></div>
+
+        <!-- Phản hồi kết quả & Nút Câu tiếp theo -->
+        <div id="quiz-feedback-box" class="quiz-feedback-box hidden">
+          <p id="quiz-feedback-text" class="quiz-feedback-text"></p>
+          <div class="quiz-feedback-actions">
+            <button type="button" id="btn-quiz-explore-country" class="quiz-explore-btn">
+              🔍 <span data-i18n="quizExploreCountry">Xem chi tiết nước này</span>
+            </button>
+            <button type="button" id="btn-quiz-next" class="quiz-next-btn">
+              <span data-i18n="quizNextBtn">Câu tiếp theo</span> ➡️
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BẢNG KHÁM PHÁ QUỐC GIA CHI TIẾT (COUNTRY EXPLORER PANEL) ================= -->
+    <aside id="country-explorer-panel" class="country-explorer-panel hidden" aria-label="Thông tin chi tiết quốc gia">
+      <!-- Thanh tiêu đề cố định của Panel -->
+      <div class="panel-sticky-header">
+        <div class="panel-flag-title">
+          <div class="flag-frame" id="panel-flag-wrap" title="Bấm để xem Quốc kỳ & Tranh hoạt hình" data-i18n-title="titlePanelFlag">
+            <img id="panel-flag-img" src="" alt="Quốc kỳ" class="panel-flag-img" />
+          </div>
+          <div class="panel-title-group">
+            <div class="panel-badges-row">
+              <span id="panel-continent-badge" class="panel-badge continent-badge">Châu Á</span>
+              <span id="panel-iso-badge" class="panel-badge iso-badge">VNM</span>
+              <button type="button" id="btn-panel-greeting" class="panel-badge greeting-badge" title="Bấm để nghe câu chào!" data-i18n-title="titlePanelGreeting">
+                👋 <span id="panel-greeting-text">Xin chào!</span> 🔊
+              </button>
+            </div>
+            <h2 id="panel-country-name" class="panel-country-name">Việt Nam</h2>
+            <p id="panel-official-name" class="panel-official-name">Cộng hòa Xã hội Chủ nghĩa Việt Nam</p>
+            <p id="panel-secondary-name" class="panel-secondary-name">🇬🇧 English: Vietnam • Capital: Hanoi</p>
+          </div>
+        </div>
+
+        <button type="button" id="btn-close-panel" class="panel-close-btn" title="Đóng bảng thông tin (Esc)" data-i18n-title="titleClosePanel">✕</button>
+      </div>
+
+      <!-- Thanh hành động nhanh: Nghe kể toàn bộ câu chuyện & Chuyển tab -->
+      <div class="panel-hero-bar">
+        <button type="button" id="btn-narrate-country-story" class="hero-story-btn">
+          <span class="hero-btn-icon">🎧</span>
+          <span id="hero-story-btn-label" data-i18n="listenFullStory">Nghe Bé Sao Kể Chuyện Quốc Gia Này</span>
+        </button>
+        <button type="button" id="btn-narrate-all-facts" class="hero-facts-btn" title="Đọc toàn bộ hồ sơ thông tin" data-i18n-title="titleReadAllFacts">
+          <span>📢</span>
+          <span data-i18n="listenAllFacts">Đọc Hồ Sơ</span>
+        </button>
+      </div>
+
+      <!-- Gợi ý bấm vào thẻ để xem Tranh Minh Họa Hoạt Hình -->
+      <div class="nano-banana-tip-banner">
+        <span>🎨✨</span>
+        <span data-i18n="nanoBananaTip">Bấm vào <strong>bất kỳ thẻ thông tin nào</strong> bên dưới để mở <strong>Tranh Minh Họa Hoạt Hình</strong> mô tả chi tiết!</span>
+      </div>
+
+      <!-- Thanh chọn Tab trong Panel -->
+      <div class="panel-tabs" role="tablist">
+        <button type="button" class="panel-tab active" data-tab="overview" role="tab">
+          <span>📖</span> <span data-i18n="tabOverview">Khám Phá &amp; Kể Chuyện</span>
+        </button>
+        <button type="button" class="panel-tab" data-tab="poster" role="tab">
+          <span>🎨</span> <span data-i18n="tabPoster">Poster Song Ngữ</span>
+        </button>
+        <button type="button" class="panel-tab" data-tab="gallery" role="tab">
+          <span>📸</span> <span data-i18n="tabGallery">Thư Viện Ảnh</span>
+        </button>
+      </div>
+
+      <!-- Nội dung cuộn của Panel -->
+      <div class="panel-scroll-body" id="panel-scroll-body">
+        <!-- TAB 1: KHÁM PHÁ & KỂ CHUYỆN -->
+        <div id="tab-content-overview" class="tab-pane active">
+          <!-- Hộp Câu Chuyện Kể Cho Học Sinh Tiểu Học (Click để xem Tranh Minh Họa Hoạt Hình) -->
+          <div class="story-card-highlight clickable-cartoon-card" id="card-story-box" title="Bấm để xem Tranh Minh Họa Hoạt Hình cho Câu chuyện khám phá" data-i18n-title="titleCardStory">
+            <div class="card-header-with-speaker">
+              <h3>
+                <span>🧚</span>
+                <span data-i18n="storySectionTitle">Câu Chuyện Khám Phá</span>
+              </h3>
+              <div class="card-action-group">
+                <span class="nano-card-pill">🎨 <span data-i18n="viewCartoonLabel">Tranh hoạt hình</span></span>
+                <button type="button" class="card-speaker-btn" id="btn-speak-story" title="Nghe đọc câu chuyện" data-i18n-title="titleSpeakStory">
+                  🔊 <span data-i18n="speakBtn">Nghe đọc</span>
+                </button>
+              </div>
+            </div>
+            <div class="card-hero-illust-wrap">
+              <img id="panel-story-img" src="" alt="Tranh câu chuyện khám phá" class="card-hero-illust-img" loading="lazy" />
+            </div>
+            <p id="panel-story-text" class="panel-story-text"></p>
+          </div>
+
+          <!-- Hộp 4 Biểu Tượng Tự Hào Quốc Gia -->
+          <div class="symbols-showcase-card">
+            <div class="card-header-with-speaker">
+              <h3>
+                <span>🌟</span>
+                <span data-i18n="symbolsSectionTitle">4 Biểu Tượng Đặc Trưng (Bấm xem tranh 🎨)</span>
+              </h3>
+              <button type="button" class="card-speaker-btn" id="btn-speak-symbols" title="Nghe đọc các biểu tượng" data-i18n-title="titleSpeakSymbols">
+                🔊 <span data-i18n="speakBtn">Nghe đọc</span>
+              </button>
+            </div>
+            <div class="symbols-grid" id="panel-symbols-grid">
+              <!-- Động vật, Thực vật, Danh thắng, Ẩm thực -->
+            </div>
+          </div>
+
+          <!-- Lưới 6 Thẻ Hồ Sơ Quốc Gia (Mỗi thẻ đều mở Tranh Minh Họa Hoạt Hình khi click!) -->
+          <div class="facts-grid" id="panel-facts-grid">
+            <!-- Thủ đô, Ngôn ngữ, Diện tích, Dân số, Dân tộc/Chủng tộc, Kinh tế & Tiền tệ -->
+          </div>
+
+          <!-- Thanh So Sánh Trực Quan Cho Học Sinh Tiểu Học (So với Việt Nam / Thế giới) -->
+          <div class="kid-comparison-card" id="kid-comparison-card">
+            <div class="card-header-with-speaker">
+              <h3>
+                <span>📏</span>
+                <span data-i18n="comparisonTitle">So Sánh Trực Quan Dễ Hiểu</span>
+              </h3>
+              <button type="button" class="card-speaker-btn" id="btn-speak-comparison" title="Nghe đọc so sánh" data-i18n-title="titleSpeakComparison">
+                🔊 <span data-i18n="speakBtn">Nghe đọc</span>
+              </button>
+            </div>
+            <div id="kid-comparison-body" class="kid-comparison-body"></div>
+          </div>
+
+          <!-- Hộp Sự Thật Thú Vị (Fun Fact - Click mở Tranh Minh Họa Hoạt Hình) -->
+          <div class="funfact-card clickable-cartoon-card" id="card-funfact-box" title="Bấm để xem Tranh Minh Họa Hoạt Hình cho Sự thật thú vị" data-i18n-title="titleCardFunfact">
+            <div class="card-header-with-speaker">
+              <h3>
+                <span>💡</span>
+                <span data-i18n="funFactTitle">Em Có Biết? (Sự Thật Thú Vị)</span>
+              </h3>
+              <div class="card-action-group">
+                <span class="nano-card-pill">🎨 <span data-i18n="viewCartoonLabel">Tranh hoạt hình</span></span>
+                <button type="button" class="card-speaker-btn" id="btn-speak-funfact" title="Nghe đọc sự thật thú vị" data-i18n-title="titleSpeakFunfact">
+                  🔊 <span data-i18n="speakBtn">Nghe đọc</span>
+                </button>
+              </div>
+            </div>
+            <div class="card-hero-illust-wrap">
+              <img id="panel-funfact-img" src="" alt="Tranh sự thật thú vị" class="card-hero-illust-img" loading="lazy" />
+            </div>
+            <p id="panel-funfact-text" class="panel-funfact-text"></p>
+          </div>
+
+          <!-- Các Quốc Gia Láng Giềng / Cùng Khu Vực Để Khám Phá Tiếp -->
+          <div class="neighbors-card">
+            <h3 class="neighbors-title">
+              <span>✈️</span>
+              <span data-i18n="neighborsTitle">Bay Tới Các Nước Cùng Khu Vực</span>
+            </h3>
+            <div id="panel-neighbors-list" class="neighbors-chips-wrap"></div>
+          </div>
+        </div>
+
+        <!-- TAB 2: POSTER ĐỒ HỌA SONG NGỮ (INTERACTIVE BILINGUAL SVG INFOGRAPHIC) -->
+        <div id="tab-content-poster" class="tab-pane hidden">
+          <div class="poster-intro-bar">
+            <p data-i18n="posterIntroText">
+              ✨ Poster đồ họa dưới đây vẽ trực tiếp hình dáng bản đồ và các biểu tượng của quốc gia. Hãy thử bấm nút <strong>Đổi Ngôn Ngữ (VI ⇄ EN)</strong> để xem chữ trong hình tự động chuyển đổi tức thời!
+            </p>
+            <div class="poster-actions">
+              <button type="button" id="btn-speak-poster" class="card-speaker-btn">
+                🔊 <span data-i18n="speakPosterBtn">Thuyết minh Poster</span>
+              </button>
+              <button type="button" id="btn-fullscreen-poster" class="card-speaker-btn">
+                🔍 <span data-i18n="zoomPosterBtn">Phóng to</span>
+              </button>
+            </div>
+          </div>
+          <div id="bilingual-svg-poster-wrap" class="bilingual-svg-poster-wrap">
+            <!-- SVG Poster Song Ngữ được vẽ động bởi js/bilingual-gallery.js -->
+          </div>
+        </div>
+
+        <!-- TAB 3: BỘ SƯU TẬP HÌNH ẢNH SONG NGỮ -->
+        <div id="tab-content-gallery" class="tab-pane hidden">
+          <div class="gallery-intro-bar">
+            <p data-i18n="galleryIntroText">
+              🎨 Khám phá bộ tranh minh họa &amp; kiến thức song ngữ của từng quốc gia. Bấm vào từng bức ảnh để phóng to và nghe thuyết minh nhé!
+            </p>
+          </div>
+          <div id="bilingual-gallery-grid" class="bilingual-gallery-grid">
+            <!-- Các thẻ hình ảnh song ngữ được render bởi js/bilingual-gallery.js -->
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ================= CỬA SỔ TRANH MINH HỌA HOẠT HÌNH (CARTOON CARD MODAL) ================= -->
+  <div id="nano-banana-modal" class="nano-banana-modal hidden" role="dialog" aria-modal="true" aria-label="Tranh Minh Họa Hoạt Hình">
+    <div class="nano-modal-backdrop" id="nano-modal-backdrop"></div>
+    <div class="nano-modal-card">
+      <!-- Thanh tiêu đề Cửa sổ Tranh Hoạt Hình -->
+      <div class="nano-modal-header">
+        <div class="nano-modal-brand">
+          <span class="nano-banana-badge" id="nano-studio-badge" data-i18n="nanoStudioBadge">🎨 Xưởng Tranh Minh Họa 3D</span>
+          <span id="nano-modal-category-pill" class="nano-category-pill">🐾 Động vật biểu tượng</span>
+        </div>
+        <div class="nano-modal-top-actions">
+          <button type="button" id="btn-nano-toggle-art" class="nano-art-switch-btn" title="Phóng to toàn màn hình hoặc thu gọn khung thuyết minh" data-i18n-title="titleNanoToggleArt">
+            <span id="nano-art-mode-label" data-i18n="nanoMaximizeArt">🔍 Phóng To Toàn Màn Hình</span>
+          </button>
+          <button type="button" id="btn-nano-lang-switch" class="nano-lang-btn" title="Đổi ngôn ngữ Tiếng Việt ⇄ English ngay trong tranh" data-i18n-title="titleNanoLangSwitch">
+            <span id="nano-lang-btn-text" data-i18n="nanoLangSwitchLabel">🌐 Tiếng Việt ⇄ English</span>
+          </button>
+          <button type="button" id="btn-close-nano-modal" class="nano-close-btn" title="Đóng cửa sổ (Esc)" data-i18n-title="titleCloseModal">✕</button>
+        </div>
+      </div>
+
+      <!-- Nội dung chính: Khung Tranh Hoạt Hình + Hộp Mô Tả Chi Tiết Song Ngữ -->
+      <div class="nano-modal-body">
+        <div class="nano-canvas-stage">
+          <canvas id="nano-cartoon-canvas" width="1280" height="740" class="hidden"></canvas>
+          <img id="nano-raw-group-img" class="nano-raw-group-img" alt="Cartoon Illustration Artwork" />
+          <!-- Nút chuyển thẻ Trước / Tiếp theo ngay trên khung tranh -->
+          <button type="button" id="btn-nano-prev-card" class="nano-nav-arrow prev" title="Xem thẻ hoạt hình trước" data-i18n-title="titleNanoPrev">❮</button>
+          <button type="button" id="btn-nano-next-card" class="nano-nav-arrow next" title="Xem thẻ hoạt hình tiếp theo" data-i18n-title="titleNanoNext">❯</button>
+        </div>
+
+        <div class="nano-description-panel">
+          <div class="nano-desc-header">
+            <div>
+              <h3 id="nano-card-title-primary" class="nano-card-title-primary">Trâu nước &amp; Sao la Việt Nam</h3>
+              <p id="nano-card-title-secondary" class="nano-card-title-secondary">🇬🇧 Water Buffalo &amp; Rare Saola</p>
+            </div>
+            <button type="button" id="btn-nano-speak-desc" class="hero-story-btn nano-speak-btn">
+              🔊 <span data-i18n="nanoSpeakBtn">Nghe Thuyết Minh</span>
+            </button>
+          </div>
+
+          <!-- Nội dung chính của thẻ -->
+          <div class="nano-card-fact-box">
+            <div class="nano-box-label">📌 <span data-i18n="nanoFactBoxLabel">Thông tin chính của thẻ:</span></div>
+            <p id="nano-card-fact-primary" class="nano-card-fact-primary"></p>
+            <p id="nano-card-fact-secondary" class="nano-card-fact-secondary"></p>
+          </div>
+
+          <!-- Mô tả chi tiết bức tranh hoạt hình -->
+          <div class="nano-detailed-scene-box">
+            <div class="nano-box-label">🎨 <span data-i18n="nanoSceneDescLabel">Câu chuyện &amp; bối cảnh minh họa:</span></div>
+            <p id="nano-scene-desc-primary" class="nano-scene-desc-primary"></p>
+            <p id="nano-scene-desc-secondary" class="nano-scene-desc-secondary"></p>
+          </div>
+
+          <!-- Thanh chọn nhanh 12 thẻ hoạt hình của quốc gia đang mở -->
+          <div class="nano-cards-strip" id="nano-cards-strip"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX MODAL PHÓNG TO HÌNH ẢNH & THUYẾT MINH ================= -->
+  <div id="gallery-lightbox" class="gallery-lightbox hidden" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-card">
+      <button type="button" id="btn-close-lightbox" class="lightbox-close-btn" title="Đóng (Esc)" data-i18n-title="titleCloseModal">✕</button>
+      <div class="lightbox-media-wrap" id="lightbox-media-wrap">
+        <!-- Hình ảnh thực tế hoặc SVG Poster phóng to -->
+      </div>
+      <div class="lightbox-info-wrap">
+        <div class="lightbox-title-row">
+          <span id="lightbox-type-badge" class="lightbox-type-badge">🏞️ Danh thắng</span>
+          <button type="button" id="btn-lightbox-speak" class="hero-story-btn lightbox-speak-btn">
+            🔊 <span data-i18n="lightboxSpeakBtn">Nghe thuyết minh bức ảnh này</span>
+          </button>
+        </div>
+        <h3 id="lightbox-title-primary" class="lightbox-title-primary">Vịnh Hạ Long</h3>
+        <p id="lightbox-title-secondary" class="lightbox-title-secondary">🇬🇧 Ha Long Bay</p>
+        <p id="lightbox-caption-primary" class="lightbox-caption-primary"></p>
+        <p id="lightbox-caption-secondary" class="lightbox-caption-secondary"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= DỮ LIỆU ĐỊA LÝ, QUỐC GIA & TRANH MINH HỌA HOẠT HÌNH ================= -->
+  <script src="data/world_geojson.js?v=20261220_v1"></script>
+  <script src="data/countries_database.js?v=20261220_v1" onerror="console.info('Đang chờ tổng hợp countries_database.js, sử dụng cơ sở dữ liệu dự phòng thông minh.')"></script>
+  <script src="data/cartoon_cards_database.js?v=20261220_webp" onerror="console.info('Đang sử dụng bộ tổng hợp mô tả tranh minh họa thông minh.')"></script>
+
+  <!-- ================= MODULES LOGIC ỨNG DỤNG ================= -->
+  <script src="data/voice_text_overrides.js?v=20261220_v1"></script>
+  <script src="js/speech-text.js?v=20261220_v1"></script>
+  <script src="js/voice-narrator.js?v=20261220_webp"></script>
+  <script src="js/bilingual-gallery.js?v=20261220_webp"></script>
+  <script src="js/nano-banana-cartoon.js?v=20261220_webp"></script>
+  <script src="js/quiz-mode.js?v=20261220_v2"></script>
+  <script src="js/globe-app.js?v=20261220_webp"></script>
+  <script src="js/geography-lessons.js?v=20261220_v1"></script>
+</body>
+</html>

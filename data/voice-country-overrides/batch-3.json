@@ -1,0 +1,324 @@
+{
+  "version": 1,
+  "batch": 3,
+  "countries": [
+    {
+      "id": "ALB",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ATA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "AUS",
+      "vi": [
+        {
+          "from": "Hoa keo vàng Golden Wattle là quốc hoa rực rỡ của đất nước Australia với hàng triệu bông hoa hình cầu tròn xoe màu vàng tươi bừng nở xum xuê khắp các khu rừng bạch đàn vào ngày đầu xuân. Sắc vàng óng ả của hoa và màu xanh thẫm của lá chính là nguồn cảm hứng cho hai màu sắc thể thao quốc gia nổi tiếng 'vàng và xanh lá' của Úc. Bức tranh gieo vào lòng trẻ nhỏ cảm giác tươi vui và tình yêu thiên nhiên đất trời.",
+          "to": "Hoa keo vàng Golden Wattle là quốc hoa rực rỡ của đất nước Australia với hàng triệu bông hoa hình cầu tròn xoe màu vàng tươi bừng nở sum suê khắp các khu rừng bạch đàn vào ngày đầu xuân. Sắc vàng óng ả của hoa và màu xanh thẫm của lá chính là nguồn cảm hứng cho hai màu sắc thể thao quốc gia nổi tiếng 'vàng và xanh lá' của Úc. Bức tranh gieo vào lòng trẻ nhỏ cảm giác tươi vui và tình yêu thiên nhiên đất trời.",
+          "reason": "Sửa lỗi chính tả tiếng Việt: sum suê."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "BLR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "BOL",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "BGR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "CPV",
+      "vi": [
+        {
+          "from": "Bức tranh mô tả ngành kinh tế du lịch biển đảo thịnh vượng của Cape Verde trên hòn đảo Sal đầy nắng. Trên mặt biển trong xanh văn vắt, những cánh diều lướt ván rực rỡ sắc màu bay lượn tựa như những cánh bướm khổng lồ đón ngọn gió mậu dịch mát rượi. Ở xa ngoài khơi, những con tàu đánh cá hiện đại đang thu hoạch những mẻ cá ngừ đại dương tươi ngon phục vụ xuất khẩu.",
+          "to": "Bức tranh mô tả ngành kinh tế du lịch biển đảo thịnh vượng của Cape Verde trên hòn đảo Sal đầy nắng. Trên mặt biển trong vắt, những cánh diều lướt ván rực rỡ sắc màu bay lượn tựa như những cánh bướm khổng lồ đón ngọn gió mậu dịch mát rượi. Ở xa ngoài khơi, những con tàu đánh cá hiện đại đang thu hoạch những mẻ cá ngừ đại dương tươi ngon phục vụ xuất khẩu.",
+          "reason": "Cụm văn vắt bị gõ hỏng, làm sai lời đọc; khôi phục cụm trong vắt."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "CHN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "HRV",
+      "vi": [
+        {
+          "from": "Thủ đô Zagreb hiện lên duyên dáng với hai tầng thành phố: Phố Trên cổ kính (Gornji Grad) và Phố Dưới sôi động (Donji Grad). Điểm nhấn nổi bật là Nhà thờ Thánh Mark với mái ngói men màu sắc sỡ xếp thành hình quốc huy Croatia ô ca-rô đỏ trắng và biểu tượng thành phố Zagreb uy nghiêm. Dưới quảng trường trung tâm Ban Jelačić, những chiếc xe điện màu xanh dương biểu tượng bon bon trên đường ray giữa những quán cà phê ngoài trời tấp nập. Chiếc tháp Lotrščak bắn phát đại bác Grič đúng 12 giờ trưa khiến đàn chim bồ câu tung cánh bay rợp trời, tạo nên nhịp sống vừa cổ điển vừa tràn đầy sức trẻ.",
+          "to": "Thủ đô Zagreb hiện lên duyên dáng với hai tầng thành phố: Phố Trên cổ kính (Gornji Grad) và Phố Dưới sôi động (Donji Grad). Điểm nhấn nổi bật là Nhà thờ Thánh Mark với mái ngói men màu sặc sỡ xếp thành hình quốc huy Croatia ô ca-rô đỏ trắng và biểu tượng thành phố Zagreb uy nghiêm. Dưới quảng trường trung tâm Ban Jelačić, những chiếc xe điện màu xanh dương biểu tượng bon bon trên đường ray giữa những quán cà phê ngoài trời tấp nập. Chiếc tháp Lotrščak bắn phát đại bác Grič đúng 12 giờ trưa khiến đàn chim bồ câu tung cánh bay rợp trời, tạo nên nhịp sống vừa cổ điển vừa tràn đầy sức trẻ.",
+          "reason": "Sửa lỗi chính tả: sặc sỡ."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "DNK",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "EGY",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ETH",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "PYF",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GRC",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GIN",
+      "vi": [
+        {
+          "from": "Cây cọ dầu châu Phi là loài thực vật gắn liền sâu sắc với đời sống của người dân Guinea từ ngàn đời nay. Bức tranh vẽ những rặng cọ dầu cao vút vươn tán lá xanh hình chiếc lông chim khổng lồ lên trời xanh, dưới nách lá là những buồng quả to tròn trĩu chịt hàng trăm quả nhỏ màu đỏ cam rực rỡ. Dưới gốc cọ, những thảm hoa rừng Vernonia d'Afrique nở rộ tím biếc đung đưa trong gió nhiệt đới. Đàn bướm ngũ sắc và những chú sóc bay ríu rít chuyền cành tạo nên một bức tranh thiên nhiên tràn ngập sức sống.",
+          "to": "Cây cọ dầu châu Phi là loài thực vật gắn liền sâu sắc với đời sống của người dân Guinea từ ngàn đời nay. Bức tranh vẽ những rặng cọ dầu cao vút vươn tán lá xanh hình chiếc lông chim khổng lồ lên trời xanh, dưới nách lá là những buồng quả to tròn trĩu trịt hàng trăm quả nhỏ màu đỏ cam rực rỡ. Dưới gốc cọ, những thảm hoa rừng Vernonia d'Afrique nở rộ tím biếc đung đưa trong gió nhiệt đới. Đàn bướm ngũ sắc và những chú sóc bay ríu rít chuyền cành tạo nên một bức tranh thiên nhiên tràn ngập sức sống.",
+          "reason": "Sửa lỗi chính tả tiếng Việt: trĩu trịt."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "HKG",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "IRQ",
+      "vi": [
+        {
+          "from": "Bên bờ dòng sông Euphrates hiền hòa, những rặng cây cọ chà là Phoenix dactylifera vươn cao kiêu hãnh với những buồng quả vàng ươm trĩu chịt óng ả dưới ánh mặt trời rực rỡ. Quả chà là Iraq nổi tiếng ngọt ngào như mật ong, giàu vitamin và khoáng chất, từ lâu đã được mệnh danh là 'bánh mì của sa mạc' cứu sống biết bao đoàn lữ hành thời cổ đại. Dưới bóng râm mát rượi của tán cọ, những bụi hoa hồng đỏ thắm bung nở tỏa hương thơm nồng nàn xua tan cái nóng bức, dệt nên một ốc đảo thiên đường tràn đầy sức sống.",
+          "to": "Bên bờ dòng sông Euphrates hiền hòa, những rặng cây cọ chà là Phoenix dactylifera vươn cao kiêu hãnh với những buồng quả vàng ươm trĩu trịt óng ả dưới ánh mặt trời rực rỡ. Quả chà là Iraq nổi tiếng ngọt ngào như mật ong, giàu vitamin và khoáng chất, từ lâu đã được mệnh danh là 'bánh mì của sa mạc' cứu sống biết bao đoàn lữ hành thời cổ đại. Dưới bóng râm mát rượi của tán cọ, những bụi hoa hồng đỏ thắm bung nở tỏa hương thơm nồng nàn xua tan cái nóng bức, dệt nên một ốc đảo thiên đường tràn đầy sức sống.",
+          "reason": "Sửa lỗi chính tả tiếng Việt: trĩu trịt."
+        },
+        {
+          "from": "Dọc theo bờ sông Tigris khi hoàng hôn buông xuống, những bếp than củi hoa hình tròn bập bùng sáng rực chuẩn bị cho món cá chép nướng Masgouf – quốc yến lừng danh của Iraq. Cá chép tươi được xẻ đôi, ướp muối biển, nghệ vàng và nước cốt me chua ngọt rồi cắm trên que gỗ nướng chậm quanh ngọn lửa củi gỗ cọ thơm lừng. Tráng miệng sau bữa cá là những chiếc bánh quy Kleicha nướng vàng ruộm hình trăng khuyết, bên trong giấu nhân quả chà là dẻo ngọt thơm mùi bạch đậu khấu. Mùi hương ngào ngạt lan tỏa làm ấm lòng mọi thực khách nhí.",
+          "to": "Dọc theo bờ sông Tigris khi hoàng hôn buông xuống, những bếp than củi hình tròn bập bùng sáng rực chuẩn bị cho món cá chép nướng Masgouf – quốc yến lừng danh của Iraq. Cá chép tươi được xẻ đôi, ướp muối biển, nghệ vàng và nước cốt me chua ngọt rồi cắm trên que gỗ nướng chậm quanh ngọn lửa củi gỗ cọ thơm lừng. Tráng miệng sau bữa cá là những chiếc bánh quy Kleicha nướng vàng ruộm hình trăng khuyết, bên trong giấu nhân quả chà là dẻo ngọt thơm mùi bạch đậu khấu. Mùi hương ngào ngạt lan tỏa làm ấm lòng mọi thực khách nhí.",
+          "reason": "Bỏ từ hoa thừa chen vào cụm bếp than củi hình tròn, làm hỏng nghĩa câu đọc."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "JAM",
+      "vi": [],
+      "en": [
+        {
+          "from": "Kingston nestles snugly between the dramatic blue ridges of the Blue Mountains and one of the largest natural harbors on Earth. Colorful street murals painted in reggae greens, golds, and reds line the avenues with uplifting messages of unity and hope. Near the iconic Bob Marley museum, a charming lion cub strums an acoustic guitar under a shading mango tree, singing sweet harmonies of 'Three Little Birds'. The smooth baseline and sunny island breeze infuse the city with timeless soul and universal joy.",
+          "to": "Kingston nestles snugly between the dramatic blue ridges of the Blue Mountains and one of the largest natural harbors on Earth. Colorful street murals painted in reggae greens, golds, and reds line the avenues with uplifting messages of unity and hope. Near the iconic Bob Marley museum, a charming lion cub strums an acoustic guitar under a shading mango tree, singing sweet harmonies of 'Three Little Birds'. The smooth bassline and sunny island breeze infuse the city with timeless soul and universal joy.",
+          "reason": "Sửa từ bị gõ nhầm trong ngữ cảnh âm nhạc: bassline là bè trầm, baseline là đường cơ sở."
+        }
+      ]
+    },
+    {
+      "id": "KIR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "LBN",
+      "vi": [
+        {
+          "from": "Người Lebanon tự hào là con cháu của các thủy thủ và thương nhân Phoenicia tài ba - những người từng thống trị các tuyến đường thương mại Địa Trung Hải và phát minh ra bảng chữ cái chữ cái đầu tiên của thế giới. Ngày nay, sự nhạy bén trong kinh doanh, mạng lưới ngân hàng quốc tế và ngành dịch vụ du lịch, ẩm thực cao cấp tiếp tục là động lực phát triển kinh tế mạnh mẽ của đất nước.",
+          "to": "Người Lebanon tự hào là con cháu của các thủy thủ và thương nhân Phoenicia tài ba - những người từng thống trị các tuyến đường thương mại Địa Trung Hải và phát minh ra bảng chữ cái đầu tiên của thế giới. Ngày nay, sự nhạy bén trong kinh doanh, mạng lưới ngân hàng quốc tế và ngành dịch vụ du lịch, ẩm thực cao cấp tiếp tục là động lực phát triển kinh tế mạnh mẽ của đất nước.",
+          "reason": "Bỏ cụm chữ cái bị lặp liên tiếp."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "LUX",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "MLI",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "FSM",
+      "vi": [
+        {
+          "from": "Bản quyền cá ngừ đại dương và lặn biển san hô",
+          "to": "Quyền đánh bắt cá ngừ đại dương và lặn biển san hô",
+          "reason": "Khôi phục cụm quyền đánh bắt, tránh đọc sai thành bản quyền tác giả của cá ngừ."
+        },
+        {
+          "from": "Tiền tệ: Đô la Mỹ (USD) • Kinh tế chủ yếu dựa vào khai thác và bán bản quyền đánh bắt cá ngừ đại dương, nông nghiệp củ quả nhiệt đới và du lịch lặn biển sinh thái",
+          "to": "Tiền tệ: Đô la Mỹ (USD) • Kinh tế chủ yếu dựa vào khai thác và bán quyền đánh bắt cá ngừ đại dương, nông nghiệp củ quả nhiệt đới và du lịch lặn biển sinh thái",
+          "reason": "Dùng đúng cụm quyền đánh bắt, đồng bộ sửa lỗi từ ngữ trong trường economy.vi được lặp tại thẻ."
+        }
+      ],
+      "en": [
+        {
+          "from": "The artwork illustrates Micronesia's vibrant ocean-based blue economy. A primary source of national revenue comes from sustainable tuna fishing licenses across its vast ocean territory. Meanwhile, world-famous Chuuk Lagoon attracts eco-divers from around the globe to explore coral-encrusted underwater shipwrecks teaming with colorful sea life. Using the US Dollar (USD), the islands seamlessly connect to world trade while protecting their precious marine sanctuaries.",
+          "to": "The artwork illustrates Micronesia's vibrant ocean-based blue economy. A primary source of national revenue comes from sustainable tuna fishing licenses across its vast ocean territory. Meanwhile, world-famous Chuuk Lagoon attracts eco-divers from around the globe to explore coral-encrusted underwater shipwrecks teeming with colorful sea life. Using the US Dollar (USD), the islands seamlessly connect to world trade while protecting their precious marine sanctuaries.",
+          "reason": "Sửa lỗi gõ nhầm teaming thành teeming, đúng nghĩa có nhiều sinh vật biển."
+        }
+      ]
+    },
+    {
+      "id": "MAR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "NLD",
+      "vi": [
+        {
+          "from": "Biểu tượng của lòng kiên cường và tinh thần tự do xuất hiện đầy kiêu hãnh trên hoàng gia huy.",
+          "to": "Biểu tượng của lòng kiên cường và tinh thần tự do xuất hiện đầy kiêu hãnh trên huy hiệu hoàng gia.",
+          "reason": "Cụm hoàng gia huy bị đảo/hỏng trật tự từ; bản Anh cùng trường ghi royal coat of arms."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "NIU",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "NOR",
+      "vi": [
+        {
+          "from": "Bức tranh đưa các em nhỏ vào khu rừng lá kim mùa đông huyền diệu ở Na Uy, nơi chú nai sừng tấm Elg (Chúa tể của rừng rừng tuyết Bắc Âu) đang thong thả bước đi trên thảm tuyết xốp. Chú có vóc dáng to lớn vững chãi, chiếc mũi tròn ấm áp và cặp sừng xòe rộng như chiếc vương miện bằng cành cây phủ tuyết trắng. Phía trên bầu trời đêm, dải cực quang xanh ngọc nhảy múa rọi ánh sáng lung linh xuống vạt áo rừng.",
+          "to": "Bức tranh đưa các em nhỏ vào khu rừng lá kim mùa đông huyền diệu ở Na Uy, nơi chú nai sừng tấm Elg (Chúa tể của rừng tuyết Bắc Âu) đang thong thả bước đi trên thảm tuyết xốp. Chú có vóc dáng to lớn vững chãi, chiếc mũi tròn ấm áp và cặp sừng xòe rộng như chiếc vương miện bằng cành cây phủ tuyết trắng. Phía trên bầu trời đêm, dải cực quang xanh ngọc nhảy múa rọi ánh sáng lung linh xuống vạt áo rừng.",
+          "reason": "Bỏ từ rừng bị lặp liên tiếp trong lời kể."
+        }
+      ],
+      "en": [
+        {
+          "from": "An epic fairytale cartoon of UNESCO World Heritage Geirangerfjord in western Norway. Emerald seawater slips between sheer mountain cliffs thousands of feet tall, shower by the renowned Seven Sisters waterfall that casts vibrant permanent rainbows in the sea mist. A quiet zero-emission electric cruise ferry glides along, allowing happy travelers to gaze up at dizzying alpine wonders.",
+          "to": "An epic fairytale cartoon of UNESCO World Heritage Geirangerfjord in western Norway. Emerald seawater slips between sheer mountain cliffs thousands of feet tall, showered by the renowned Seven Sisters waterfall that casts vibrant permanent rainbows in the sea mist. A quiet zero-emission electric cruise ferry glides along, allowing happy travelers to gaze up at dizzying alpine wonders.",
+          "reason": "Khôi phục đuôi ed bị thiếu trong cụm bị động showered by, tránh đọc sai nghĩa câu."
+        }
+      ]
+    },
+    {
+      "id": "PNG",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "PRT",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "RWA",
+      "vi": [
+        {
+          "from": "Một chiếc máy bay không người lái (drone) giao y tế mỉm cười bay qua đồi chè xanh mướt, hướng về phía trung tâm công nghệ hiện đại.",
+          "to": "Một chiếc máy bay không người lái (drone) giao hàng y tế mỉm cười bay qua đồi chè xanh mướt, hướng về phía trung tâm công nghệ hiện đại.",
+          "reason": "Bổ sung từ hàng bị thiếu trong cụm giao hàng y tế; bản Anh nói medical delivery drone."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SPM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "SEN",
+      "vi": [
+        {
+          "from": "Bức tranh đưa các em đến chiêm ngưỡng cây bao-báp khổng lồ – loài cây biểu tượng thiêng liêng của đất nước Sénégal. Thân cây to tròn vững chãi như một pháo đài tự nhiên, có thể tích trữ hàng ngàn lít nước ngọt nuôi sống muông thú qua mùa khô hạn. Những quả bao-báp dài màu nâu rủ xuống chứa bột quả thơm ngọt giàu vitamin C. Dưới bóng mát râm ran của bác bao-báp, các bạn nhỏ quây quần nghe ông bà kể chuyện cổ tích xưa.",
+          "to": "Bức tranh đưa các em đến chiêm ngưỡng cây bao-báp khổng lồ – loài cây biểu tượng thiêng liêng của đất nước Sénégal. Thân cây to tròn vững chãi như một pháo đài tự nhiên, có thể tích trữ hàng ngàn lít nước ngọt nuôi sống muông thú qua mùa khô hạn. Những quả bao-báp dài màu nâu rủ xuống chứa bột quả thơm ngọt giàu vitamin C. Dưới bóng râm mát của bác bao-báp, các bạn nhỏ quây quần nghe ông bà kể chuyện cổ tích xưa.",
+          "reason": "Sửa cụm từ hỏng: râm ran chỉ âm thanh, còn ngữ cảnh mô tả bóng râm mát của cây."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SXM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ZAF",
+      "vi": [
+        {
+          "from": "Đầu bếp nhí đội tạp dề cầm kẹp lật xúc xích xoắn Boerewors và xiên thịt nướng Sosaties vàng ruộm thơm nức mũi.",
+          "to": "Đầu bếp nhí mặc tạp dề cầm kẹp lật xúc xích xoắn Boerewors và xiên thịt nướng Sosaties vàng ruộm thơm nức mũi.",
+          "reason": "Sửa động từ dùng nhầm: mặc tạp dề, không phải đội tạp dề; giữ nguyên nhân vật và hành động nấu ăn."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SDN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "TJK",
+      "vi": [
+        {
+          "from": "Bức tranh kể lại câu chuyện lịch sử ngộ nghĩnh nhất thế giới về nguồn gốc tên gọi thủ đô Dushanbe. Trong tiếng Tajik, từ 'Dushanbe' có nghĩa đen là 'ngày thứ Hai'! Thuở xưa, nơi đây chỉ là một ngôi làng nhỏ ven sông yên bình, nhưng cứ vào mỗi sáng thứ Hai đầu tuần lại diễn ra phiên chợ phiên sầm uất quy tụ hàng ngàn thương nhân mang tơ lụa, gia vị và dưa ngọt đến buôn bán. Phiên chợ ngày thứ Hai nổi tiếng đến mức khi mở rộng thành thủ đô hoa lệ, thành phố vẫn giữ trọn vẹn cái tên 'Thứ Hai' đáng yêu!",
+          "to": "Bức tranh kể lại câu chuyện lịch sử ngộ nghĩnh nhất thế giới về nguồn gốc tên gọi thủ đô Dushanbe. Trong tiếng Tajik, từ 'Dushanbe' có nghĩa đen là 'ngày thứ Hai'! Thuở xưa, nơi đây chỉ là một ngôi làng nhỏ ven sông yên bình, nhưng cứ vào mỗi sáng thứ Hai đầu tuần lại diễn ra phiên chợ sầm uất quy tụ hàng ngàn thương nhân mang tơ lụa, gia vị và dưa ngọt đến buôn bán. Phiên chợ ngày thứ Hai nổi tiếng đến mức khi mở rộng thành thủ đô hoa lệ, thành phố vẫn giữ trọn vẹn cái tên 'Thứ Hai' đáng yêu!",
+          "reason": "Bỏ từ phiên bị lặp thừa trong cụm phiên chợ phiên."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "TON",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "TUV",
+      "vi": [
+        {
+          "from": "Bức tranh mô tả sự kết hợp kỳ diệu giữa kinh tế biển truyền thống và thời đại số ở Tuvalu. Bên bến thuyền rực nắng, ngư dân thu hoạch những mẻ cá ngừ tươi ngon óng ánh ánh bạc. Cạnh đó, trạm thu phát viễn thông chạy bằng năng lượng mặt trời phát sóng tên miền '.tv' đi khắp thế giới, giúp quốc đảo có nguồn kinh phí xây dựng trường học, trạm y tế và đê chắn sóng bảo vệ đảo.",
+          "to": "Bức tranh mô tả sự kết hợp kỳ diệu giữa kinh tế biển truyền thống và thời đại số ở Tuvalu. Bên bến thuyền rực nắng, ngư dân thu hoạch những mẻ cá ngừ tươi ngon óng ánh bạc. Cạnh đó, trạm thu phát viễn thông chạy bằng năng lượng mặt trời phát sóng tên miền '.tv' đi khắp thế giới, giúp quốc đảo có nguồn kinh phí xây dựng trường học, trạm y tế và đê chắn sóng bảo vệ đảo.",
+          "reason": "Bỏ từ ánh bị lặp liên tiếp."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "USA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "VNM",
+      "vi": [
+        {
+          "from": "Con thuyền buồm màu cánh buồm nâu truyền thống lướt nhẹ qua Hòn Trống Mái giữa làn nước biển xanh như ngọc bích.",
+          "to": "Con thuyền buồm có cánh buồm nâu truyền thống lướt nhẹ qua Hòn Trống Mái giữa làn nước biển xanh như ngọc bích.",
+          "reason": "Sửa từ màu bị chèn sai trước cánh buồm nâu, khôi phục cấu trúc câu mô tả thuyền có cánh buồm nâu."
+        }
+      ],
+      "en": []
+    }
+  ]
+}

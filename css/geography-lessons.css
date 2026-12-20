@@ -1,0 +1,584 @@
+/**
+ * ============================================================================
+ * GEOGRAPHY LESSONS & INTERACTIVE MISSIONS STYLES (css/geography-lessons.css)
+ * Giao diện "Hộ Chiếu Bài Học Địa Lý 3D" & Bộ lọc Chủ đề Đố Vui Địa Lý
+ * Thiết kế đồng bộ hoàn toàn với phong cách Vũ trụ 3D thân thiện cho học sinh tiểu học.
+ * ============================================================================
+ */
+
+/* Nút mở Bài Học Địa Lý trên Header */
+.lesson-pill {
+  background: linear-gradient(135deg, #06D6A0 0%, #059669 100%) !important;
+  color: #042F2E !important;
+  border: 2px solid rgba(167, 243, 208, 0.75) !important;
+  box-shadow: 0 4px 15px rgba(6, 214, 160, 0.35);
+  font-weight: 800;
+}
+
+.lesson-pill:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 6px 20px rgba(6, 214, 160, 0.55);
+}
+
+.lesson-pill.active {
+  background: linear-gradient(135deg, #FFD166 0%, #F77F00 100%) !important;
+  color: #1E1B4B !important;
+  border-color: #FFF3B0 !important;
+}
+
+.lesson-progress-badge {
+  background: rgba(4, 47, 46, 0.85);
+  color: #A7F3D0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin-left: 4px;
+}
+
+/* ================= CỬA SỔ / PANEL BÀI HỌC ĐỊA LÝ 3D ================= */
+.geo-lessons-panel {
+  position: absolute;
+  top: 12px;
+  left: 72px;
+  width: min(420px, calc(100vw - 92px));
+  max-width: calc(100vw - 92px);
+  max-height: calc(100% - 220px);
+  background: linear-gradient(165deg, rgba(11, 25, 54, 0.96) 0%, rgba(7, 16, 38, 0.97) 100%);
+  border: 2px solid rgba(6, 214, 160, 0.65);
+  border-radius: 22px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.65), 0 0 28px rgba(6, 214, 160, 0.22);
+  backdrop-filter: blur(16px);
+  z-index: 42;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.geo-lessons-panel.hidden {
+  display: none !important;
+}
+
+/* Header của Panel Bài Học */
+.geo-lessons-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 16px;
+  background: linear-gradient(90deg, rgba(6, 214, 160, 0.22) 0%, rgba(76, 201, 240, 0.14) 100%);
+  border-bottom: 1.5px solid rgba(6, 214, 160, 0.35);
+}
+
+.geo-lessons-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.geo-lessons-icon {
+  font-size: 1.75rem;
+  filter: drop-shadow(0 2px 6px rgba(6, 214, 160, 0.5));
+}
+
+.geo-lessons-title-wrap h3 {
+  margin: 0;
+  font-family: 'Baloo 2', cursive, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #ECFDF5;
+  line-height: 1.2;
+}
+
+.geo-lessons-subtitle {
+  margin: 2px 0 0;
+  font-size: 0.78rem;
+  color: #6EE7B7;
+  font-weight: 700;
+}
+
+.geo-lessons-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.geo-lessons-badge-pill {
+  background: rgba(6, 214, 160, 0.2);
+  border: 1px solid rgba(6, 214, 160, 0.5);
+  color: #A7F3D0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+/* Phần thân cuộn danh sách Bài Học */
+.geo-lessons-body {
+  padding: 14px 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.geo-lessons-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.geo-lessons-body::-webkit-scrollbar-thumb {
+  background: rgba(6, 214, 160, 0.4);
+  border-radius: 999px;
+}
+
+.geo-lessons-intro {
+  margin: 0;
+  padding: 10px 12px;
+  background: rgba(76, 201, 240, 0.12);
+  border-left: 4px solid #4CC9F0;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  color: #E0F2FE;
+  line-height: 1.45;
+}
+
+/* Danh sách thẻ 8 bài học */
+.geo-lessons-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.geo-lesson-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 13px;
+  background: rgba(15, 34, 74, 0.82);
+  border: 1.5px solid rgba(147, 197, 253, 0.24);
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.geo-lesson-card:hover {
+  background: rgba(23, 49, 102, 0.95);
+  border-color: #06D6A0;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.geo-lesson-card.completed {
+  border-color: rgba(255, 209, 102, 0.65);
+  background: linear-gradient(135deg, rgba(15, 34, 74, 0.9) 0%, rgba(6, 95, 70, 0.35) 100%);
+}
+
+.geo-lesson-emoji-box {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  border-radius: 13px;
+  background: rgba(6, 214, 160, 0.16);
+  border: 1.5px solid rgba(6, 214, 160, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.55rem;
+}
+
+.geo-lesson-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.geo-lesson-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.geo-lesson-topic-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #4CC9F0;
+  background: rgba(76, 201, 240, 0.14);
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+.geo-lesson-status-pill {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #CBD5E1;
+}
+
+.geo-lesson-card.completed .geo-lesson-status-pill {
+  background: rgba(255, 209, 102, 0.25);
+  color: #FFD166;
+  border: 1px solid rgba(255, 209, 102, 0.5);
+}
+
+.geo-lesson-title {
+  margin: 0 0 4px;
+  font-family: 'Baloo 2', cursive, sans-serif;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #F8FAFC;
+  line-height: 1.25;
+}
+
+.geo-lesson-desc {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  color: #BAE6FD;
+  line-height: 1.4;
+}
+
+.geo-lesson-stops-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.geo-stop-mini-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  font-size: 0.72rem;
+  color: #E2E8F0;
+  font-weight: 700;
+}
+
+.geo-stop-mini-chip img {
+  width: 14px;
+  height: 10px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* Giao diện đang học từng bước */
+.active-lesson-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.lesson-back-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.btn-back-lessons {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #E2E8F0;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-back-lessons:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+.lesson-step-counter {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #FFD166;
+}
+
+/* Thanh tiến trình các Trạm dừng (Stops Stepper) */
+.lesson-stops-stepper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.lesson-stop-tab {
+  flex: 1;
+  min-width: 72px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1.5px solid rgba(148, 163, 184, 0.28);
+  color: #94A3B8;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.lesson-stop-tab img {
+  width: 16px;
+  height: 11px;
+  border-radius: 2px;
+  object-fit: cover;
+}
+
+.lesson-stop-tab.active {
+  background: rgba(6, 214, 160, 0.22);
+  border-color: #06D6A0;
+  color: #ECFDF5;
+  box-shadow: 0 0 12px rgba(6, 214, 160, 0.3);
+}
+
+.lesson-stop-tab.visited {
+  border-color: rgba(255, 209, 102, 0.55);
+  color: #FDE68A;
+}
+
+/* Hộp nội dung Trạm dừng hiện tại */
+.lesson-current-stop-card {
+  background: linear-gradient(150deg, rgba(19, 42, 86, 0.92) 0%, rgba(12, 26, 58, 0.95) 100%);
+  border: 1.5px solid rgba(76, 201, 240, 0.45);
+  border-radius: 16px;
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stop-country-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(147, 197, 253, 0.25);
+}
+
+.stop-country-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stop-flag-img {
+  width: 44px;
+  height: 30px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.stop-title-text {
+  margin: 0;
+  font-family: 'Baloo 2', cursive, sans-serif;
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: #FFD166;
+  line-height: 1.2;
+}
+
+.stop-sub-text {
+  margin: 2px 0 0;
+  font-size: 0.76rem;
+  color: #93C5FD;
+  font-weight: 700;
+}
+
+.btn-stop-speak {
+  background: rgba(6, 214, 160, 0.2);
+  border: 1.5px solid #06D6A0;
+  color: #A7F3D0;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-stop-speak:hover {
+  background: #06D6A0;
+  color: #042F2E;
+}
+
+.stop-story-paragraph {
+  margin: 0;
+  font-size: 0.87rem;
+  color: #F1F5F9;
+  line-height: 1.52;
+}
+
+.stop-task-prompt {
+  padding: 9px 11px;
+  border-radius: 11px;
+  background: rgba(255, 209, 102, 0.13);
+  border: 1px solid rgba(255, 209, 102, 0.45);
+  font-size: 0.8rem;
+  color: #FEF08A;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Hàng nút tương tác nhanh của Trạm */
+.stop-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.stop-action-chip {
+  flex: 1;
+  min-width: 115px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: rgba(76, 201, 240, 0.16);
+  border: 1px solid rgba(76, 201, 240, 0.45);
+  color: #E0F2FE;
+  font-size: 0.77rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: all 0.18s;
+}
+
+.stop-action-chip:hover {
+  background: rgba(76, 201, 240, 0.32);
+  transform: translateY(-1px);
+}
+
+/* Điều hướng Trạm Trước / Tiếp theo / Làm Đố Vui Bài Học */
+.lesson-nav-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.btn-lesson-nav {
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  border: 1.5px solid rgba(148, 163, 184, 0.35);
+  background: rgba(30, 41, 59, 0.85);
+  color: #E2E8F0;
+  transition: all 0.2s;
+}
+
+.btn-lesson-nav:hover:not(:disabled) {
+  border-color: #4CC9F0;
+  color: #FFFFFF;
+}
+
+.btn-lesson-nav:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-lesson-next-primary {
+  flex: 1;
+  background: linear-gradient(135deg, #06D6A0 0%, #059669 100%);
+  color: #042F2E;
+  border-color: #A7F3D0;
+}
+
+.btn-lesson-next-primary:hover {
+  filter: brightness(1.08);
+  color: #042F2E;
+}
+
+.btn-lesson-quiz-launch {
+  width: 100%;
+  padding: 9px 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #FFD166 0%, #F77F00 100%);
+  color: #1E1B4B;
+  font-size: 0.84rem;
+  font-weight: 800;
+  border: 1.5px solid #FFF3B0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: 0 4px 14px rgba(247, 127, 0, 0.35);
+  transition: all 0.2s;
+}
+
+.btn-lesson-quiz-launch:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(247, 127, 0, 0.5);
+}
+
+/* ================= BỘ LỌC CHỦ ĐỀ ĐỊA LÝ TRONG BẢNG ĐỐ VUI ================= */
+.quiz-topic-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 6px;
+}
+
+.quiz-topic-chip {
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(147, 197, 253, 0.3);
+  color: #BAE6FD;
+  cursor: pointer;
+  transition: all 0.18s;
+}
+
+.quiz-topic-chip:hover {
+  border-color: #4CC9F0;
+  color: #FFFFFF;
+}
+
+.quiz-topic-chip.active {
+  background: linear-gradient(135deg, #FFD166 0%, #F77F00 100%);
+  color: #1E1B4B;
+  border-color: #FFF3B0;
+}
+
+@media (max-height: 780px) {
+  .geo-lessons-panel {
+    left: 58px;
+    top: 10px;
+    max-height: calc(100% - 160px);
+  }
+}
+
+@media (max-width: 900px) {
+  .geo-lessons-panel {
+    width: calc(100vw - 16px);
+    max-width: calc(100vw - 16px);
+    left: 8px;
+    top: 8px;
+    max-height: calc(100% - 135px);
+  }
+}

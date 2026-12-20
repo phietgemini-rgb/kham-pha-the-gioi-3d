@@ -1,0 +1,1068 @@
+{
+  "generatedAt": "2026-10-19T15:00:23.182Z",
+  "totalAgentsDeployed": 100,
+  "totalBatchesCompleted": 100,
+  "totalCountriesAudited": 242,
+  "totalCardsAudited": 2904,
+  "allCardsPassed": true,
+  "resolutionStandard": "1376x768 (16:9 HD Cartoon Illustration)",
+  "minCardSizeBytes": 692022,
+  "maxCardSizeBytes": 1158851,
+  "vietnamCardsDedicated": 12,
+  "camelStrictCountries": [
+    "BHR",
+    "EGY",
+    "KWT",
+    "SAH",
+    "SAU",
+    "SOL"
+  ],
+  "batches": [
+    {
+      "batchId": 1,
+      "file": "data/audit_batches/batch_001.json",
+      "countries": [
+        "ABW",
+        "AFG"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 2,
+      "file": "data/audit_batches/batch_002.json",
+      "countries": [
+        "AGO",
+        "AIA"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 3,
+      "file": "data/audit_batches/batch_003.json",
+      "countries": [
+        "ALB",
+        "ALD",
+        "AND"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 4,
+      "file": "data/audit_batches/batch_004.json",
+      "countries": [
+        "ARE",
+        "ARG"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 5,
+      "file": "data/audit_batches/batch_005.json",
+      "countries": [
+        "ARM",
+        "ASM",
+        "ATA"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 6,
+      "file": "data/audit_batches/batch_006.json",
+      "countries": [
+        "ATC",
+        "ATF"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 7,
+      "file": "data/audit_batches/batch_007.json",
+      "countries": [
+        "ATG",
+        "AUS"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 8,
+      "file": "data/audit_batches/batch_008.json",
+      "countries": [
+        "AUT",
+        "AZE",
+        "BDI"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 9,
+      "file": "data/audit_batches/batch_009.json",
+      "countries": [
+        "BEL",
+        "BEN"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 10,
+      "file": "data/audit_batches/batch_010.json",
+      "countries": [
+        "BFA",
+        "BGD",
+        "BGR"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 11,
+      "file": "data/audit_batches/batch_011.json",
+      "countries": [
+        "BHR",
+        "BHS"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 12,
+      "file": "data/audit_batches/batch_012.json",
+      "countries": [
+        "BIH",
+        "BLM",
+        "BLR"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 13,
+      "file": "data/audit_batches/batch_013.json",
+      "countries": [
+        "BLZ",
+        "BMU"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 14,
+      "file": "data/audit_batches/batch_014.json",
+      "countries": [
+        "BOL",
+        "BRA"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 15,
+      "file": "data/audit_batches/batch_015.json",
+      "countries": [
+        "BRB",
+        "BRN",
+        "BTN"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 16,
+      "file": "data/audit_batches/batch_016.json",
+      "countries": [
+        "BWA",
+        "CAF"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 17,
+      "file": "data/audit_batches/batch_017.json",
+      "countries": [
+        "CAN",
+        "CHE",
+        "CHL"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 18,
+      "file": "data/audit_batches/batch_018.json",
+      "countries": [
+        "CHN",
+        "CIV"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 19,
+      "file": "data/audit_batches/batch_019.json",
+      "countries": [
+        "CMR",
+        "COD"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 20,
+      "file": "data/audit_batches/batch_020.json",
+      "countries": [
+        "COG",
+        "COK",
+        "COL"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 21,
+      "file": "data/audit_batches/batch_021.json",
+      "countries": [
+        "COM",
+        "CPV"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 22,
+      "file": "data/audit_batches/batch_022.json",
+      "countries": [
+        "CRI",
+        "CUB",
+        "CUW"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 23,
+      "file": "data/audit_batches/batch_023.json",
+      "countries": [
+        "CYM",
+        "CYN"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 24,
+      "file": "data/audit_batches/batch_024.json",
+      "countries": [
+        "CYP",
+        "CZE",
+        "DEU"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 25,
+      "file": "data/audit_batches/batch_025.json",
+      "countries": [
+        "DJI",
+        "DMA"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 26,
+      "file": "data/audit_batches/batch_026.json",
+      "countries": [
+        "DNK",
+        "DOM"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 27,
+      "file": "data/audit_batches/batch_027.json",
+      "countries": [
+        "DZA",
+        "ECU",
+        "EGY"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 28,
+      "file": "data/audit_batches/batch_028.json",
+      "countries": [
+        "ERI",
+        "ESP"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 29,
+      "file": "data/audit_batches/batch_029.json",
+      "countries": [
+        "EST",
+        "ETH",
+        "FIN"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 30,
+      "file": "data/audit_batches/batch_030.json",
+      "countries": [
+        "FJI",
+        "FLK"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 31,
+      "file": "data/audit_batches/batch_031.json",
+      "countries": [
+        "FRA",
+        "FRO",
+        "FSM"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 32,
+      "file": "data/audit_batches/batch_032.json",
+      "countries": [
+        "GAB",
+        "GBR"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 33,
+      "file": "data/audit_batches/batch_033.json",
+      "countries": [
+        "GEO",
+        "GGY"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 34,
+      "file": "data/audit_batches/batch_034.json",
+      "countries": [
+        "GHA",
+        "GIN",
+        "GMB"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 35,
+      "file": "data/audit_batches/batch_035.json",
+      "countries": [
+        "GNB",
+        "GNQ"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 36,
+      "file": "data/audit_batches/batch_036.json",
+      "countries": [
+        "GRC",
+        "GRD",
+        "GRL"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 37,
+      "file": "data/audit_batches/batch_037.json",
+      "countries": [
+        "GTM",
+        "GUM"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 38,
+      "file": "data/audit_batches/batch_038.json",
+      "countries": [
+        "GUY",
+        "HKG"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 39,
+      "file": "data/audit_batches/batch_039.json",
+      "countries": [
+        "HMD",
+        "HND",
+        "HRV"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 40,
+      "file": "data/audit_batches/batch_040.json",
+      "countries": [
+        "HTI",
+        "HUN"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 41,
+      "file": "data/audit_batches/batch_041.json",
+      "countries": [
+        "IDN",
+        "IMN",
+        "IND"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 42,
+      "file": "data/audit_batches/batch_042.json",
+      "countries": [
+        "IOA",
+        "IOT"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 43,
+      "file": "data/audit_batches/batch_043.json",
+      "countries": [
+        "IRL",
+        "IRN",
+        "IRQ"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 44,
+      "file": "data/audit_batches/batch_044.json",
+      "countries": [
+        "ISL",
+        "ISR"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 45,
+      "file": "data/audit_batches/batch_045.json",
+      "countries": [
+        "ITA",
+        "JAM"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 46,
+      "file": "data/audit_batches/batch_046.json",
+      "countries": [
+        "JEY",
+        "JOR",
+        "JPN"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 47,
+      "file": "data/audit_batches/batch_047.json",
+      "countries": [
+        "KAS",
+        "KAZ"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 48,
+      "file": "data/audit_batches/batch_048.json",
+      "countries": [
+        "KEN",
+        "KGZ",
+        "KHM"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 49,
+      "file": "data/audit_batches/batch_049.json",
+      "countries": [
+        "KIR",
+        "KNA"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 50,
+      "file": "data/audit_batches/batch_050.json",
+      "countries": [
+        "KOR",
+        "KOS",
+        "KWT"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 51,
+      "file": "data/audit_batches/batch_051.json",
+      "countries": [
+        "LAO",
+        "LBN"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 52,
+      "file": "data/audit_batches/batch_052.json",
+      "countries": [
+        "LBR",
+        "LBY"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 53,
+      "file": "data/audit_batches/batch_053.json",
+      "countries": [
+        "LCA",
+        "LIE",
+        "LKA"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 54,
+      "file": "data/audit_batches/batch_054.json",
+      "countries": [
+        "LSO",
+        "LTU"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 55,
+      "file": "data/audit_batches/batch_055.json",
+      "countries": [
+        "LUX",
+        "LVA",
+        "MAC"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 56,
+      "file": "data/audit_batches/batch_056.json",
+      "countries": [
+        "MAF",
+        "MAR"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 57,
+      "file": "data/audit_batches/batch_057.json",
+      "countries": [
+        "MCO",
+        "MDA"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 58,
+      "file": "data/audit_batches/batch_058.json",
+      "countries": [
+        "MDG",
+        "MDV",
+        "MEX"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 59,
+      "file": "data/audit_batches/batch_059.json",
+      "countries": [
+        "MHL",
+        "MKD"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 60,
+      "file": "data/audit_batches/batch_060.json",
+      "countries": [
+        "MLI",
+        "MLT",
+        "MMR"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 61,
+      "file": "data/audit_batches/batch_061.json",
+      "countries": [
+        "MNE",
+        "MNG"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 62,
+      "file": "data/audit_batches/batch_062.json",
+      "countries": [
+        "MNP",
+        "MOZ",
+        "MRT"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 63,
+      "file": "data/audit_batches/batch_063.json",
+      "countries": [
+        "MSR",
+        "MUS"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 64,
+      "file": "data/audit_batches/batch_064.json",
+      "countries": [
+        "MWI",
+        "MYS"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 65,
+      "file": "data/audit_batches/batch_065.json",
+      "countries": [
+        "NAM",
+        "NCL",
+        "NER"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 66,
+      "file": "data/audit_batches/batch_066.json",
+      "countries": [
+        "NFK",
+        "NGA"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 67,
+      "file": "data/audit_batches/batch_067.json",
+      "countries": [
+        "NIC",
+        "NIU",
+        "NLD"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 68,
+      "file": "data/audit_batches/batch_068.json",
+      "countries": [
+        "NOR",
+        "NPL"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 69,
+      "file": "data/audit_batches/batch_069.json",
+      "countries": [
+        "NRU",
+        "NZL"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 70,
+      "file": "data/audit_batches/batch_070.json",
+      "countries": [
+        "OMN",
+        "PAK",
+        "PAN"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 71,
+      "file": "data/audit_batches/batch_071.json",
+      "countries": [
+        "PCN",
+        "PER"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 72,
+      "file": "data/audit_batches/batch_072.json",
+      "countries": [
+        "PHL",
+        "PLW",
+        "PNG"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 73,
+      "file": "data/audit_batches/batch_073.json",
+      "countries": [
+        "POL",
+        "PRI"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 74,
+      "file": "data/audit_batches/batch_074.json",
+      "countries": [
+        "PRK",
+        "PRT",
+        "PRY"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 75,
+      "file": "data/audit_batches/batch_075.json",
+      "countries": [
+        "PSX",
+        "PYF"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 76,
+      "file": "data/audit_batches/batch_076.json",
+      "countries": [
+        "QAT",
+        "ROU"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 77,
+      "file": "data/audit_batches/batch_077.json",
+      "countries": [
+        "RUS",
+        "RWA",
+        "SAH"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 78,
+      "file": "data/audit_batches/batch_078.json",
+      "countries": [
+        "SAU",
+        "SDN"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 79,
+      "file": "data/audit_batches/batch_079.json",
+      "countries": [
+        "SDS",
+        "SEN",
+        "SGP"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 80,
+      "file": "data/audit_batches/batch_080.json",
+      "countries": [
+        "SGS",
+        "SHN"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 81,
+      "file": "data/audit_batches/batch_081.json",
+      "countries": [
+        "SLB",
+        "SLE",
+        "SLV"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 82,
+      "file": "data/audit_batches/batch_082.json",
+      "countries": [
+        "SMR",
+        "SOL"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 83,
+      "file": "data/audit_batches/batch_083.json",
+      "countries": [
+        "SOM",
+        "SPM"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 84,
+      "file": "data/audit_batches/batch_084.json",
+      "countries": [
+        "SRB",
+        "STP",
+        "SUR"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 85,
+      "file": "data/audit_batches/batch_085.json",
+      "countries": [
+        "SVK",
+        "SVN"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 86,
+      "file": "data/audit_batches/batch_086.json",
+      "countries": [
+        "SWE",
+        "SWZ",
+        "SXM"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 87,
+      "file": "data/audit_batches/batch_087.json",
+      "countries": [
+        "SYC",
+        "SYR"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 88,
+      "file": "data/audit_batches/batch_088.json",
+      "countries": [
+        "TCA",
+        "TCD"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 89,
+      "file": "data/audit_batches/batch_089.json",
+      "countries": [
+        "TGO",
+        "THA",
+        "TJK"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 90,
+      "file": "data/audit_batches/batch_090.json",
+      "countries": [
+        "TKM",
+        "TLS"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 91,
+      "file": "data/audit_batches/batch_091.json",
+      "countries": [
+        "TON",
+        "TTO",
+        "TUN"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 92,
+      "file": "data/audit_batches/batch_092.json",
+      "countries": [
+        "TUR",
+        "TUV"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 93,
+      "file": "data/audit_batches/batch_093.json",
+      "countries": [
+        "TWN",
+        "TZA",
+        "UGA"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 94,
+      "file": "data/audit_batches/batch_094.json",
+      "countries": [
+        "UKR",
+        "URY"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 95,
+      "file": "data/audit_batches/batch_095.json",
+      "countries": [
+        "USA",
+        "UZB"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 96,
+      "file": "data/audit_batches/batch_096.json",
+      "countries": [
+        "VAT",
+        "VCT",
+        "VEN"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 97,
+      "file": "data/audit_batches/batch_097.json",
+      "countries": [
+        "VGB",
+        "VIR"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 98,
+      "file": "data/audit_batches/batch_098.json",
+      "countries": [
+        "VNM",
+        "VUT",
+        "WLF"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    },
+    {
+      "batchId": 99,
+      "file": "data/audit_batches/batch_099.json",
+      "countries": [
+        "WSM",
+        "YEM"
+      ],
+      "cardsAudited": 24,
+      "status": "PASS"
+    },
+    {
+      "batchId": 100,
+      "file": "data/audit_batches/batch_100.json",
+      "countries": [
+        "ZAF",
+        "ZMB",
+        "ZWE"
+      ],
+      "cardsAudited": 36,
+      "status": "PASS"
+    }
+  ],
+  "dedicatedCards": 2904,
+  "semanticMatchedCards": 0,
+  "note": "Đã tạo mới 412 ảnh bằng Muse 2 (2848x1600 -> 1376x768 PNG). Còn lại 0 thẻ semantic_matched.",
+  "updatedAt": "2026-12-20 18:28:30"
+}

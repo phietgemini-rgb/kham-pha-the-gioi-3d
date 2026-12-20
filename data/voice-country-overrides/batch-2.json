@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "batch": 2,
+  "countries": [
+    {
+      "id": "ALD",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "AIA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ATC",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "BRB",
+      "vi": [
+        {
+          "from": "Tại Barbados, bên cạnh tiếng Anh chính thức, người dân nơi đây rất thích trò chuyện bằng tiếng thổ ngữ Bajan Creole tràn đầy sức sống và sự thân mật. Câu chào cửa miệng 'Whappen?' (What's happening? - Có chuyện gì thế bạn ơi?) vang lên với nụ cười tươi tắn và cái đập tay ròn rã giữa những người bạn. Sự hào sảng và mến khách của người dân đảo khiến bất cứ ai đến đây cũng cảm thấy như đang trở về nhà.",
+          "to": "Tại Barbados, bên cạnh tiếng Anh chính thức, người dân nơi đây rất thích trò chuyện bằng tiếng thổ ngữ Bajan Creole tràn đầy sức sống và sự thân mật. Câu chào cửa miệng 'Whappen?' (What's happening? - Có chuyện gì thế bạn ơi?) vang lên với nụ cười tươi tắn và cái đập tay giòn giã giữa những người bạn. Sự hào sảng và mến khách của người dân đảo khiến bất cứ ai đến đây cũng cảm thấy như đang trở về nhà.",
+          "reason": "Sửa lỗi chính tả của cụm mô tả âm thanh “giòn giã”."
+        }
+      ],
+      "en": [
+        {
+          "from": "Hello! / Whappen? (Chào bạn!)",
+          "to": "Hello! / Whappen? (Hello!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "BTN",
+      "vi": [],
+      "en": [
+        {
+          "from": "Kuzu zangpo la! (Kính chào bạn!)",
+          "to": "Kuzu zangpo la! (Warm greetings!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "BRN",
+      "vi": [],
+      "en": [
+        {
+          "from": "Selamat pagi! (Chào buổi sáng bằng tiếng Mã Lai)",
+          "to": "Selamat pagi! (Good morning in Malay)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "CAN",
+      "vi": [],
+      "en": [
+        {
+          "from": "Hello! / Bonjour! (Xin chào bằng tiếng Anh và tiếng Pháp)",
+          "to": "Hello! / Bonjour! (Hello in English and French)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "CHL",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "CRI",
+      "vi": [],
+      "en": [
+        {
+          "from": "¡Pura Vida! / ¡Hola! (Cuộc sống tươi đẹp! / Xin chào!)",
+          "to": "¡Pura Vida! / ¡Hola! (Pure life! / Hello!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "COD",
+      "vi": [
+        {
+          "from": "Dưới bóng mát của tán cây baobab xum xuê, một lớp học hoạt hình ngoài trời mở ra vô cùng đáng yêu. Chú vẹt xám châu Phi với chiếc đuôi đỏ thắm đang cầm phấn nắn nót viết từ 'Mbote' trong tiếng Lingala và 'Bonjour' trong tiếng Pháp. Ngồi trên các khúc gỗ tròn là bạn khỉ con, bạn linh dương nhỏ đang háo hức giơ tay tập phát âm từng câu chào ấm áp. Những chiếc lá rụng xếp thành hình trái tim trên thảm cỏ, tượng trưng cho tình bạn không biên giới giữa các ngôn ngữ.",
+          "to": "Dưới bóng mát của tán cây baobab sum suê, một lớp học hoạt hình ngoài trời mở ra vô cùng đáng yêu. Chú vẹt xám châu Phi với chiếc đuôi đỏ thắm đang cầm phấn nắn nót viết từ 'Mbote' trong tiếng Lingala và 'Bonjour' trong tiếng Pháp. Ngồi trên các khúc gỗ tròn là bạn khỉ con, bạn linh dương nhỏ đang háo hức giơ tay tập phát âm từng câu chào ấm áp. Những chiếc lá rụng xếp thành hình trái tim trên thảm cỏ, tượng trưng cho tình bạn không biên giới giữa các ngôn ngữ.",
+          "reason": "Sửa lỗi chính tả “sum suê”."
+        },
+        {
+          "from": "Một khung cảnh kỳ thú đưa các bạn nhỏ vào lòng đất màu mỡ của Congo, nơi chứa đựng kho báu khoáng sản lớn bậc nhất thế giới. Những khối quặng coban phát ra ánh sáng xanh lam huyền ảo, bên cạnh các tinh thể đồng óng ánh đỏ và kim cương trong suốt lấp lánh như những ngôi sao nhỏ. Chú tê tê thợ mỏ đang cẩn thận xếp từng viên khoáng sản vào chiếc xe gòng đồ chơi chạy trên đường ray gỗ, giải thích cho các bạn nhỏ về nguồn năng lượng sạch cho pin xe điện tương lai.",
+          "to": "Một khung cảnh kỳ thú đưa các bạn nhỏ vào lòng đất màu mỡ của Congo, nơi chứa đựng kho báu khoáng sản lớn bậc nhất thế giới. Những khối quặng coban phát ra ánh sáng xanh lam huyền ảo, bên cạnh các tinh thể đồng óng ánh đỏ và kim cương trong suốt lấp lánh như những ngôi sao nhỏ. Chú tê tê thợ mỏ đang cẩn thận xếp từng viên khoáng sản vào chiếc xe goòng đồ chơi chạy trên đường ray gỗ, giải thích cho các bạn nhỏ về nguồn năng lượng sạch cho pin xe điện tương lai.",
+          "reason": "Sửa lỗi đánh máy tên loại xe chạy trên đường ray: xe goòng."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "ECU",
+      "vi": [
+        {
+          "from": "Chú thỏ phi hành gia nhí đứng trên đỉnh núi tuyết lửa Chimborazo, kiễng chân giơ tay chạm nhẹ vào một ngôi sao lấp lánh trên dải Ngân Hà rực rỡ.",
+          "to": "Chú thỏ phi hành gia nhí đứng trên đỉnh núi lửa phủ tuyết Chimborazo, kiễng chân giơ tay chạm nhẹ vào một ngôi sao lấp lánh trên dải Ngân Hà rực rỡ.",
+          "reason": "Sửa trật tự từ bị đảo làm hỏng cụm “núi lửa phủ tuyết”; giữ nguyên tên núi."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SWZ",
+      "vi": [
+        {
+          "from": "Tảng đá Sibebe khổng lồ ở Eswatini là khối đá hoa cương nguyên khối lộ thiên lớn thứ hai trên thế giới và đã có tuổi thọ khoảng 3 tỷ năm tuổi!",
+          "to": "Tảng đá Sibebe khổng lồ ở Eswatini là khối đá hoa cương nguyên khối lộ thiên lớn thứ hai trên thế giới và đã có tuổi đời khoảng 3 tỷ năm!",
+          "reason": "Sửa cụm tuổi đá bị lặp “tuổi thọ ... năm tuổi”, không thay con số."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "FRA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GHA",
+      "vi": [],
+      "en": [
+        {
+          "from": "Akwaaba! (Chào mừng trong tiếng Akan / Twi)",
+          "to": "Akwaaba! (Welcome in Akan / Twi)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "GGY",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "HND",
+      "vi": [
+        {
+          "from": "Trên những sườn đồi phủ sương của vùng cao nguyên Honduras, những bụi cây cà phê Arabica trĩu chịt chùm quả chín đỏ như những viên ngọc ruby. Chú sóc nông dân hoạt hình chăm chỉ gùi chiếc giỏ mây trên lưng, nhanh thoăn thoắt hái từng hạt cà phê thơm ngọt để chuẩn bị xuất khẩu đi toàn thế giới. Phía chân đồi, đoàn tàu hỏa hơi nước chở đầy những buồng chuối vàng óng và tôm biển tươi rói đang huýt còi tiến về cảng biển nhộn nhịp. Nền nông nghiệp trù phú và bàn tay lao động cần cù mang lại cuộc sống ấm no, hạnh phúc cho bao gia đình nơi đây.",
+          "to": "Trên những sườn đồi phủ sương của vùng cao nguyên Honduras, những bụi cây cà phê Arabica trĩu trịt chùm quả chín đỏ như những viên ngọc ruby. Chú sóc nông dân hoạt hình chăm chỉ gùi chiếc giỏ mây trên lưng, nhanh thoăn thoắt hái từng hạt cà phê thơm ngọt để chuẩn bị xuất khẩu đi toàn thế giới. Phía chân đồi, đoàn tàu hỏa hơi nước chở đầy những buồng chuối vàng óng và tôm biển tươi rói đang huýt còi tiến về cảng biển nhộn nhịp. Nền nông nghiệp trù phú và bàn tay lao động cần cù mang lại cuộc sống ấm no, hạnh phúc cho bao gia đình nơi đây.",
+          "reason": "Sửa lỗi chính tả “trĩu trịt”."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "IRN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "CIV",
+      "vi": [
+        {
+          "from": "Bản đồ đất nước Bờ Biển Ngà hiện lên trên mô hình 3D như một bức tranh địa lý tráng lệ với diện tích 322.463 km². Phía bắc là những thảo nguyên savan ngút ngàn rải rác cây bao báp, miền trung và nam là những cánh rừng mưa xum xuê và đồn điền ca cao trĩu quả, còn phía dưới cùng là dải bờ biển Đại Tây Dương sóng vỗ rì rào. Bé tê tê đội mũ tai bèo hào hứng bước những bước chân khám phá dọc theo dòng sông Bandama uốn lượn. Thiên nhiên nơi đây vừa kỳ vĩ, vừa màu mỡ và căng tràn nhựa sống.",
+          "to": "Bản đồ đất nước Bờ Biển Ngà hiện lên trên mô hình 3D như một bức tranh địa lý tráng lệ với diện tích 322.463 km². Phía bắc là những thảo nguyên savan ngút ngàn rải rác cây bao báp, miền trung và nam là những cánh rừng mưa sum suê và đồn điền ca cao trĩu quả, còn phía dưới cùng là dải bờ biển Đại Tây Dương sóng vỗ rì rào. Bé tê tê đội mũ tai bèo hào hứng bước những bước chân khám phá dọc theo dòng sông Bandama uốn lượn. Thiên nhiên nơi đây vừa kỳ vĩ, vừa màu mỡ và căng tràn nhựa sống.",
+          "reason": "Sửa lỗi chính tả “sum suê”."
+        }
+      ],
+      "en": [
+        {
+          "from": "Ivory Coast produces over 40% of the entire world's cocoa supply! Almost nearly every delicious chocolate bar you enjoy likely contains cocoa beans carefully grown by Ivorian farmers!",
+          "to": "Ivory Coast produces over 40% of the entire world's cocoa supply! Nearly every delicious chocolate bar you enjoy likely contains cocoa beans carefully grown by Ivorian farmers!",
+          "reason": "Remove duplicated near-synonyms “Almost nearly” from the same quantifier."
+        },
+        {
+          "from": "Bonjour! (Xin chào bằng tiếng Pháp) / I ni sogoma! (Chào buổi sáng tiếng Dioula)",
+          "to": "Bonjour! (Hello in French) / I ni sogoma! (Good morning in Dioula)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "KEN",
+      "vi": [
+        {
+          "from": "Bình minh trên thảo nguyên Kenya mở ra như một khung cảnh hoạt hình tráng lệ với quả cầu lửa mặt trời khổng lồ nhuộm vàng ươm khắp đường chân trời. Dưới bóng cây keo tán rộng acasia đặc trưng, chú sư tử con bờm xù mỉm cười tinh nghịch vẫy đuôi làm quen với chú hươu cao cổ Maasai cao kều đang vươn chiếc cổ dài ngoẵng nhấm nháp những chồi lá xanh non. Xa xa, đàn ngựa vằn sọc trắng đen và linh dương đầu bò thong thả gặm cỏ trong sương sớm. Thiên nhiên hoang dã nơi đây tràn ngập sức sống tự do và vẻ đẹp nguyên sơ diệu kỳ.",
+          "to": "Bình minh trên thảo nguyên Kenya mở ra như một khung cảnh hoạt hình tráng lệ với quả cầu lửa mặt trời khổng lồ nhuộm vàng ươm khắp đường chân trời. Dưới bóng cây keo tán rộng acacia đặc trưng, chú sư tử con bờm xù mỉm cười tinh nghịch vẫy đuôi làm quen với chú hươu cao cổ Maasai cao kều đang vươn chiếc cổ dài ngoẵng nhấm nháp những chồi lá xanh non. Xa xa, đàn ngựa vằn sọc trắng đen và linh dương đầu bò thong thả gặm cỏ trong sương sớm. Thiên nhiên hoang dã nơi đây tràn ngập sức sống tự do và vẻ đẹp nguyên sơ diệu kỳ.",
+          "reason": "Sửa lỗi đánh máy acacia; giữ nguyên tên cây và nội dung."
+        }
+      ],
+      "en": [
+        {
+          "from": "Jambo! (Xin chào tiếng Swahili) / Hakuna Matata! (Mọi chuyện đều ổn)",
+          "to": "Jambo! (Hello in Swahili) / Hakuna Matata! (Everything is fine)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "LVA",
+      "vi": [],
+      "en": [
+        {
+          "from": "Sveiki! (hoặc Labdien!)",
+          "to": "Sveiki! (or Labdien!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "LTU",
+      "vi": [],
+      "en": [
+        {
+          "from": "Labas! (Xin chào!)",
+          "to": "Labas! (Hello!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "MDV",
+      "vi": [
+        {
+          "from": "Cây dừa là loài cây quốc vương biểu tượng của đất nước Maldives, có mặt trên quốc huy và gắn bó mật thiết với cuộc sống của người dân xứ đảo. Thân dừa uốn cong duyên dáng vươn mình ra mép sóng, tàu dừa xanh mướt reo vui trong gió mậu dịch. Từ gỗ dừa để đóng thuyền Dhoni, xơ dừa bện dây thừng đến dòng nước dừa ngọt mát, cây dừa là món quà vô giá của đại dương.",
+          "to": "Cây dừa là loài cây biểu tượng quốc gia của đất nước Maldives, có mặt trên quốc huy và gắn bó mật thiết với cuộc sống của người dân xứ đảo. Thân dừa uốn cong duyên dáng vươn mình ra mép sóng, tàu dừa xanh mướt reo vui trong gió mậu dịch. Từ gỗ dừa để đóng thuyền Dhoni, xơ dừa bện dây thừng đến dòng nước dừa ngọt mát, cây dừa là món quà vô giá của đại dương.",
+          "reason": "Sửa cụm dịch hỏng “cây quốc vương”; ý “national tree” đã có ở bản Anh cùng trường."
+        }
+      ],
+      "en": [
+        {
+          "from": "Assalaamu Alaikum! / Kiheneth? (Xin chào / Bạn thế nào trong tiếng Dhivehi)",
+          "to": "Assalaamu Alaikum! / Kiheneth? (Hello / How are you in Dhivehi)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "MEX",
+      "vi": [],
+      "en": [
+        {
+          "from": "¡Hola! / ¿Cómo estás? (Xin chào / Bạn thế nào trong tiếng Tây Ban Nha)",
+          "to": "¡Hola! / ¿Cómo estás? (Hello / How are you in Spanish)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "MSR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "NPL",
+      "vi": [
+        {
+          "from": "Bức tranh khắc họa cuộc sống vui tươi, giàu tình cảm của 30,5 triệu người dân Nepal trong mùa lễ hội lớn nhất năm - Tết Dashain và Tihar. Trẻ em háo hức mặc quần áo mới, đội chiếc mũ Dhaka Topi hình chóp thêu hoa văn dệt tay sắc sảo và nhận lời chúc phúc cùng chấm đỏ Tika son trên trán từ ông bà. Khắp các ngọn đồi, những chiếc đu quay tre Ping khổng lồ đung đưa mang theo tiếng cười ròn rã của các bạn nhỏ bay lên cùng muôn cánh diều rực rỡ.",
+          "to": "Bức tranh khắc họa cuộc sống vui tươi, giàu tình cảm của 30,5 triệu người dân Nepal trong mùa lễ hội lớn nhất năm - Tết Dashain và Tihar. Trẻ em háo hức mặc quần áo mới, đội chiếc mũ Dhaka Topi hình chóp thêu hoa văn dệt tay sắc sảo và nhận lời chúc phúc cùng chấm đỏ Tika son trên trán từ ông bà. Khắp các ngọn đồi, những chiếc đu quay tre Ping khổng lồ đung đưa mang theo tiếng cười giòn giã của các bạn nhỏ bay lên cùng muôn cánh diều rực rỡ.",
+          "reason": "Sửa lỗi chính tả của cụm mô tả tiếng cười “giòn giã”."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "NGA",
+      "vi": [],
+      "en": [
+        {
+          "from": "How you dey? / Hello! (Xin chào!)",
+          "to": "How you dey? / Hello! (Hello!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "MNP",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "PAN",
+      "vi": [],
+      "en": [
+        {
+          "from": "¡Hola! ¿Qué xopa? (Xin chào! Dạo này thế nào?)",
+          "to": "¡Hola! ¿Qué xopa? (Hello! How's it going?)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "POL",
+      "vi": [
+        {
+          "from": "Nền kinh tế Ba Lan phát triển thần kỳ và năng động hàng đầu Trung Âu với sự kết hợp tuyệt vời giữa công nghệ sáng tạo và nông nghiệp chất lượng cao. Đất nước là 'thánh địa' của ngành công nghiệp sản xuất trò chơi điện tử (game video) với những studio nổi tiếng toàn cầu làm say mê hàng trăm triệu game thủ. Đồng thời, Ba Lan là 'vương quốc táo' lớn nhất châu Âu với những vườn cây trĩu quả xuất khẩu hàng triệu tấn táo đỏ giòn ngọt và sữa tươi hảo hạng đi khắp năm châu.",
+          "to": "Nền kinh tế Ba Lan phát triển thần kỳ và năng động hàng đầu Trung Âu với sự kết hợp tuyệt vời giữa công nghệ sáng tạo và nông nghiệp chất lượng cao. Đất nước là 'thánh địa' của ngành công nghiệp sản xuất trò chơi điện tử (video game) với những studio nổi tiếng toàn cầu làm say mê hàng trăm triệu game thủ. Đồng thời, Ba Lan là 'vương quốc táo' lớn nhất châu Âu với những vườn cây trĩu quả xuất khẩu hàng triệu tấn táo đỏ giòn ngọt và sữa tươi hảo hạng đi khắp năm châu.",
+          "reason": "Sửa thứ tự từ bị đảo trong thuật ngữ video game."
+        }
+      ],
+      "en": [
+        {
+          "from": "Cześć! / Dzień dobry! (Xin chào / Chúc một ngày tốt lành bằng tiếng Ba Lan)",
+          "to": "Cześć! / Dzień dobry! (Hello / Good day in Polish)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "RUS",
+      "vi": [
+        {
+          "from": "Nhà thờ chính tòa Thánh Basil trên Quảng trường Đỏ ở thủ đô Moscow hiện lên như một lâu đài kẹo ngọt bước ra từ truyện cổ tích tích xứ sở mùa đông. Chín ngọn tháp mái vòm củ hành mang hoa văn xoắn ốc rực rỡ sắc màu: xanh lam, đỏ thắm, vàng kim và xanh ngọc. Mặt đá Quảng trường Đỏ phủ lớp tuyết mỏng lấp lánh, phản chiếu ánh đèn lễ hội lung linh.",
+          "to": "Nhà thờ chính tòa Thánh Basil trên Quảng trường Đỏ ở thủ đô Moscow hiện lên như một lâu đài kẹo ngọt bước ra từ truyện cổ tích xứ sở mùa đông. Chín ngọn tháp mái vòm củ hành mang hoa văn xoắn ốc rực rỡ sắc màu: xanh lam, đỏ thắm, vàng kim và xanh ngọc. Mặt đá Quảng trường Đỏ phủ lớp tuyết mỏng lấp lánh, phản chiếu ánh đèn lễ hội lung linh.",
+          "reason": "Bỏ âm “tích” bị lặp."
+        }
+      ],
+      "en": [
+        {
+          "from": "Здравствуйте! (Zdravstvuyte! - Xin chào / Hello!)",
+          "to": "Здравствуйте! (Zdravstvuyte! - Hello!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "MAF",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "SAU",
+      "vi": [
+        {
+          "from": "Bức tranh làm bừng sáng không gian ẩm thực ấm cúng với mâm cơm Kabsa truyền thống trứ danh của Ả Rập Xê Út. Từng hạt gạo basmati dài hạt óng ánh màu vàng nghệ tây, xen lẫn thịt cừu nướng mềm mọng, hạnh nhân nướng giòn và nho khô ngọt bùi. Mùi thơm từ thảo quả, quế và chanh khô đen bốc khói nghi ngút hình trái tim, lan tỏa lòng hiếu khách nồng nhiệt của gia đình người Ả Rập.",
+          "to": "Bức tranh làm bừng sáng không gian ẩm thực ấm cúng với mâm cơm Kabsa truyền thống trứ danh của Ả Rập Xê Út. Từng hạt gạo basmati dài óng ánh màu vàng nghệ tây, xen lẫn thịt cừu nướng mềm mọng, hạnh nhân nướng giòn và nho khô ngọt bùi. Mùi thơm từ thảo quả, quế và chanh khô đen bốc khói nghi ngút hình trái tim, lan tỏa lòng hiếu khách nồng nhiệt của gia đình người Ả Rập.",
+          "reason": "Bỏ từ “hạt” bị lặp sau cụm “Từng hạt gạo basmati dài”."
+        }
+      ],
+      "en": [
+        {
+          "from": "As-salamu alaykum! (Hòa bình ở cùng bạn!)",
+          "to": "As-salamu alaykum! (Peace be with you!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "SGP",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "SOL",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "LKA",
+      "vi": [],
+      "en": [
+        {
+          "from": "Ayubowan! (ආයුබෝවන් - Chúc bạn trường thọ và an lành!)",
+          "to": "Ayubowan! (ආයුබෝවන් - May you live long and peacefully!)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    },
+    {
+      "id": "TWN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "TGO",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "TCA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GBR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "VEN",
+      "vi": [
+        {
+          "from": "Thác Angel (Salto Ángel) ở Venezuela là thác nước tự nhiên rơi tự do cao nhất thế giới với độ cao không tưởng 979 mét! Dòng nước đổ xuống từ ngọn núi bàn đá sa thạch khổng lồ Auyán-tepui, giữa đường rơi biến thành màn sương mù trắng xóa tạo nên những dải cầu vồng bảy sắc lung linh. Khung cảnh hùng vĩ này từng là nguồn cảm hứng cho thác Thác Thiên Đường trong bộ phim hoạt hình nổi tiếng 'Up'.",
+          "to": "Thác Angel (Salto Ángel) ở Venezuela là thác nước tự nhiên rơi tự do cao nhất thế giới với độ cao không tưởng 979 mét! Dòng nước đổ xuống từ ngọn núi bàn đá sa thạch khổng lồ Auyán-tepui, giữa đường rơi biến thành màn sương mù trắng xóa tạo nên những dải cầu vồng bảy sắc lung linh. Khung cảnh hùng vĩ này từng là nguồn cảm hứng cho Thác Thiên Đường trong bộ phim hoạt hình nổi tiếng 'Up'.",
+          "reason": "Bỏ từ “thác” lặp trước tên Thác Thiên Đường."
+        }
+      ],
+      "en": [
+        {
+          "from": "Welcome to Venezuela – a land where nature paints wonders on a monumental scale! Gaze up at the mystical flat-topped table mountains called 'Tepuis' piercing through clouds, which inspired Paradise Falls in 3D's hit movie 'Up'! From the edge of Auyán-tepui plunges Angel Falls, falling like a silver ribbon straight from the sky. At Lake Maracaibo, witness the breathtaking Catatumbo lightning, a natural phenomenon lighting up the night with thousands of flashes per hour. After an unforgettable journey, savor a warm, crispy Arepa corn patty packed with melted cheese and delicious fillings!",
+          "to": "Welcome to Venezuela – a land where nature paints wonders on a monumental scale! Gaze up at the mystical flat-topped table mountains called 'Tepuis' piercing through clouds, which inspired Paradise Falls in the hit movie 'Up'! From the edge of Auyán-tepui plunges Angel Falls, falling like a silver ribbon straight from the sky. At Lake Maracaibo, witness the breathtaking Catatumbo lightning, a natural phenomenon lighting up the night with thousands of flashes per hour. After an unforgettable journey, savor a warm, crispy Arepa corn patty packed with melted cheese and delicious fillings!",
+          "reason": "Remove the corrupted technical label and possessive “3D's” from the film reference."
+        },
+        {
+          "from": "¡Hola! ¿Cómo estás? (Ô-la! Cô-mô ét-tát?)",
+          "to": "¡Hola! ¿Cómo estás?",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        },
+        {
+          "from": "Angel Falls is the highest uninterrupted waterfall on Earth, dropping an astonishing 979 meters from the cliff of the Auyán-tepui mesa! Because the plunge is so immense, much of the water turns into a shimmering cloud of mist before reaching the river below, creating vibrant rainbows. This magical place inspired Paradise Falls in 's film 'Up'.",
+          "to": "Angel Falls is the highest uninterrupted waterfall on Earth, dropping an astonishing 979 meters from the cliff of the Auyán-tepui mesa! Because the plunge is so immense, much of the water turns into a shimmering cloud of mist before reaching the river below, creating vibrant rainbows. This magical place inspired Paradise Falls in the film 'Up'.",
+          "reason": "Repair a dangling possessive left without an owner; preserve the film title."
+        },
+        {
+          "from": "A grand storybook cartoon panorama of Venezuela, uniting its capital Caracas, landmark Angel Falls (Salto Ángel), wildlife Venezuelan Troupial, flora Mayflower Orchid (Cattleya mossiae), and cuisine Arepas and Pabellón Criollo platter. Welcome to Venezuela – a land where nature paints wonders on a monumental scale! Gaze up at the mystical flat-topped table mountains called 'Tepuis' piercing through clouds, which inspired Paradise Falls in 3D's hit movie 'Up'! From the edge of Auyán-tepui plunges Angel Falls, falling like a silver ribbon straight from the sky. At Lake Maracaibo, witness the breathtaking Catatumbo lightning, a natural phenomenon lighting up the night with thousands of flashes per hour. After an unforgettable journey, savor a warm, crispy Arepa corn patty packed with melted cheese and delicious fillings!",
+          "to": "A grand storybook cartoon panorama of Venezuela, uniting its capital Caracas, landmark Angel Falls (Salto Ángel), wildlife Venezuelan Troupial, flora Mayflower Orchid (Cattleya mossiae), and cuisine Arepas and Pabellón Criollo platter. Welcome to Venezuela – a land where nature paints wonders on a monumental scale! Gaze up at the mystical flat-topped table mountains called 'Tepuis' piercing through clouds, which inspired Paradise Falls in the hit movie 'Up'! From the edge of Auyán-tepui plunges Angel Falls, falling like a silver ribbon straight from the sky. At Lake Maracaibo, witness the breathtaking Catatumbo lightning, a natural phenomenon lighting up the night with thousands of flashes per hour. After an unforgettable journey, savor a warm, crispy Arepa corn patty packed with melted cheese and delicious fillings!",
+          "reason": "Remove the corrupted technical label and possessive “3D's” from the film reference."
+        }
+      ]
+    },
+    {
+      "id": "ZWE",
+      "vi": [],
+      "en": [
+        {
+          "from": "Mhoro! (Mơ-hô-rô! / Chào bạn bằng tiếng Shona)",
+          "to": "Mhoro! (Hello in Shona)",
+          "reason": "Dịch phần giải nghĩa tiếng Việt sang tiếng Anh (hoặc bỏ chú âm Việt), giữ lời chào gốc; áp dụng riêng kênh en."
+        }
+      ]
+    }
+  ]
+}

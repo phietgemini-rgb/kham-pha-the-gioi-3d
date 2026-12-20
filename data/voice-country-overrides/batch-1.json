@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "batch": 1,
+  "countries": [
+    {
+      "id": "AFG",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "AGO",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ABW",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "BGD",
+      "vi": [],
+      "en": [
+        {
+          "from": "Nomoshkar! / Assalamu Alaikum! (Xin chào!)",
+          "to": "Nomoshkar! / Assalamu Alaikum! (Hello!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "BMU",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "VGB",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "CMR",
+      "vi": [],
+      "en": [
+        {
+          "from": "Bonjour! / Hello! (Xin chào bằng tiếng Pháp và tiếng Anh)",
+          "to": "Bonjour! / Hello! (Hello in French and English)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "IOT",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "COK",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "CZE",
+      "vi": [
+        {
+          "from": "Cây đoạn (Linden) có lá hình trái tim là quốc cây tượng trưng cho tình yêu thương và sự chở che!",
+          "to": "Cây đoạn (Linden) có lá hình trái tim là cây biểu tượng quốc gia tượng trưng cho tình yêu thương và sự chở che!",
+          "reason": "Sửa cụm quốc cây bị ghép sai thứ tự từ."
+        },
+        {
+          "from": "Bức tranh khắc họa cây đoạn lá nhỏ (Lípa / Tilia cordata) - loài quốc cây thiêng liêng gắn bó với tâm hồn của người dân Slav và Cộng hòa Séc. Những chiếc lá xanh biếc có hình dáng trái tim ngọt ngào đung đưa trong gió, tỏa bóng mát che chở cho muôn loài chim chóc làm tổ. Vào đầu mùa hè, cây nở rộ những chùm hoa vàng nhạt nhỏ xíu tỏa ra hương thơm mật ong ngọt lịm khắp các con phố cổ Praha. Người Séc thường hái hoa đoạn để pha những ấm trà mật ong thơm lừng xua tan cơn cảm lạnh mùa đông. Cây đoạn là biểu tượng thiêng liêng của tình mẫu tử, lòng hiền hòa và hòa bình dân tộc.",
+          "to": "Bức tranh khắc họa cây đoạn lá nhỏ (Lípa / Tilia cordata) - loài cây biểu tượng quốc gia thiêng liêng gắn bó với tâm hồn của người dân Slav và Cộng hòa Séc. Những chiếc lá xanh biếc có hình dáng trái tim ngọt ngào đung đưa trong gió, tỏa bóng mát che chở cho muôn loài chim chóc làm tổ. Vào đầu mùa hè, cây nở rộ những chùm hoa vàng nhạt nhỏ xíu tỏa ra hương thơm mật ong ngọt lịm khắp các con phố cổ Praha. Người Séc thường hái hoa đoạn để pha những ấm trà mật ong thơm lừng xua tan cơn cảm lạnh mùa đông. Cây đoạn là biểu tượng thiêng liêng của tình mẫu tử, lòng hiền hòa và hòa bình dân tộc.",
+          "reason": "Sửa cụm quốc cây bị ghép sai thứ tự từ."
+        },
+        {
+          "from": "Bức tranh tái hiện đời sống tinh thần phong phú và tao nhã của 10,5 triệu người dân Cộng hòa Séc. Nước Séc giữ kỷ lục là quốc gia có mạng lưới thư viện công cộng dày đặc bậc nhất thế giới, nơi mỗi người dân từ nhỏ đều say mê đọc sách và thưởng thức hòa nhạc cổ điển của các nhà soạn nhạc vĩ đại như Dvořák và Smetana. Trên sân khấu múa rối gỗ truyền thống, các em nhỏ đang cùng nhau điều khiển những chú rối hiệp sĩ và công chúa bằng dây chỉ khéo léo trong tiếng cười ròn rã. Sự thông thái, tính khiêm nhường và khiếu hài hước thâm thúy là những phẩm chất đáng quý của con người nơi đây.",
+          "to": "Bức tranh tái hiện đời sống tinh thần phong phú và tao nhã của 10,5 triệu người dân Cộng hòa Séc. Nước Séc giữ kỷ lục là quốc gia có mạng lưới thư viện công cộng dày đặc bậc nhất thế giới, nơi mỗi người dân từ nhỏ đều say mê đọc sách và thưởng thức hòa nhạc cổ điển của các nhà soạn nhạc vĩ đại như Dvořák và Smetana. Trên sân khấu múa rối gỗ truyền thống, các em nhỏ đang cùng nhau điều khiển những chú rối hiệp sĩ và công chúa bằng dây chỉ khéo léo trong tiếng cười giòn giã. Sự thông thái, tính khiêm nhường và khiếu hài hước thâm thúy là những phẩm chất đáng quý của con người nơi đây.",
+          "reason": "Sửa lỗi chính tả trong cụm tiếng cười giòn giã."
+        }
+      ],
+      "en": [
+        {
+          "from": "Ahoj! / Dobrý den! (Xin chào! / Chúc ngày tốt lành!)",
+          "to": "Ahoj! / Dobrý den! (Hello! / Good day!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "TLS",
+      "vi": [
+        {
+          "from": "Nền kinh tế của Đông Timor dựa vào hai trụ cột quý giá: nguồn tài nguyên dầu khí dồi dào dưới đáy biển Timor và ngành xuất khẩu cà phê hữu cơ đặc sản vùng núi cao. Nguồn thu từ dầu khí được chính phủ quản lý cẩn trọng trong Quỹ Dầu khí Quốc gia để đầu tư xây dựng trường học, bệnh viện và đường xá hiện đại cho thế hệ tương lai. Đồng thời, hàng ngàn nông hộ vùng cao tự hào xuất khẩu cà phê sạch không hóa chất đến các quán cà phê danh tiếng khắp thế giới.",
+          "to": "Nền kinh tế của Đông Timor dựa vào hai trụ cột quý giá: nguồn tài nguyên dầu khí dồi dào dưới đáy biển Timor và ngành xuất khẩu cà phê hữu cơ đặc sản vùng núi cao. Nguồn thu từ dầu khí được chính phủ quản lý cẩn trọng trong Quỹ Dầu khí Quốc gia để đầu tư xây dựng trường học, bệnh viện và đường sá hiện đại cho thế hệ tương lai. Đồng thời, hàng ngàn nông hộ vùng cao tự hào xuất khẩu cà phê sạch không hóa chất đến các quán cà phê danh tiếng khắp thế giới.",
+          "reason": "Sửa lỗi chính tả đường xá thành đường sá."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "EST",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "FIN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "DEU",
+      "vi": [
+        {
+          "from": "Các em có biết nước Đức có tới hơn 20.000 tòa lâu đài cổ kính, nhiều đến mức nếu mỗi ngày thăm một lâu đài thì phải mất hơn 50 năm mới đi hết! Bức tranh vẽ chiếc đồng hồ cúc cu khổng lồ bằng gỗ thông chạm khắc hoa văn lá sồi và muông thú của vùng Rừng Đen. Đúng boong giờ, cánh cửa tí hon bật mở và chú chim gỗ cất tiếng gáy 'Cúc cu!' rộn rã báo giờ. Phía dưới, những mô hình lâu đài cổ tích tí hon xoay tròn trong cơn mưa bụi tiên vàng lấp lánh.",
+          "to": "Các em có biết nước Đức có tới hơn 20.000 tòa lâu đài cổ kính, nhiều đến mức nếu mỗi ngày thăm một lâu đài thì phải mất hơn 50 năm mới đi hết! Bức tranh vẽ chiếc đồng hồ cúc cu khổng lồ bằng gỗ thông chạm khắc hoa văn lá sồi và muông thú của vùng Rừng Đen. Đúng giờ, cánh cửa tí hon bật mở và chú chim gỗ cất tiếng gáy 'Cúc cu!' rộn rã báo giờ. Phía dưới, những mô hình lâu đài cổ tích tí hon xoay tròn trong cơn mưa bụi tiên vàng lấp lánh.",
+          "reason": "Bỏ tiếng boong bị chèn sai vào cụm Đúng giờ."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "GTM",
+      "vi": [],
+      "en": [
+        {
+          "from": "¡Hola! (Tiếng Tây Ban Nha) / Saqarik! (Chào buổi sáng trong tiếng Maya K'iche')",
+          "to": "¡Hola! (Spanish) / Saqarik! (Good morning in the Mayan language K'iche')",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "HMD",
+      "vi": [
+        {
+          "from": "Các bạn nhỏ cầm kính lúp ngắm nhìn những đóa Đệm rêu xanh Azorella chịu băng giá khoe sắc dưới nắng sớm.",
+          "to": "Các bạn nhỏ cầm kính lúp ngắm nhìn những thảm Đệm rêu xanh Azorella chịu băng giá khoe sắc dưới nắng sớm.",
+          "reason": "Sửa lượng từ đóa ghép sai trước Đệm rêu xanh Azorella thành thảm."
+        },
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Đảo Heard và Quần đảo McDonald: từ thủ đô Vịnh Atlas (Trạm nghiên cứu tự nhiên), danh thắng Đỉnh Mawson Peak (2.745m) – ngọn núi lửa phủ băng đang hoạt động, loài Chim cánh cụt Gentoo và Hải cẩu lông Nam Cực, đóa Đệm rêu xanh Azorella chịu băng giá đến món Nhuyễn thể Krill và cá biển lạnh (nguồn thức ăn của muông thú). Chào mừng các em đến với Đảo Heard và Quần đảo McDonald – một trong những nơi hoang sơ và thuần khiết nhất trên Trái Đất! Nơi đây hoàn toàn không có con người sinh sống, để nhường trọn vẹn không gian cho núi lửa băng Mawson Peak và hàng triệu chú chim cánh cụt.",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Đảo Heard và Quần đảo McDonald: từ thủ đô Vịnh Atlas (Trạm nghiên cứu tự nhiên), danh thắng Đỉnh Mawson Peak (2.745m) – ngọn núi lửa phủ băng đang hoạt động, loài Chim cánh cụt Gentoo và Hải cẩu lông Nam Cực, thảm Đệm rêu xanh Azorella chịu băng giá đến món Nhuyễn thể Krill và cá biển lạnh (nguồn thức ăn của muông thú). Chào mừng các em đến với Đảo Heard và Quần đảo McDonald – một trong những nơi hoang sơ và thuần khiết nhất trên Trái Đất! Nơi đây hoàn toàn không có con người sinh sống, để nhường trọn vẹn không gian cho núi lửa băng Mawson Peak và hàng triệu chú chim cánh cụt.",
+          "reason": "Sửa lượng từ đóa ghép sai trước Đệm rêu xanh Azorella thành thảm."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "IDN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ITA",
+      "vi": [
+        {
+          "from": "Một góc vườn Địa Trung Hải bừng sáng với cây Dâu Tây Thảo Mộc (Arbutus unedo) xum xuê cành lá. Điều kỳ diệu nhất là trên cùng một cành cây vừa có tán lá xanh mướt, những chùm hoa trắng muốt hình chiếc chuông tí hon, lại vừa có quả chín đỏ mọng ngọt ngào tượng trưng cho ba màu quốc kỳ Ý. Một chú thằn lằn xanh ngọc đeo kính lúp đang thích thú đếm từng quả dâu chín mọng rực rỡ dưới nắng ấm. Không gian thoang thoảng hương thơm thảo mộc và tiếng ong mật vo ve chăm chỉ.",
+          "to": "Một góc vườn Địa Trung Hải bừng sáng với cây Dâu Tây Thảo Mộc (Arbutus unedo) sum suê cành lá. Điều kỳ diệu nhất là trên cùng một cành cây vừa có tán lá xanh mướt, những chùm hoa trắng muốt hình chiếc chuông tí hon, lại vừa có quả chín đỏ mọng ngọt ngào tượng trưng cho ba màu quốc kỳ Ý. Một chú thằn lằn xanh ngọc đeo kính lúp đang thích thú đếm từng quả dâu chín mọng rực rỡ dưới nắng ấm. Không gian thoang thoảng hương thơm thảo mộc và tiếng ong mật vo ve chăm chỉ.",
+          "reason": "Sửa lỗi chính tả xum xuê thành sum suê."
+        }
+      ],
+      "en": [
+        {
+          "from": "Ciao! (Xin chào / Hello)",
+          "to": "Ciao! (Hello)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "KAZ",
+      "vi": [
+        {
+          "from": "Mời vào lều ăn bánh Baursak vàng giòn và món Beshbarmak đượm đà truyền thống!",
+          "to": "Mời vào lều ăn bánh Baursak vàng giòn và món Beshbarmak đậm đà truyền thống!",
+          "reason": "Sửa lỗi đánh máy trong cụm chỉ hương vị đậm đà."
+        },
+        {
+          "from": "Thủ đô Astana hiện lên như một thành phố trong phim khoa học viễn tưởng với những công trình kiến trúc kỳ vĩ mọc lên giữa thảo nguyên bao la. Vào mùa đông, dòng sông Ishim uốn lượn biến thành sân trượt băng tự nhiên khổng lồ lấp lánh nơi các em nhỏ thỏa thích lướt đi trong tiếng cười ròn rã. Xung quanh là Kim tự tháp Hòa bình bằng kính phản quang, trung tâm thương mại Khan Shatyr khổng lồ hình chiếc lều du mục phát sáng và đại lộ thênh thang rực rỡ ánh đèn. Astana là biểu tượng cho sức trẻ, sự đổi mới và khát vọng vươn lên mạnh mẽ của đất nước Kazakhstan.",
+          "to": "Thủ đô Astana hiện lên như một thành phố trong phim khoa học viễn tưởng với những công trình kiến trúc kỳ vĩ mọc lên giữa thảo nguyên bao la. Vào mùa đông, dòng sông Ishim uốn lượn biến thành sân trượt băng tự nhiên khổng lồ lấp lánh nơi các em nhỏ thỏa thích lướt đi trong tiếng cười giòn giã. Xung quanh là Kim tự tháp Hòa bình bằng kính phản quang, trung tâm thương mại Khan Shatyr khổng lồ hình chiếc lều du mục phát sáng và đại lộ thênh thang rực rỡ ánh đèn. Astana là biểu tượng cho sức trẻ, sự đổi mới và khát vọng vươn lên mạnh mẽ của đất nước Kazakhstan.",
+          "reason": "Sửa lỗi chính tả trong cụm tiếng cười giòn giã."
+        }
+      ],
+      "en": [
+        {
+          "from": "Sälemetsiz be! (Xin chào / Сәлеметсіз бе!)",
+          "to": "Sälemetsiz be! (Hello / Сәлеметсіз бе!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "LAO",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "LIE",
+      "vi": [],
+      "en": [
+        {
+          "from": "Grüazi! (hoặc Hoi!)",
+          "to": "Grüazi! (or Hoi!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "MYS",
+      "vi": [
+        {
+          "from": "Bạn có tưởng tượng nổi một hang động lớn đến mức nào không? Tại Vườn quốc gia Gunung Mulu ở Malaysia, hang động ngầm Sarawak Chamber sở hữu diện tích mặt sàn lên tới 166.000 mét vuông! Khoang hang này rộng và cao đến mức có thể chứa trọn vẹn 40 chiếc máy bay phản lực khổng lồ Boeing 747 xếp cánh cạnh nhau mà vẫn còn thênh thang chỗ cho đàn dơi bay lượn!",
+          "to": "Bạn có tưởng tượng nổi một hang động lớn đến mức nào không? Tại Vườn quốc gia Gunung Mulu ở Malaysia, hang động ngầm Sarawak Chamber sở hữu diện tích mặt sàn lên tới 166.000 mét vuông! Khoang hang này rộng và cao đến mức có thể chứa trọn vẹn 40 chiếc máy bay phản lực khổng lồ Boeing 747 xếp cạnh nhau mà vẫn còn thênh thang chỗ cho đàn dơi bay lượn!",
+          "reason": "Bỏ tiếng cánh chèn thừa trong cụm xếp cạnh nhau."
+        }
+      ],
+      "en": [
+        {
+          "from": "Selamat sejahtera! / Apa khabar! (Xin chào / Bạn khỏe không trong tiếng Mã Lai)",
+          "to": "Selamat sejahtera! / Apa khabar! (Hello / How are you in Malay)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "MUS",
+      "vi": [
+        {
+          "from": "Dholl Puri là vua ẩm thực đường phố của Mauritius. Bánh được làm từ bột mì nhào cùng đậu Hà Lan vàng xay nhuyễn, cán mỏng như tờ giấy rồi nướng chín trên chảo gang nóng hổi. Bên trong bánh được phết một muỗng cari đậu cari lima béo ngậy, sốt cà chua rougaille đậm đà, tương xoài chua ngọt và chút ớt cay nồng. Cầm chiếc bánh nóng hổi trên tay cắn một miếng là ngập tràn hạnh phúc.",
+          "to": "Dholl Puri là vua ẩm thực đường phố của Mauritius. Bánh được làm từ bột mì nhào cùng đậu Hà Lan vàng xay nhuyễn, cán mỏng như tờ giấy rồi nướng chín trên chảo gang nóng hổi. Bên trong bánh được phết một muỗng cà ri đậu lima béo ngậy, sốt cà chua rougaille đậm đà, tương xoài chua ngọt và chút ớt cay nồng. Cầm chiếc bánh nóng hổi trên tay cắn một miếng là ngập tràn hạnh phúc.",
+          "reason": "Sửa từ cari bị lặp làm hỏng tên món cà ri đậu lima."
+        },
+        {
+          "from": "Dholl Puri (Bánh mì dẹt đậu vàng kẹp sốt cà ri đậu cari cá và tương ớt chutney chua cay)",
+          "to": "Dholl Puri (Bánh mì dẹt đậu vàng kẹp sốt cà ri đậu, cà ri cá và tương ớt chutney chua cay)",
+          "reason": "Tách hai loại cà ri bị dính liền trong danh sách món ăn."
+        },
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Mauritius: từ thủ đô Port Louis, danh thắng Vùng đất bảy màu Chamarel & Thác Chamarel, loài Chim Dodo (Loài chim biểu tượng huyền thoại), đóa Hoa Chuông Trochetia (Trochetia boutoniana) đến món Dholl Puri (Bánh mì dẹt đậu vàng kẹp sốt cà ri đậu cari cá và tương ớt chutney chua cay). Chào mừng các bạn nhỏ đến với hòn đảo thiên đường Mauritius ở Ấn Độ Dương! Nhà văn nổi tiếng Mark Twain từng thốt lên rằng: 'Thượng đế tạo ra Mauritius trước, rồi sau đó mới lấy nó làm hình mẫu để tạo ra thiên đường!'. Nơi đây có 'Vùng đất 7 màu Chamarel' kỳ lạ, nơi cát sa mạc tự nhiên tự phân chia thành 7 sắc thái tím, đỏ, xanh, vàng rực rỡ như một chiếc cầu vồng nằm trên mặt đất. Dưới lòng biển ven bờ, ảo ảnh thị giác tạo nên một 'thác nước ngầm dưới đáy biển' ngoạn mục đến khó tin. Mauritius còn là quê hương của chú chim Dodo hiền lành trong câu chuyện Alice ở xứ sở thần tiên!",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Mauritius: từ thủ đô Port Louis, danh thắng Vùng đất bảy màu Chamarel & Thác Chamarel, loài Chim Dodo (Loài chim biểu tượng huyền thoại), đóa Hoa Chuông Trochetia (Trochetia boutoniana) đến món Dholl Puri (Bánh mì dẹt đậu vàng kẹp sốt cà ri đậu, cà ri cá và tương ớt chutney chua cay). Chào mừng các bạn nhỏ đến với hòn đảo thiên đường Mauritius ở Ấn Độ Dương! Nhà văn nổi tiếng Mark Twain từng thốt lên rằng: 'Thượng đế tạo ra Mauritius trước, rồi sau đó mới lấy nó làm hình mẫu để tạo ra thiên đường!'. Nơi đây có 'Vùng đất 7 màu Chamarel' kỳ lạ, nơi cát sa mạc tự nhiên tự phân chia thành 7 sắc thái tím, đỏ, xanh, vàng rực rỡ như một chiếc cầu vồng nằm trên mặt đất. Dưới lòng biển ven bờ, ảo ảnh thị giác tạo nên một 'thác nước ngầm dưới đáy biển' ngoạn mục đến khó tin. Mauritius còn là quê hương của chú chim Dodo hiền lành trong câu chuyện Alice ở xứ sở thần tiên!",
+          "reason": "Tách hai loại cà ri bị dính liền trong danh sách món ăn."
+        }
+      ],
+      "en": [
+        {
+          "from": "Bonzour! / Ki manier? (Xin chào / Khỏe không trong tiếng Creole Mauritius)",
+          "to": "Bonzour! / Ki manier? (Hello / How are you in Mauritian Creole)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "MNE",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "NRU",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "NER",
+      "vi": [
+        {
+          "from": "Người Tuareg sa mạc nổi tiếng với trang phục áo chùm màu chàm xanh biếc và tài cưỡi lạc đà điêu luyện.",
+          "to": "Người Tuareg sa mạc nổi tiếng với trang phục áo trùm màu chàm xanh biếc và tài cưỡi lạc đà điêu luyện.",
+          "reason": "Sửa lỗi đánh máy chùm thành trùm khi mô tả trang phục."
+        },
+        {
+          "from": "Bức tranh khắc họa hình ảnh cây keo gai Acacia dẻo dai giữa lòng sa mạc Ténéré của Niger. Với bộ rễ cắm sâu tới hơn 30 mét dưới lòng đất để tìm mạch nước ngầm, cây keo vẫn xanh tươi tốt tươi dù xung quanh chỉ toàn là cát bỏng. Tán lá xòe rộng như chiếc ô che bóng mát cho chú lạc đà con nằm nghỉ ngơi và những chú chim sẻ ríu rít ca hát trên cành.",
+          "to": "Bức tranh khắc họa hình ảnh cây keo gai Acacia dẻo dai giữa lòng sa mạc Ténéré của Niger. Với bộ rễ cắm sâu tới hơn 30 mét dưới lòng đất để tìm mạch nước ngầm, cây keo vẫn xanh tươi dù xung quanh chỉ toàn là cát bỏng. Tán lá xòe rộng như chiếc ô che bóng mát cho chú lạc đà con nằm nghỉ ngơi và những chú chim sẻ ríu rít ca hát trên cành.",
+          "reason": "Bỏ cụm tốt tươi chèn lặp làm hỏng lời kể."
+        }
+      ],
+      "en": [
+        {
+          "from": "Sannu! / Bonjour! (Xin chào!)",
+          "to": "Sannu! / Bonjour! (Hello!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "CYN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "PSX",
+      "vi": [
+        {
+          "from": "Chú chim nhỏ rực rỡ với bộ lông óng ánh ánh xanh tím bay lượn tìm mật ngọt trên hoa dại.",
+          "to": "Chú chim nhỏ rực rỡ với bộ lông óng ánh xanh tím bay lượn tìm mật ngọt trên hoa dại.",
+          "reason": "Bỏ tiếng ánh bị lặp liên tiếp khi mô tả bộ lông."
+        }
+      ],
+      "en": [
+        {
+          "from": "Marhaban! (مرحباً - Xin chào bằng tiếng Ả Rập)",
+          "to": "Marhaban! (مرحباً - Hello in Arabic)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "PCN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ROU",
+      "vi": [
+        {
+          "from": "Đừng sợ ma ca rồng nhé, lâu đài của tớ chỉ toàn truyện cổ tích diệu kỳ thôi!",
+          "to": "Đừng sợ ma cà rồng nhé, lâu đài của tớ chỉ toàn truyện cổ tích diệu kỳ thôi!",
+          "reason": "Khôi phục dấu huyền bị thiếu trong từ ma cà rồng."
+        }
+      ],
+      "en": [
+        {
+          "from": "Bună ziua! (Xin chào / Hello!)",
+          "to": "Bună ziua! (Hello!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "LCA",
+      "vi": [
+        {
+          "from": "Hai ngọn núi sinh đôi lửa Pitons (Gros Piton & Petit Piton - Di sản UNESCO)",
+          "to": "Hai ngọn núi lửa sinh đôi Pitons (Gros Piton & Petit Piton - Di sản UNESCO)",
+          "reason": "Sửa thứ tự từ bị đảo làm hỏng cụm núi lửa sinh đôi."
+        },
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Saint Lucia: từ thủ đô Castries, danh thắng Hai ngọn núi sinh đôi lửa Pitons (Gros Piton & Petit Piton - Di sản UNESCO), loài Vẹt Saint Lucia (Jacquot - loài quốc điểu cầu vồng quý hiếm), đóa Hoa Hồng và Hoa Cúc Marguerite (đại diện cho hai hội hoa truyền thống) đến món Chuối xanh luộc ăn kèm cá tuyết muối xào ớt chuông (Green Fig and Saltfish). Chào các bạn nhỏ! Hãy ngước nhìn lên bầu trời Saint Lucia, nơi hai ngọn núi xanh hình kim tự tháp kỳ vĩ mang tên 'The Pitons' vươn thẳng đứng lên từ mặt biển xanh biếc! Hòn đảo này đặc biệt đến mức có một 'ngọn núi lửa có thể lái xe vào' tại Soufrière, nơi những hồ bùn khoáng nóng bốc khói nghi ngút. Trong khu rừng nhiệt đới bạt ngàn, chú vẹt Jacquot với bộ lông bảy sắc cầu vồng lấp lánh đang cất tiếng hót vui tươi chào đón bạn đến hòn đảo bình yên và diệu kỳ!",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Saint Lucia: từ thủ đô Castries, danh thắng Hai ngọn núi lửa sinh đôi Pitons (Gros Piton & Petit Piton - Di sản UNESCO), loài Vẹt Saint Lucia (Jacquot - loài quốc điểu cầu vồng quý hiếm), đóa Hoa Hồng và Hoa Cúc Marguerite (đại diện cho hai hội hoa truyền thống) đến món Chuối xanh luộc ăn kèm cá tuyết muối xào ớt chuông (Green Fig and Saltfish). Chào các bạn nhỏ! Hãy ngước nhìn lên bầu trời Saint Lucia, nơi hai ngọn núi xanh hình kim tự tháp kỳ vĩ mang tên 'The Pitons' vươn thẳng đứng lên từ mặt biển xanh biếc! Hòn đảo này đặc biệt đến mức có một 'ngọn núi lửa có thể lái xe vào' tại Soufrière, nơi những hồ bùn khoáng nóng bốc khói nghi ngút. Trong khu rừng nhiệt đới bạt ngàn, chú vẹt Jacquot với bộ lông bảy sắc cầu vồng lấp lánh đang cất tiếng hót vui tươi chào đón bạn đến hòn đảo bình yên và diệu kỳ!",
+          "reason": "Sửa thứ tự từ bị đảo làm hỏng cụm núi lửa sinh đôi."
+        }
+      ],
+      "en": [
+        {
+          "from": "Bonjou! (Tiếng Creole - Xin chào / Hello!)",
+          "to": "Bonjou! (Creole - Hello!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "STP",
+      "vi": [
+        {
+          "from": "Bức tranh đưa các em đến tham quan đồn điền ca cao cổ truyền, nơi quốc đảo São Tomé được tôn vinh với danh hiệu 'Đảo Sô-cô-la'. Những hạt ca cao hữu cơ hạt tròn mây mẩy được phơi trải đều trên các sàn gỗ dưới ánh nắng vàng ươm để đạt được hương vị hảo hạng nhất. Xa xa là xưởng chế biến thủ công với những thanh socola đen nguyên chất bóng loáng được bọc giấy bạc rực rỡ, sẵn sàng mang vị ngọt thơm lừng đi khắp năm châu bốn biển.",
+          "to": "Bức tranh đưa các em đến tham quan đồn điền ca cao cổ truyền, nơi quốc đảo São Tomé được tôn vinh với danh hiệu 'Đảo Sô-cô-la'. Những hạt ca cao hữu cơ tròn mẩy được phơi trải đều trên các sàn gỗ dưới ánh nắng vàng ươm để đạt được hương vị hảo hạng nhất. Xa xa là xưởng chế biến thủ công với những thanh socola đen nguyên chất bóng loáng được bọc giấy bạc rực rỡ, sẵn sàng mang vị ngọt thơm lừng đi khắp năm châu bốn biển.",
+          "reason": "Bỏ từ hạt bị lặp và tiếng mây chèn sai vào cụm tròn mẩy."
+        },
+        {
+          "from": "Bức tranh vẽ thành phố cảng São Tomé xinh đẹp nằm hiền hòa bên bờ vịnh biển xanh ngắt. Những ngôi nhà mái ngói đỏ mang phong cách kiến trúc Bồ Đào Nha cổ kính được sơn màu vàng chanh, hồng phấn và xanh ngọc nổi bật dưới bóng dừa nghiêng bóng. Trên bến cảng, những chiếc thuyền gỗ sơn sọc đỏ vàng của ngư dân đang cập bến mang về những mẻ cá tươi ngon, tạo nên bức tranh làng chài thanh bình và rộn rã tiếng cười.",
+          "to": "Bức tranh vẽ thành phố cảng São Tomé xinh đẹp nằm hiền hòa bên bờ vịnh biển xanh ngắt. Những ngôi nhà mái ngói đỏ mang phong cách kiến trúc Bồ Đào Nha cổ kính được sơn màu vàng chanh, hồng phấn và xanh ngọc nổi bật dưới bóng dừa nghiêng. Trên bến cảng, những chiếc thuyền gỗ sơn sọc đỏ vàng của ngư dân đang cập bến mang về những mẻ cá tươi ngon, tạo nên bức tranh làng chài thanh bình và rộn rã tiếng cười.",
+          "reason": "Bỏ tiếng bóng bị lặp thừa ở cuối cụm mô tả."
+        },
+        {
+          "from": "Các bạn nhỏ São Tomé đeo mặt nạ rực rỡ, vừa gõ trống vừa nhảy múa điệu Tchiloli truyền thống sôi động dưới bóng mát râm ran.",
+          "to": "Các bạn nhỏ São Tomé đeo mặt nạ rực rỡ, vừa gõ trống vừa nhảy múa điệu Tchiloli truyền thống sôi động dưới bóng cây râm mát.",
+          "reason": "Sửa cụm râm ran dùng nhầm làm hỏng mô tả bóng cây râm mát."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SLE",
+      "vi": [
+        {
+          "from": "Bức tranh khắc họa vẻ đẹp tâm hồn lạc quan và tình yêu bóng đá nồng nàn của 8,6 triệu người dân Sierra Leone. Trên bãi biển Lumley lộng gió, các bạn nhỏ chân trần rê bóng điêu luyện trên nền cát vàng óng ánh ánh hoàng hôn. Những nụ cười tươi rói, tiếng cười giòn tan hòa vào tiếng sóng biển vỗ rì rào, thể hiện tinh thần kiên cường, vượt qua mọi thử thách để hướng tới một tương lai tươi sáng.",
+          "to": "Bức tranh khắc họa vẻ đẹp tâm hồn lạc quan và tình yêu bóng đá nồng nàn của 8,6 triệu người dân Sierra Leone. Trên bãi biển Lumley lộng gió, các bạn nhỏ chân trần rê bóng điêu luyện trên nền cát vàng óng ánh dưới ánh hoàng hôn. Những nụ cười tươi rói, tiếng cười giòn tan hòa vào tiếng sóng biển vỗ rì rào, thể hiện tinh thần kiên cường, vượt qua mọi thử thách để hướng tới một tương lai tươi sáng.",
+          "reason": "Sửa cụm ánh ánh bị ghép lặp thiếu từ nối trong lời kể."
+        }
+      ],
+      "en": [
+        {
+          "from": "Kusheh! (Xin chào trong tiếng Krio) / Hello!",
+          "to": "Kusheh! (Hello in Krio) / Hello!",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "SOM",
+      "vi": [],
+      "en": [
+        {
+          "from": "Iska warran! (Chào bạn, mọi chuyện thế nào!)",
+          "to": "Iska warran! (Hello, how is everything!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "ESP",
+      "vi": [],
+      "en": [
+        {
+          "from": "¡Hola! (Xin chào!)",
+          "to": "¡Hola! (Hello!)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "SYR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GMB",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "TKM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ARE",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "VAT",
+      "vi": [],
+      "en": [
+        {
+          "from": "Salve! (Trong tiếng Latinh) / Ciao! (Tiếng Ý)",
+          "to": "Salve! (In Latin) / Ciao! (Italian)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    },
+    {
+      "id": "ZMB",
+      "vi": [
+        {
+          "from": "Đại bàng cá châu Phi là loài chim biểu tượng quốc gia kiêng hãnh của Zambia, xuất hiện trang trọng trên quốc kỳ và quốc huy. Với chiếc đầu màu trắng tinh khôi tương phản với bộ lông màu nâu hạt dẻ ấm áp, chú có đôi mắt sắc bén và cặp móng vuốt dũng mãnh. Tiếng kêu vang lừng đanh thép của chú vọng qua các hẻm vực sông Zambezi được ví như khúc ca tự do của thiên nhiên hoang dã.",
+          "to": "Đại bàng cá châu Phi là loài chim biểu tượng quốc gia kiêu hãnh của Zambia, xuất hiện trang trọng trên quốc kỳ và quốc huy. Với chiếc đầu màu trắng tinh khôi tương phản với bộ lông màu nâu hạt dẻ ấm áp, chú có đôi mắt sắc bén và cặp móng vuốt dũng mãnh. Tiếng kêu vang lừng đanh thép của chú vọng qua các hẻm vực sông Zambezi được ví như khúc ca tự do của thiên nhiên hoang dã.",
+          "reason": "Sửa lỗi đánh máy kiêng hãnh thành kiêu hãnh."
+        }
+      ],
+      "en": [
+        {
+          "from": "Muli bwanji! (Mu-li bơ-oan-ji! / Chào bạn bằng tiếng Nyanja)",
+          "to": "Muli bwanji! (A greeting in Nyanja)",
+          "reason": "Dịch chú giải tiếng Việt bị lẫn vào bản Anh; giữ nguyên lời chào bản địa và chữ viết gốc, không tạo phiên âm suy đoán."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+.runtime/
+assets/tts_cache/
+assets/tts_config.json
+OUTPUT/
+scratch/
+_ANTIGRAVITY_DATA/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

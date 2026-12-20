@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "batch": 5,
+  "countries": [
+    {
+      "id": "ASM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ARG",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "AZE",
+      "vi": [
+        {
+          "from": "Bé nông dân ôm trái lựu khổng lồ mọng nước đứng cạnh dàn khoan dầu Caspi sáng lấp lánh như lâu đài ánh sáng.",
+          "to": "Bé nông dân ôm trái lựu khổng lồ mọng nước đứng cạnh giàn khoan dầu Caspi sáng lấp lánh như lâu đài ánh sáng.",
+          "reason": "Sửa chính tả dàn khoan thành giàn khoan."
+        }
+      ],
+      "en": [
+        {
+          "from": "A cheerful little chef scoops steaming golden saffron Plov beside a platter of diamond-shaped diamond Pakhlava pastries dripping with sweet syrup.",
+          "to": "A cheerful little chef scoops steaming golden saffron Plov beside a platter of diamond-shaped Pakhlava pastries dripping with sweet syrup.",
+          "reason": "Bỏ từ diamond bị lặp ngay sau diamond-shaped."
+        }
+      ]
+    },
+    {
+      "id": "BLZ",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "BWA",
+      "vi": [],
+      "en": [
+        {
+          "from": "The cartoon portrays Botswana's territory as an expansive treasure map stretching across the Kalahari desert and the lush Okavango swamp. A cute young ranger wearing a safari safari hat drives a miniature yellow off-road jeep across varied terrain. Mighty herds of elephants and nimble antelopes roam across the wide expanse, showcasing the immense scale of this wilderness paradise.",
+          "to": "The cartoon portrays Botswana's territory as an expansive treasure map stretching across the Kalahari desert and the lush Okavango swamp. A cute young ranger wearing a safari hat drives a miniature yellow off-road jeep across varied terrain. Mighty herds of elephants and nimble antelopes roam across the wide expanse, showcasing the immense scale of this wilderness paradise.",
+          "reason": "Bỏ từ safari bị lặp liên tiếp."
+        }
+      ]
+    },
+    {
+      "id": "BDI",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "CAF",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "COL",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "CUW",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "DMA",
+      "vi": [
+        {
+          "from": "Thổ Dân Kalinago & Nghệ Thuật Đan Thuyền Độc Mộc",
+          "to": "Thổ Dân Kalinago & Nghệ Thuật Đẽo Thuyền Độc Mộc",
+          "reason": "Sửa nhầm động từ đan thành đẽo cho thuyền độc mộc; phần mô tả cùng thẻ đã ghi đẽo từ thân cây."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "GNQ",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "FRO",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GAB",
+      "vi": [
+        {
+          "from": "Bức tranh khắc họa tình yêu thiên nhiên sâu sắc của 2,35 triệu người dân Gabon. Dù dân số không quá đông đúc, mỗi người dân nơi đây từ nhỏ đã được giáo dục ý thức bảo vệ môi trường và trân quý từng gốc cây ngọn cỏ. Trong tranh, các bạn nhỏ đang cùng các kiểm lâm viên vui vẻ tưới nước cho những cây giống Okoumé và bơ cọ con trong vườn ươm cộng đồng. Những chú khỉ nhỏ chuyền cành bên trên tò mò ngó xuống với ánh mắt thân thiện. Tinh thần trách nhiệm với hành tinh xanh đã biến người dân Gabon thành những đại sứ môi trường mẫu mực trên thế giới.",
+          "to": "Bức tranh khắc họa tình yêu thiên nhiên sâu sắc của 2,35 triệu người dân Gabon. Dù dân số không quá đông đúc, mỗi người dân nơi đây từ nhỏ đã được giáo dục ý thức bảo vệ môi trường và trân quý từng gốc cây ngọn cỏ. Trong tranh, các bạn nhỏ đang cùng các kiểm lâm viên vui vẻ tưới nước cho những cây giống Okoumé và cọ con trong vườn ươm cộng đồng. Những chú khỉ nhỏ chuyền cành bên trên tò mò ngó xuống với ánh mắt thân thiện. Tinh thần trách nhiệm với hành tinh xanh đã biến người dân Gabon thành những đại sứ môi trường mẫu mực trên thế giới.",
+          "reason": "Bỏ từ bơ lọt vào cụm chỉ cây cọ con đang được tưới trong vườn ươm."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "GRD",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "GUY",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "ISL",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "IMN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "JEY",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "KWT",
+      "vi": [
+        {
+          "from": "Vào những buổi chiều gió mát, con đường đi dạo ven biển Arabian Gulf Road ngập tràn không khí vui tươi, nhộn nhịp của các gia đình người Kuwait bản địa và cộng đồng quốc tế đến từ khắp năm châu. Với dân số khoảng 4,85 triệu người, Kuwait là một xã hội đa văn hóa cởi mở, nơi mọi người cùng chung tay đóng góp cho sự phát triển phồn vinh. Các em nhỏ tung tăng ăn kem ốc quế, thả những cánh diều khổng lồ rực rỡ sắc màu bay lượn đón gió biển trong tiếng cười ròn rã. Sự an toàn, thịnh vượng và môi trường sống thân thiện biến nơi đây thành mái nhà hạnh phúc cho muôn người.",
+          "to": "Vào những buổi chiều gió mát, con đường đi dạo ven biển Arabian Gulf Road ngập tràn không khí vui tươi, nhộn nhịp của các gia đình người Kuwait bản địa và cộng đồng quốc tế đến từ khắp năm châu. Với dân số khoảng 4,85 triệu người, Kuwait là một xã hội đa văn hóa cởi mở, nơi mọi người cùng chung tay đóng góp cho sự phát triển phồn vinh. Các em nhỏ tung tăng ăn kem ốc quế, thả những cánh diều khổng lồ rực rỡ sắc màu bay lượn đón gió biển trong tiếng cười rộn rã. Sự an toàn, thịnh vượng và môi trường sống thân thiện biến nơi đây thành mái nhà hạnh phúc cho muôn người.",
+          "reason": "Sửa lỗi dấu trong ròn rã thành rộn rã."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "LBR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "MDG",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "MHL",
+      "vi": [],
+      "en": [
+        {
+          "from": "Nestled in shady canopies across the Marshall Islands, the Purple-capped Fruit Dove perches like a living gem of Pacific nature. Its glossy emerald plumage blends softly with lush leaves, highlighted by a majestic violet-purple crown and bright golden beak. Munched on wild sweet berries, this lovely dove coos soft melodic tunes that soothe the ocean breeze.",
+          "to": "Nestled in shady canopies across the Marshall Islands, the Purple-capped Fruit Dove perches like a living gem of Pacific nature. Its glossy emerald plumage blends softly with lush leaves, highlighted by a majestic violet-purple crown and bright golden beak. Munching on wild sweet berries, this lovely dove coos soft melodic tunes that soothe the ocean breeze.",
+          "reason": "Sửa dạng từ Munched thành Munching cho hành động chú chim đang ăn quả."
+        },
+        {
+          "from": "The Marshall Islands comprises 29 circular coral atolls and 5 isolated islands with a land footprint of just 181 square kilometers. However, these atolls are scattered across nearly 2 million square kilometers of open Pacific ocean! Each atoll acts as a natural marine metropolis, sheltering calm blue lagoons and thriving coral gardens teaming with sea life.",
+          "to": "The Marshall Islands comprises 29 circular coral atolls and 5 isolated islands with a land footprint of just 181 square kilometers. However, these atolls are scattered across nearly 2 million square kilometers of open Pacific ocean! Each atoll acts as a natural marine metropolis, sheltering calm blue lagoons and thriving coral gardens teeming with sea life.",
+          "reason": "Sửa từ đồng âm sai nghĩa teaming thành teeming, nghĩa là đầy ắp sinh vật biển."
+        }
+      ]
+    },
+    {
+      "id": "MCO",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "MMR",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "NZL",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "PRK",
+      "vi": [
+        {
+          "from": "Bức tranh khắc họa nét độc đáo của xã hội Triều Tiên - một trong những cộng đồng dân tộc thuần nhất nhất trên thế giới về văn hóa và ngôn ngữ. Trong ngày hội mừng lúa mới, các em nhỏ cùng nhau biểu diễn điệu múa dân gian Pungmul. Bạn nhỏ đội chiếc mũ Sangmo có dải ruy băng dài xoay tít thành những vòng tròn lụa trắng trên không trung, hòa cùng tiếng trống đồng hồ Janggu rộn rã tưng bừng.",
+          "to": "Bức tranh khắc họa nét độc đáo của xã hội Triều Tiên - một trong những cộng đồng dân tộc thuần nhất trên thế giới về văn hóa và ngôn ngữ. Trong ngày hội mừng lúa mới, các em nhỏ cùng nhau biểu diễn điệu múa dân gian Pungmul. Bạn nhỏ đội chiếc mũ Sangmo có dải ruy băng dài xoay tít thành những vòng tròn lụa trắng trên không trung, hòa cùng tiếng trống đồng hồ Janggu rộn rã tưng bừng.",
+          "reason": "Bỏ từ nhất lặp gây hỏng cụm thuần nhất."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "PAK",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "PER",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "QAT",
+      "vi": [
+        {
+          "from": "Các bạn nhỏ từ khắp các châu lục cùng khoác vai nhau trên sân vận động hiện đại, tung quả bóng bóng đá hoạt hình lên không trung.",
+          "to": "Các bạn nhỏ từ khắp các châu lục cùng khoác vai nhau trên sân vận động hiện đại, tung quả bóng đá hoạt hình lên không trung.",
+          "reason": "Bỏ từ bóng bị lặp liên tiếp."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SHN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "WSM",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "SYC",
+      "vi": [
+        {
+          "from": "Nằm giữa đại dương Ấn Độ Dương trong vắt như pha lê, Seychelles như một khu vườn cổ tích bước ra từ giấc mơ. Nơi đây là vương quốc của những cụ rùa khổng lồ Aldabra hiền lành, có những cụ rùa đã hơn 150 tuổi vẫn chậm rãi dạo bước gặm lá non dưới bóng mát râm ran. Dọc bờ biển, những khối đá hoa cương xám khổng lồ được sóng vỗ mài nhẵn nhụi thành những tác phẩm điêu khắc kỳ diệu. Trẻ em Seychelles lớn lên cùng biển xanh và rạn san hô rực rỡ sắc màu, luôn tự hào là những hiệp sĩ tí hon bảo vệ thiên nhiên trong lành.",
+          "to": "Nằm giữa đại dương Ấn Độ Dương trong vắt như pha lê, Seychelles như một khu vườn cổ tích bước ra từ giấc mơ. Nơi đây là vương quốc của những cụ rùa khổng lồ Aldabra hiền lành, có những cụ rùa đã hơn 150 tuổi vẫn chậm rãi dạo bước gặm lá non dưới bóng cây râm mát. Dọc bờ biển, những khối đá hoa cương xám khổng lồ được sóng vỗ mài nhẵn nhụi thành những tác phẩm điêu khắc kỳ diệu. Trẻ em Seychelles lớn lên cùng biển xanh và rạn san hô rực rỡ sắc màu, luôn tự hào là những hiệp sĩ tí hon bảo vệ thiên nhiên trong lành.",
+          "reason": "Sửa nhầm cụm râm ran chỉ âm thanh trong lời kể về bóng cây che mát."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SVN",
+      "vi": [
+        {
+          "from": "Tại xứ sở Slovenia trong lành, có một chiếc hồ nước màu ngọc bích êm đềm mang tên Hồ Bled. Giữa lòng hồ là một hòn đảo nhỏ xinh xắn với ngôi nhà thờ cổ tích; tương truyền ai chèo chiếc thuyền gỗ truyền thống Pletna đến đây và kéo sợi chuông ước nguyện ba lần thì những ước mơ trong sáng nhất đều sẽ hóa thành hiện thực! Ở thủ đô Ljubljana xinh đẹp, những bức tượng Rồng xanh hiền từ dang rộng cánh bảo vệ thành phố. Người dân Slovenia luôn nâng niu từng chú ong chăm chỉ, giữ cho dòng nước luôn trong veo và những cánh rừng xanh mãi ngút ngàn.",
+          "to": "Tại xứ sở Slovenia trong lành, có một chiếc hồ nước màu ngọc bích êm đềm mang tên Hồ Bled. Giữa lòng hồ là một hòn đảo nhỏ xinh xắn với ngôi nhà thờ cổ tích; tương truyền ai chèo chiếc thuyền gỗ truyền thống Pletna đến đây và kéo dây chuông ước nguyện ba lần thì những ước mơ trong sáng nhất đều sẽ hóa thành hiện thực! Ở thủ đô Ljubljana xinh đẹp, những bức tượng Rồng xanh hiền từ dang rộng cánh bảo vệ thành phố. Người dân Slovenia luôn nâng niu từng chú ong chăm chỉ, giữ cho dòng nước luôn trong veo và những cánh rừng xanh mãi ngút ngàn.",
+          "reason": "Sửa cụm thiếu từ chỉ vật được kéo để rung chuông; cùng thẻ dùng đúng dây chuông ở characterAction."
+        },
+        {
+          "from": "Kéo sợi chuông ước nguyện ba lần thì mọi ước mơ trong sáng sẽ thành hiện thực!",
+          "to": "Kéo dây chuông ước nguyện ba lần thì mọi ước mơ trong sáng sẽ thành hiện thực!",
+          "reason": "Sửa cụm thiếu từ chỉ vật được kéo để rung chuông; cùng thẻ dùng đúng dây chuông ở characterAction."
+        },
+        {
+          "from": "Bức tranh tái hiện khung cảnh hồ băng Bled đẹp như trong tranh vẽ – biểu tượng du lịch kỳ vĩ của Slovenia. Giữa lòng hồ nước màu xanh ngọc bích trong veo là một hòn đảo nhỏ hình giọt lệ với ngôi nhà thờ cổ kính mang tháp chuông vươn cao. 99 bậc thang đá uốn lượn dẫn từ bến thuyền gỗ Pletna lên đỉnh đảo. Tương truyền ai đến đây kéo sợi chuông ước nguyện ngân vang thì những điều ước lương thiện nhất đều sẽ trở thành hiện thực dưới sự chứng kiến của dãy núi Julian Alps tuyết trắng hùng vĩ.",
+          "to": "Bức tranh tái hiện khung cảnh hồ băng Bled đẹp như trong tranh vẽ – biểu tượng du lịch kỳ vĩ của Slovenia. Giữa lòng hồ nước màu xanh ngọc bích trong veo là một hòn đảo nhỏ hình giọt lệ với ngôi nhà thờ cổ kính mang tháp chuông vươn cao. 99 bậc thang đá uốn lượn dẫn từ bến thuyền gỗ Pletna lên đỉnh đảo. Tương truyền ai đến đây kéo dây chuông ước nguyện ngân vang thì những điều ước lương thiện nhất đều sẽ trở thành hiện thực dưới sự chứng kiến của dãy núi Julian Alps tuyết trắng hùng vĩ.",
+          "reason": "Sửa cụm thiếu từ chỉ vật được kéo để rung chuông; cùng thẻ dùng đúng dây chuông ở characterAction."
+        },
+        {
+          "from": "Bức tranh hoạt hình tổng hợp hành trình khám phá Slovenia: từ thủ đô Ljubljana, danh thắng Hồ Bled thơ mộng với nhà thờ trên đảo nhỏ & Lâu đài vách đá Predjama, loài Ong mật Carniolan & Kỳ giông mù Proteus ('Con non của Rồng'), đóa Hoa cẩm chướng đỏ Carniola & Cây sồi râm mát đến món Bánh kem phồng Blejska kremšnita & Bánh cuộn hạt óc chó Potica. Tại xứ sở Slovenia trong lành, có một chiếc hồ nước màu ngọc bích êm đềm mang tên Hồ Bled. Giữa lòng hồ là một hòn đảo nhỏ xinh xắn với ngôi nhà thờ cổ tích; tương truyền ai chèo chiếc thuyền gỗ truyền thống Pletna đến đây và kéo sợi chuông ước nguyện ba lần thì những ước mơ trong sáng nhất đều sẽ hóa thành hiện thực! Ở thủ đô Ljubljana xinh đẹp, những bức tượng Rồng xanh hiền từ dang rộng cánh bảo vệ thành phố. Người dân Slovenia luôn nâng niu từng chú ong chăm chỉ, giữ cho dòng nước luôn trong veo và những cánh rừng xanh mãi ngút ngàn.",
+          "to": "Bức tranh hoạt hình tổng hợp hành trình khám phá Slovenia: từ thủ đô Ljubljana, danh thắng Hồ Bled thơ mộng với nhà thờ trên đảo nhỏ & Lâu đài vách đá Predjama, loài Ong mật Carniolan & Kỳ giông mù Proteus ('Con non của Rồng'), đóa Hoa cẩm chướng đỏ Carniola & Cây sồi râm mát đến món Bánh kem phồng Blejska kremšnita & Bánh cuộn hạt óc chó Potica. Tại xứ sở Slovenia trong lành, có một chiếc hồ nước màu ngọc bích êm đềm mang tên Hồ Bled. Giữa lòng hồ là một hòn đảo nhỏ xinh xắn với ngôi nhà thờ cổ tích; tương truyền ai chèo chiếc thuyền gỗ truyền thống Pletna đến đây và kéo dây chuông ước nguyện ba lần thì những ước mơ trong sáng nhất đều sẽ hóa thành hiện thực! Ở thủ đô Ljubljana xinh đẹp, những bức tượng Rồng xanh hiền từ dang rộng cánh bảo vệ thành phố. Người dân Slovenia luôn nâng niu từng chú ong chăm chỉ, giữ cho dòng nước luôn trong veo và những cánh rừng xanh mãi ngút ngàn.",
+          "reason": "Sửa cụm thiếu từ chỉ vật được kéo để rung chuông; cùng thẻ dùng đúng dây chuông ở characterAction."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "KOR",
+      "vi": [
+        {
+          "from": "Diện tích đất nước Hàn Quốc trải rộng 100.431 km² trên phần phía nam của bán đảo Triều Tiên với ba mặt giáp biển. Hơn 70% địa hình là đồi núi trập trùng tạo nên bốn mùa xuân hạ thu đông thay áo cho thiên nhiên vô cùng kỳ ảo. Phía cực nam là đảo ngọc Jeju với tượng đá Harubang ngộ nghĩnh và đỉnh núi lửa lửa Hallasan hùng vĩ. Tấm bản đồ hoạt hình 3D rực rỡ mời gọi các em cùng bay lượn ngắm nhìn vẻ đẹp trù phú của đất nước xinh đẹp này.",
+          "to": "Diện tích đất nước Hàn Quốc trải rộng 100.431 km² trên phần phía nam của bán đảo Triều Tiên với ba mặt giáp biển. Hơn 70% địa hình là đồi núi trập trùng tạo nên bốn mùa xuân hạ thu đông thay áo cho thiên nhiên vô cùng kỳ ảo. Phía cực nam là đảo ngọc Jeju với tượng đá Harubang ngộ nghĩnh và đỉnh núi lửa Hallasan hùng vĩ. Tấm bản đồ hoạt hình 3D rực rỡ mời gọi các em cùng bay lượn ngắm nhìn vẻ đẹp trù phú của đất nước xinh đẹp này.",
+          "reason": "Bỏ từ lửa bị lặp liên tiếp."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SWE",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "THA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "TUN",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "UGA",
+      "vi": [],
+      "en": []
+    },
+    {
+      "id": "UZB",
+      "vi": [
+        {
+          "from": "Diện tích 447.400 km² của Uzbekistan trải dài từ sa mạc cát đỏ Kyzylkum đến thung lũng Fergana màu mỡ cây trái xum xuê. Dòng sông Amu Darya và Syr Darya như hai cánh tay mẹ hiền bồi đắp phù sa nuôi dưỡng những ốc đảo ngàn năm tuổi. Trên dải đất ấy, những đoàn lạc đà cổ xưa nay nhường bước cho đoàn tàu cao tốc hiện đại lướt êm như bay.",
+          "to": "Diện tích 447.400 km² của Uzbekistan trải dài từ sa mạc cát đỏ Kyzylkum đến thung lũng Fergana màu mỡ cây trái sum suê. Dòng sông Amu Darya và Syr Darya như hai cánh tay mẹ hiền bồi đắp phù sa nuôi dưỡng những ốc đảo ngàn năm tuổi. Trên dải đất ấy, những đoàn lạc đà cổ xưa nay nhường bước cho đoàn tàu cao tốc hiện đại lướt êm như bay.",
+          "reason": "Sửa chính tả xum xuê thành sum suê."
+        }
+      ],
+      "en": []
+    },
+    {
+      "id": "SAH",
+      "vi": [],
+      "en": []
+    }
+  ]
+}
