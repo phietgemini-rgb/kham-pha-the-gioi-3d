@@ -794,20 +794,47 @@
     loadImageCached(url, cacheMap) {
       if (!url) return Promise.resolve(null);
       if (cacheMap.has(url)) {
-        return Promise.resolve(cacheMap.get(url));
+        const hit = cacheMap.get(url);
+        // LRU touch giữ các ảnh đang xem gần nhất
+        cacheMap.delete(url);
+        cacheMap.set(url, hit);
+        return Promise.resolve(hit);
       }
       return new Promise(resolve => {
         const img = new Image();
+        img.decoding = 'async';
         if (/^https?:\/\//i.test(url)) {
           img.crossOrigin = 'anonymous';
         }
         img.onload = () => {
           cacheMap.set(url, img);
+          if (cacheMap === this.cardImgCache && cacheMap.size > 48) {
+            const oldestKey = cacheMap.keys().next().value;
+            if (oldestKey) cacheMap.delete(oldestKey);
+          }
           resolve(img);
         };
         img.onerror = () => resolve(null);
         img.src = url;
       });
+    }
+
+    preloadCountryCards(country) {
+      if (!country || !country.id) return;
+      const run = () => {
+        const priorityKeys = ['story', 'funFact', 'animal', 'landmark', 'food', 'plant'];
+        priorityKeys.forEach(k => {
+          const { primaryPath } = this.getCardImagePaths(country, k);
+          if (primaryPath && !this.cardImgCache.has(primaryPath)) {
+            this.loadImageCached(primaryPath, this.cardImgCache);
+          }
+        });
+      };
+      if (typeof requestIdleCallback === 'function') {
+        requestIdleCallback(run, { timeout: 1200 });
+      } else {
+        setTimeout(run, 180);
+      }
     }
 
     /**
@@ -1102,8 +1129,8 @@
       ctx.strokeStyle = '#FFD166';
       ctx.stroke();
 
-      // Tải Quốc kỳ, Ảnh riêng của thẻ (PNG hoặc SVG) và Ảnh bộ sưu tập nhóm
-      const flagUrl = `https://flagcdn.com/w320/${(country.iso2 || 'un').toLowerCase()}.png`;
+      // Tải Quốc kỳ cục bộ (0ms, không phụ thuộc mạng ngoài), Ảnh riêng của thẻ và Ảnh bộ sưu tập nhóm
+      const flagUrl = `assets/ui/flags/${encodeURIComponent((country.iso2 || 'un').toLowerCase())}.png`;
       const { primaryPath, svgPath, groupPath } = cardData.cardPaths;
 
       const [flagImg, primaryCardImg, fallbackSvgImg, groupImg] = await Promise.all([

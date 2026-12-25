@@ -27,9 +27,14 @@
   const LOCAL_AI_TTS_BASE = 'http://127.0.0.1:8765';
   const IS_LOCAL_TTS_HOST = (() => {
     if (typeof window === 'undefined' || !window.location) return true;
-    const { protocol, hostname } = window.location;
+    const { protocol, hostname, port, search } = window.location;
+    if (search && /(?:[?&])tts=1(?:&|$)/.test(search)) return true;
     if (protocol === 'file:') return true;
-    return hostname === '127.0.0.1' || hostname === 'localhost' || hostname === '[::1]';
+    if (hostname === '127.0.0.1' || hostname === 'localhost' || hostname === '[::1]') {
+      // Chỉ gọi máy chủ TTS cục bộ khi chạy đúng cổng 8765 (hoặc môi trường kiểm thử không khai báo port)
+      return !port || port === '8765';
+    }
+    return false;
   })();
   const STORAGE_VOICE_KEY = 'EARTH_GLOBE_SELECTED_AI_VOICE';
   const STORAGE_GEMINI_KEY = 'EARTH_GLOBE_GEMINI_API_KEY';
@@ -641,7 +646,8 @@
 
     updateVoiceBadgeUI() {
       if (!this.langBadgeEl) return;
-      if (this.activeEngine === 'online-tts') {
+      const hasGemini = Boolean(this.geminiApiKey) || this.serverGeminiConfigured;
+      if (this.activeEngine === 'online-tts' || (!IS_LOCAL_TTS_HOST && !hasGemini && !this.activeEngine)) {
         this.langBadgeEl.textContent = this.lang === 'vi' ? '☁️ Giọng trực tuyến ▾' : '☁️ Online voice ▾';
         return;
       }

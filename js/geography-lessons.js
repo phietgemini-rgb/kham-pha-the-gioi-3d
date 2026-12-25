@@ -646,7 +646,7 @@
       }
       const searchInput = document.getElementById('country-search-input');
       if (searchInput && this.lang === 'vi') {
-        searchInput.placeholder = 'Tìm tên nước, thủ đô, kỳ quan, châu lục (VD: Việt Nam, Paris, Ai Cập)...';
+        searchInput.placeholder = 'Tìm tên nước, thủ đô, kỳ quan, động vật...';
       }
     }
 

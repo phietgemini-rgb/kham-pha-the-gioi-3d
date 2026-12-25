@@ -23,7 +23,7 @@
       modeSymbols: 'Động vật & Cờ',
       quizBtn: 'Đố Vui Thám Hiểm',
       randomBtn: 'Ngẫu nhiên',
-      searchPlaceholder: 'Tìm tên nước, thủ đô, động vật (VD: Việt Nam, Kangaroo, Tokyo)...',
+      searchPlaceholder: 'Tìm tên nước, thủ đô, động vật...',
       contAll: 'Tất cả',
       contAsia: 'Châu Á',
       contEurope: 'Châu Âu',
@@ -1252,8 +1252,8 @@
         .height(this.viewportEl.clientHeight)
         .backgroundColor('rgba(0,0,0,0)')
         .showAtmosphere(true)
-        .atmosphereColor('#4CC9F0')
-        .atmosphereAltitude(0.18)
+        .atmosphereColor('#56CCF2')
+        .atmosphereAltitude(0.22)
         .globeImageUrl(this.kidsOceanDataUrl)
         .polygonsData(this.geoFeatures);
 
@@ -1313,7 +1313,8 @@
       this.updateContinentPathsAndHoverBorder();
       this.update3DSymbolPins();
 
-      // Khởi tạo lớp Bán cầu Ngày & Đêm 3D (ẩn mặc định, bật khi vào chế độ Xoay theo thực tế)
+      // Khởi tạo lớp Bán cầu Ngày & Đêm 3D & hào quang khí quyển Fresnel ngoài cùng
+      this.initAtmosphereGlowHalo();
       this.initDayNightHemisphereShader();
 
       // Cấu hình điều khiển xoay mượt mà cho học sinh tiểu học
@@ -1324,11 +1325,11 @@
         controls.enableDamping = true;
         controls.dampingFactor = 0.08;
         controls.minDistance = 125;
-        controls.maxDistance = 520;
+        controls.maxDistance = 560;
       }
 
-      // Đặt góc nhìn ban đầu hướng về Châu Á & Việt Nam thân yêu
-      this.globe.pointOfView({ lat: 16.0, lng: 106.0, altitude: 2.15 }, 0);
+      // Đặt góc nhìn ban đầu thích ứng tỷ lệ màn hình (màn dọc mobile lùi xa để trọn quả cầu)
+      this.globe.pointOfView({ lat: 16.0, lng: 106.0, altitude: this.getDefaultAltitude() }, 0);
 
       // Gắn bộ bắt sự kiện Click 3D nhạy bén (chống mất click khi chuột nhích nhẹ hoặc Địa Cầu đang tự xoay)
       this.bindGlobeReliableClickInteraction();
@@ -1339,6 +1340,61 @@
           this.globe.height(this.viewportEl.clientHeight);
         }
       });
+    }
+
+    /**
+     * Tính độ cao camera mặc định theo tỷ lệ màn hình để Quả Địa Cầu luôn trọn khung
+     */
+    getDefaultAltitude() {
+      const w = this.viewportEl?.clientWidth || window.innerWidth || 1440;
+      const h = this.viewportEl?.clientHeight || window.innerHeight || 900;
+      const aspect = w / Math.max(1, h);
+      if (aspect < 0.72) return 3.35;
+      if (aspect < 0.92) return 2.95;
+      if (aspect < 1.15) return 2.5;
+      return 2.15;
+    }
+
+    /**
+     * Hào quang khí quyển Fresnel 3D dịu mắt bao quanh Quả Địa Cầu
+     */
+    initAtmosphereGlowHalo() {
+      if (!this.globe || typeof THREE === 'undefined' || this.atmosphereGlowMesh) return;
+      const scene = this.globe.scene();
+      if (!scene) return;
+      const vertexShader = `
+        varying vec3 vNormal;
+        varying vec3 vViewDir;
+        void main() {
+          vec4 mvPos = modelViewMatrix * vec4(position, 1.0);
+          vNormal = normalize(normalMatrix * normal);
+          vViewDir = normalize(-mvPos.xyz);
+          gl_Position = projectionMatrix * mvPos;
+        }
+      `;
+      const fragmentShader = `
+        varying vec3 vNormal;
+        varying vec3 vViewDir;
+        void main() {
+          float rim = clamp(0.66 - dot(vNormal, -vViewDir), 0.0, 1.0);
+          float glow = pow(rim, 3.2);
+          vec3 outerColor = mix(vec3(0.18, 0.62, 0.98), vec3(0.45, 0.90, 1.0), glow);
+          gl_FragColor = vec4(outerColor, glow * 0.58);
+        }
+      `;
+      const geom = new THREE.SphereGeometry(111.5, 48, 48);
+      const mat = new THREE.ShaderMaterial({
+        vertexShader,
+        fragmentShader,
+        side: THREE.BackSide,
+        blending: THREE.AdditiveBlending,
+        transparent: true,
+        depthWrite: false
+      });
+      this.atmosphereGlowMesh = new THREE.Mesh(geom, mat);
+      this.atmosphereGlowMesh.renderOrder = 1;
+      this.atmosphereGlowMesh.raycast = () => {};
+      scene.add(this.atmosphereGlowMesh);
     }
 
     /**
@@ -1944,12 +2000,21 @@
     bindGlobeReliableClickInteraction() {
       if (!this.viewportEl || this._boundReliableClick) return;
       this._boundReliableClick = true;
+      const activePointers = new Set();
 
       this.viewportEl.addEventListener('pointerdown', e => {
-        if (e.button !== 0) return;
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        activePointers.add(e.pointerId);
+        // Chụm 2 ngón zoom trên điện thoại -> hủy tap để tránh mở nhầm quốc gia
+        if (activePointers.size > 1) {
+          this._pointerDownState = null;
+          return;
+        }
         if (e.target && e.target.closest && e.target.closest('.globe-animal-pin')) return;
-        const featAtDown = this.hoveredFeature || this.raycastCountryFeatureAtPoint(e.clientX, e.clientY);
+        const featAtDown = this.raycastCountryFeatureAtPoint(e.clientX, e.clientY) || this.hoveredFeature;
         this._pointerDownState = {
+          pointerId: e.pointerId,
+          pointerType: e.pointerType || 'mouse',
           x: e.clientX,
           y: e.clientY,
           time: performance.now(),
@@ -1958,19 +2023,22 @@
       });
 
       this.viewportEl.addEventListener('pointerup', e => {
-        if (e.button !== 0 || !this._pointerDownState) return;
+        activePointers.delete(e.pointerId);
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        if (!this._pointerDownState || this._pointerDownState.pointerId !== e.pointerId) return;
         const down = this._pointerDownState;
         this._pointerDownState = null;
 
         const moveDist = Math.hypot(e.clientX - down.x, e.clientY - down.y);
         const elapsed = performance.now() - down.time;
+        const maxMove = down.pointerType === 'touch' ? 18 : 15;
 
-        // Cho phép sai số di chuyển tay tới 15px khi bấm chuột để học sinh dễ dàng click chọn quốc gia
-        if (moveDist <= 15 && elapsed < 800) {
+        // Ưu tiên raycast tại đúng tọa độ thả tay/chuột để tránh mở lại quốc gia cũ trên màn cảm ứng
+        if (moveDist <= maxMove && elapsed < 800) {
+          const hitAtUp = this.raycastCountryFeatureAtPoint(e.clientX, e.clientY);
           const targetFeat =
-            this.hoveredFeature ||
-            this.raycastCountryFeatureAtPoint(e.clientX, e.clientY) ||
-            down.feat;
+            hitAtUp ||
+            (down.pointerType === 'touch' ? down.feat : (this.hoveredFeature || down.feat));
           if (targetFeat) {
             this._lastPointerUpHandledAt = performance.now();
             this.handlePolygonClick(targetFeat);
@@ -1978,10 +2046,12 @@
         }
       });
 
-      window.addEventListener('pointercancel', () => {
+      window.addEventListener('pointercancel', e => {
+        activePointers.delete(e.pointerId);
         this._pointerDownState = null;
       });
       window.addEventListener('pointerup', e => {
+        activePointers.delete(e.pointerId);
         if (this._pointerDownState && !this.viewportEl.contains(e.target)) {
           this._pointerDownState = null;
         }
@@ -2200,7 +2270,7 @@
       this.quizHighlightId = null;
       this.closeCountryPanel();
       this.setAutoRotate(true);
-      this.flyToCoordinates(16.0, 106.0, 2.15, 900);
+      this.flyToCoordinates(16.0, 106.0, this.getDefaultAltitude(), 900);
       this.refreshGlobePolygons();
     }
 
@@ -2222,12 +2292,12 @@
       const geoFeature = this.featureById.get(country.id);
 
       if (this.panelFlagImg) {
-        const _fCode = (country.iso2 || 'un').toLowerCase();
+        const _fCode = encodeURIComponent((country.iso2 || 'un').toLowerCase());
         this.panelFlagImg.onerror = () => {
           this.panelFlagImg.onerror = null;
-          this.panelFlagImg.src = `assets/ui/flags/${_fCode}.png`;
+          this.panelFlagImg.src = 'assets/ui/flags/un.png';
         };
-        this.panelFlagImg.src = `https://flagcdn.com/w320/${_fCode}.png`;
+        this.panelFlagImg.src = `assets/ui/flags/${_fCode}.png`;
         this.panelFlagImg.alt = country.name[this.lang];
       }
       if (this.panelContinentBadge) {
@@ -2318,6 +2388,10 @@
       // Vẽ Poster Đồ họa Song ngữ SVG, Bộ sưu tập ảnh Wikipedia & Thanh so sánh
       if (window.BilingualGallery) {
         window.BilingualGallery.renderAllForCountry(country, geoFeature, this.lang);
+      }
+      // Nạp trước nhẹ các thẻ WebP chính để lật 12 thẻ hoạt hình mượt tức thì
+      if (window.NanoBananaCartoon && typeof window.NanoBananaCartoon.preloadCountryCards === 'function') {
+        window.NanoBananaCartoon.preloadCountryCards(country);
       }
     }
 

@@ -3670,8 +3670,48 @@ button:disabled {cursor:default}
     max-height: calc(100dvh - var(--dock) - 24px);
   }
   .quiz-hud-panel {
-    left: 58px;
-    width: calc(100vw - 66px);
+    left: 6px;
+    right: 6px;
+    width: auto;
+    max-width: none;
+    padding: 10px 10px 12px;
+  }
+  .quiz-hud-panel .quiz-header {
+    gap: 6px;
+  }
+  .quiz-hud-panel .quiz-stats {
+    gap: 4px;
+    flex-wrap: nowrap;
+  }
+  .quiz-hud-panel .quiz-topic-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .quiz-hud-panel .quiz-topic-chip {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    min-height: 32px !important;
+    padding: 4px 10px;
+  }
+  .quiz-hud-panel .quiz-category-row {
+    gap: 6px;
+  }
+  .quiz-hud-panel .quiz-helper-btns {
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+  .quiz-hud-panel .quiz-helper-btns button {
+    min-height: 34px !important;
+    padding: 4px 9px;
+    font-size: 0.74rem;
+  }
+  .main-stage:has(#quiz-hud-panel:not(.hidden)) .globe-camera-controls,
+  .main-stage:has(#geo-lessons-panel:not(.hidden)) .globe-camera-controls,
+  .main-stage:has(#country-explorer-panel:not(.hidden)) .globe-camera-controls {
+    opacity: 0;
+    pointer-events: none;
   }
 }
 
@@ -3763,14 +3803,15 @@ button:disabled {cursor:default}
   color: #ffffff;
 }
 
-/* Thu gọn phụ đề Thanh Bé Sao Kể Chuyện còn 2 dòng thoáng (~2.9em) */
+/* Giữ trọn vẹn lời kể Thanh Bé Sao (không cắt mất dòng cuối) */
 #narrator-widget .story-subtitle-box {
-  max-height: 2.95em;
+  max-height: 4.5em;
   overflow-y: auto;
-  margin-top: 4px;
+  margin-top: 5px;
+  padding-right: 4px;
 }
 #narrator-widget .story-subtitle-text {
-  line-height: 1.45;
+  line-height: 1.48;
 }
 
 /* Rút gọn giải thích phụ trong Popover Chọn giọng còn 1 dòng */
@@ -3816,7 +3857,69 @@ button:disabled {cursor:default}
 }
 @media (max-width: 600px) {
   #narrator-widget .story-subtitle-box {
-    max-height: 2.9em;
+    max-height: 4.35em;
+  }
+  .narrator-widget {
+    left: 6px;
+    bottom: 6px;
+    width: calc(100vw - 12px);
+    max-width: calc(100vw - 12px);
+  }
+  .narrator-content-box {
+    padding: 6px 8px;
+  }
+  .narrator-top-bar {
+    gap: 4px;
+  }
+  .narrator-name-wrap {
+    gap: 4px;
+    flex-wrap: nowrap;
+  }
+  .narrator-voice-selector-group {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .narrator-lang-badge {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    min-height: 36px;
+  }
+  .narrator-mini-controls {
+    flex-wrap: nowrap;
+    gap: 4px;
+    justify-content: space-between;
+  }
+  .narrator-widget .narrator-mini-controls button {
+    min-width: 36px;
+    min-height: 36px;
+    padding: 4px 6px;
+    font-size: 0.78rem;
+  }
+  .voice-cycle-mini-btn {
+    min-width: 36px !important;
+    min-height: 36px !important;
+    flex: 0 0 36px;
+  }
+  .globe-camera-controls {
+    left: 6px;
+    bottom: calc(var(--dock) + 10px);
+    gap: 5px;
+  }
+  .globe-camera-controls .cam-ctrl-btn {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    font-size: 0.9rem;
+    border-radius: 12px;
+  }
+  .country-search-input {
+    font-size: 0.82rem;
+    padding-right: 12px;
   }
   .btn-listen-full,
   .btn-listen-full.card-speaker-btn {

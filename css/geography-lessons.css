@@ -721,8 +721,11 @@
 .lesson-nav-footer {display:flex;flex-wrap:wrap;gap:var(--gap)}
 .lesson-nav-footer button {min-height:44px;white-space:normal;flex:1 1 110px}
 @media(max-width:768px){
-  #geo-lessons-panel {left:62px;right:6px;width:auto;max-width:none}
-  #geo-lessons-panel button {min-width:44px;min-height:44px}
-  .geo-lessons-header,.lesson-back-bar {flex-wrap:wrap}
+  #geo-lessons-panel {left:6px;right:6px;width:auto;max-width:none;top:6px;max-height:calc(100% - var(--dock) - 14px)}
+  #geo-lessons-panel button {min-width:40px;min-height:38px}
+  .geo-lessons-header,.lesson-back-bar {flex-wrap:nowrap;gap:6px}
+  .geo-lessons-header {padding:10px 12px}
+  .geo-lessons-title-wrap {min-width:0}
+  .geo-lessons-title-wrap h3 {font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .geo-lessons-grid {grid-template-columns:1fr}
 }

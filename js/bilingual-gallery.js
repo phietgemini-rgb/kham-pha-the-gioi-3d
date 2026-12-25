@@ -209,9 +209,9 @@
     getFlagUrl(iso2, width = 320) {
       const code = (iso2 || 'un').toLowerCase().trim();
       if (!code || code === '-99' || code.length !== 2) {
-        return 'https://flagcdn.com/w320/un.png';
+        return 'assets/ui/flags/un.png';
       }
-      return `https://flagcdn.com/w${width}/${code}.png`;
+      return `assets/ui/flags/${encodeURIComponent(code)}.png`;
     }
 
     /**

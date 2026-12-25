@@ -769,7 +769,7 @@
       const options = [target, ...distractors].sort(() => Math.random() - 0.5);
 
       const s = target.symbols || {};
-      const flagUrl = `https://flagcdn.com/w160/${encodeURIComponent((target.iso2 || 'un').toLowerCase())}.png`;
+      const flagUrl = `assets/ui/flags/${encodeURIComponent((target.iso2 || 'un').toLowerCase())}.png`;
       const maskedLandmarkVi = maskCountryName(s.landmark?.vi || '', target, 'vi');
       const maskedLandmarkEn = maskCountryName(s.landmark?.en || '', target, 'en');
       const maskedFoodVi = maskCountryName(s.food?.vi || '', target, 'vi');
